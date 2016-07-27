@@ -1,3 +1,5 @@
+Document Status: [**Draft**|Proposal|Accepted]
+
 # tX Development Architecture
 
 This document explains the layout of the tX conversion platform, defines the required input/output for each module, and demonstrates how each module is accessible from api.door43.org.  The tX API uses uses JSON.
