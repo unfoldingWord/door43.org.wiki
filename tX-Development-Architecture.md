@@ -1,4 +1,4 @@
-Document Status: [**Draft**|Proposal|Accepted]
+Document Status: [Draft|**Proposal**|Accepted]
 
 # tX Development Architecture
 
@@ -6,7 +6,7 @@ This document explains the layout of the tX conversion platform, defines the req
 
 ## tX Conversion Modules
 
-The tX conversion platform is composed of many extensible conversion modules.  Each module accepts a specific type of text format as its input and the module returns a specific type of output document.  For example, there is a `md2pdf` module that converts MarkDown text into a rendered PDF.
+The tX conversion platform is composed of many extensible conversion modules.  Each module accepts a specific type of text format as its input and the module returns a specific type of output document.  For example, there is a `md2pdf` module that converts Markdown text into a rendered PDF.
 
 The conversion modules themselves are designed to be simple and extensible.  All requests to modules must be valid JSON and valid JSON will be returned.
 
@@ -39,7 +39,7 @@ For each type of input, the following output formats are supported:
 Each of these resource types affects the expected input and the rendered output of the text.  The recognized resource types are:
 
 * Open Bible Stories - `obs`
-* Scripture/Bible - `usfm`
+* Scripture/Bible - `bible`
 * translationNotes - `tn`
 * translationNotes - `tn`
 * translationWords - `tw`
@@ -51,10 +51,12 @@ Each of these resource types affects the expected input and the rendered output 
 
 The following list of options may be requested in the `options` array.  Not all input and output formats support all of the options.
 
+* `"language": "en"` - Defaults to `en` if not provided, MUST be a valid IETF code, may affect font used
 * `"columns": [1,2,3,4]` - Not available for `obs` input
-* `"page_size": ["A4", "Letter", "half sizes..."]` - Not available for HTML output
+* `"page_size": ["A4", "A5", "Letter", "Statement"]` - Not available for HTML output
 * `"css": "http://some.url/your_custom_css"` - Will be used for formatting your document instead of the default
 * `"line_spacing": "100%"`
+* `"font": ["NotoSans", "NotoSerif"]` - Others may be added by popular request
 
 
 ### List of Conversion Modules
