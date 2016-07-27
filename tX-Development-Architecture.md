@@ -47,50 +47,6 @@ Each of these resource types affects the expected input and the rendered output 
 * translationAcademy - `ta`
 
 
-### Request Format
-
-Your request should be a multi-part POST.  The first part should contain the binary representation of the data to be converted and the second part should contain a JSON object with your requested conversion options.  An example of the JSON object may be seen below:
-
-```
-{
-    "resource_type": "obs",
-    "options": {
-        "line_spacing": "120%"
-    }
-}
-```
-
-### Response Format
-
-If your request is valid, you will receive a JSON response similar to this:
-
-```
-{
-    "job_status": "https://api.door43.org/tx/jobs/413a167929d2752d34539ce315c614022e495f7694308b3f08f180d33f6322ea",
-    "created_at": "2016-12-27T16:32:00Z",
-    "eta": 45
-}
-```
-
-The `eta` field records the amount of seconds that the server expects to take to fulfill the request.  You may make a GET request to the `job_status` URL at any time to check on the status of the request.
-
-The response from the `job_status` URL will look like this:
-
-```
-{
-    "job_data": "https://api.door43.org/tx/jobs/413a167929d2752d34539ce315c614022e495f7694308b3f08f180d33f6322ea",
-    "data_expiration": "2016-12-28T16:32:00Z",
-    "request_details": {
-        "resource_type": "obs",
-        "options": {
-            "line_spacing": "120%"
-        }
-}
-```
-
-Note that `job_data` will be `null` until the job is completed.  The data will be deleted from the server 24 hours after the initial request.
-
-
 ### Available Conversion Options
 
 The following list of options may be requested in the `options` array.  Not all input and output formats support all of the options.
@@ -99,6 +55,67 @@ The following list of options may be requested in the `options` array.  Not all 
 * `"page_size": ["A4", "Letter", "half sizes..."]` - Not available for HTML output
 * `"css": "http://some.url/your_custom_css"` - Will be used for formatting your document instead of the default
 * `"line_spacing": "100%"`
+
+
+### List of Conversion Modules
+
+Each of these have their own Github repository and become their own AWS Lambda functions with their own API endpoint.
+
+* [tx-md2pdf](https://github.com/unfoldingWord-dev/tx-md2pdf)
+* [tx-md2docx](https://github.com/unfoldingWord-dev/tx-md2docx)
+* [tx-md2html](https://github.com/unfoldingWord-dev/tx-md2html)
+* [tx-usfm2pdf](https://github.com/unfoldingWord-dev/tx-usfm2pdf)
+* [tx-usfm2docx](https://github.com/unfoldingWord-dev/tx-usfm2docx)
+* [tx-usfm2html](https://github.com/unfoldingWord-dev/tx-usfm2html)
+
+
+## tX Webhook Router
+
+The tX webhook router is a convenience function for our Gog's repositories.  This function does the following:
+
+* Accepts the default webhook notification from `git.door43.org`
+* Gets the data from the repository
+* Identifies the Resource Type
+* Formats the request
+* Interacts with the appropriate HTML conversion module
+* Uploads the resulting HTML to the appropriate S3 bucket
+
+
+## tX API
+
+### Endpoints
+
+The tX conversion platform is available via an API, the following endpoints are supported:
+
+* https://api.door43.org/tx - A GET request here should return this list of endpoints
+* https://api.door43.org/tx/webhook - Exclusively available for webhook notifications from git.door43.org.
+* https://api.door43.org/tx/md2pdf - Converts Markdown to PDF
+* https://api.door43.org/tx/md2docx - Converts Markdown to DOCX
+* https://api.door43.org/tx/md2html - Converts Markdown to HTML
+* https://api.door43.org/tx/usfm2pdf - Converts USFM to PDF
+* https://api.door43.org/tx/usfm2docx - Converts USFM to DOCX
+* https://api.door43.org/tx/usfm2html - Converts USFM to HTML
+* https://api.door43.org/tx/jobs/[sha256hash] - Provides status information on your conversion request
+
+### Tokens
+
+Every request to the tX API must include your `user_token` in your JSON object.
+
+You may generate a token by signing in to your git.door43.org account, click the down arrow in the upper right (next to your avatar), select "Your Settings".  Click on "Applications" in the left hand bar, then select "Generate New Token".  Name the token "tX" and click "Generate Token".  Your token will be displayed at the top of the page in a light blue box (it will look something like 'd075e12826a327437800b882ae8724120b060f1a') .  Record it in a safe location for your use.
+
+### Conversion Request Format
+
+Your request should be a multi-part POST.  The first part should contain the binary representation of the data to be converted and the second part should contain a JSON object with your requested conversion options.  An example of the JSON object may be seen below:
+
+```
+{
+    "user_token": "d075e12826a327437800b882ae8724120b060f1a",
+    "resource_type": "obs",
+    "options": {
+        "line_spacing": "120%"
+    }
+}
+```
 
 Note that if you specify invalid options in your request then you will receive a *400 Bad Request* response with a JSON payload similar to:
 
@@ -111,18 +128,42 @@ Note that if you specify invalid options in your request then you will receive a
         }
 ```
 
-### List of Conversion Modules
+### Conversion Response Format
 
-Each of these have their own Github repository and become their own AWS Lambda functions with their own API endpoint.
+If your request is valid, you will receive a JSON response similar to this:
 
-* tx-md2pdf
-* tx-md2docx
-* tx-md2html
-* tx-usfm2pdf
-* tx-usfm2docx
-* tx-usfm2html
+```
+{
+    "job_status": "https://api.door43.org/tx/jobs/413a167929d2752d34539ce315c614022e495f7694308b3f08f180d33f6322ea",
+    "created_at": "2016-12-27T16:32:00Z",
+    "eta": 45
+}
+```
 
+The `eta` field records the amount of seconds that the server expects to take to fulfill the request.  
 
-## tX Webhook Router
+### Conversion Job Status
 
-## tX API Layout
+You may make a GET request to the `job_status` URL at any time to check on the status of the request.  For example:
+
+```
+{
+    "user_token": "d075e12826a327437800b882ae8724120b060f1a"
+}
+```
+
+The response from the `job_status` URL will look like this:
+
+```
+{
+    "job_data": "https://cdn.door43.org/tx/jobs/413a167929d2752d34539ce315c614022e495f7694308b3f08f180d33f6322ea",
+    "data_expiration": "2016-12-28T16:32:00Z",
+    "request_details": {
+        "resource_type": "obs",
+        "options": {
+            "line_spacing": "120%"
+        }
+}
+```
+
+Note that `job_data` will be `null` until the job is completed.  The data will be deleted from the server 24 hours after the initial request.
