@@ -70,6 +70,20 @@ Each of these have their own Github repository and become their own AWS Lambda f
 * [tx-usfm2docx](https://github.com/unfoldingWord-dev/tx-usfm2docx)
 * [tx-usfm2html](https://github.com/unfoldingWord-dev/tx-usfm2html)
 
+### Deploying Conversion Modules
+
+Each module is initially deployed to AWS Lambda via the `apex` command.  After this, Travis CI is configured to manage continuous deployment of the module (see docs at https://docs.travis-ci.com/user/deployment/lambda).
+
+Continuous deployment of the module should be setup such that:
+
+* the `master` branch is deployed whenever it is updated
+
+The deployment process looks like this:
+
+* Code in progress lives in a `develop` or feature-named branch.
+* Once code has passed automated testing and peer review it is merged into `master`.
+* The merge to `master`  triggers the auto-deployment
+
 
 ## tX Webhook Router
 
