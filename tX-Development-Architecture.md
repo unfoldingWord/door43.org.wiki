@@ -66,7 +66,7 @@ If your request is valid, you will receive a JSON response similar to this:
 
 ```
 {
-    "job_status": "https://api.door43.org/jobs/413a167929d2752d34539ce315c614022e495f7694308b3f08f180d33f6322ea",
+    "job_status": "https://api.door43.org/tx/jobs/413a167929d2752d34539ce315c614022e495f7694308b3f08f180d33f6322ea",
     "created_at": "2016-12-27T16:32:00Z",
     "eta": 45
 }
@@ -74,19 +74,42 @@ If your request is valid, you will receive a JSON response similar to this:
 
 The `eta` field records the amount of seconds that the server expects to take to fulfill the request.  You may make a GET request to the `job_status` URL at any time to check on the status of the request.
 
+The response from the `job_status` URL will look like this:
+
 ```
-response of success
+{
+    "job_data": "https://api.door43.org/tx/jobs/413a167929d2752d34539ce315c614022e495f7694308b3f08f180d33f6322ea",
+    "data_expiration": "2016-12-28T16:32:00Z",
+    "request_details": {
+        "resource_type": "obs",
+        "options": {
+            "line_spacing": "120%"
+        }
+}
 ```
+
+Note that `job_data` will be `null` until the job is completed.  The data will be deleted from the server 24 hours after the initial request.
+
 
 ### Available Conversion Options
 
 The following list of options may be requested in the `options` array.  Not all input and output formats support all of the options.
 
-* `'columns': [1,2,3,4]` - Not available for `obs` input
-* `'page_size': ['A4', 'Letter', 'half sizes...']` - Not available for HTML output
-* `'css': 'http://some.url/your_custom_css'` - Will be used for formatting your document instead of the default
-* `line_spacing`: '100%'`
+* `"columns": [1,2,3,4]` - Not available for `obs` input
+* `"page_size": ["A4", "Letter", "half sizes..."]` - Not available for HTML output
+* `"css": "http://some.url/your_custom_css"` - Will be used for formatting your document instead of the default
+* `"line_spacing": "100%"`
 
+Note that if you specify invalid options in your request then you will receive a *400 Bad Request* response with a JSON payload similar to:
+
+```
+    "error": "OBS resource_type does not allow columns option",
+    "request_details": {
+        "resource_type": "obs",
+        "options": {
+            "columns": 2
+        }
+```
 
 ### List of Conversion Modules
 
