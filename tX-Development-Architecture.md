@@ -1,8 +1,6 @@
 # tX Development Architecture
 
-This document explains the layout of the tX conversion platform, defines the required input/output for each module, and demonstrates how each module is accessible from api.door43.org.
-
-The tX API uses uses the [JSON API](http://jsonapi.org/format/) specification.
+This document explains the layout of the tX conversion platform, defines the required input/output for each module, and demonstrates how each module is accessible from api.door43.org.  The tX API uses uses JSON.
 
 ## tX Conversion Modules
 
@@ -49,9 +47,34 @@ Each of these resource types affects the expected input and the rendered output 
 
 ### Request Format
 
+Your request should be a multi-part POST.  The first part should contain the binary representation of the data to be converted and the second part should contain a JSON object with your requested conversion options.  An example of the JSON object may be seen below:
+
+```
+{
+    "resource_type": "obs",
+    "options": {
+        "line_spacing": "120%"
+    }
+}
+```
 
 ### Response Format
 
+If your request is valid, you will receive a JSON response similar to this:
+
+```
+{
+    "job_status": "https://api.door43.org/jobs/413a167929d2752d34539ce315c614022e495f7694308b3f08f180d33f6322ea",
+    "created_at": "2016-12-27T16:32:00Z",
+    "eta": 45
+}
+```
+
+The `eta` field records the amount of seconds that the server expects to take to fulfill the request.  You may make a GET request to the `job_status` URL at any time to check on the status of the request.
+
+```
+response of success
+```
 
 ### Available Conversion Options
 
