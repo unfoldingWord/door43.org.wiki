@@ -22,6 +22,7 @@ Development goals are:
   * Automated testing is required
   * Continuous integration is required
   * Checks and balances on our *process*
+* RESTful API utilizing JSON
 
 ## Infrastructure
 
@@ -35,7 +36,6 @@ Modules may be written in any language supported by AWS Lambda (including some t
 * Go lang (any version)
 
 Modules MUST all present an API endpoint that the other components of the system can use.  Modules MAY present API endpoints that the public can use.
-
 
 ## Modules
 
@@ -61,7 +61,7 @@ The [tX Management Module](https://github.com/unfoldingWord-dev/tx-manager) prov
 
 ### tX Webhook Module
 
-The [tX Webhook Module](https://github.com/unfoldingWord-dev/tx-webhook) is a convenience function for our Gogs repositories.  This module does the following:
+The [tX Webhook Module](https://github.com/unfoldingWord-dev/tx-webhook) is a `utility` convenience module for our Gogs repositories.  This module does the following:
 
 * Accepts the default webhook notification from `git.door43.org`
 * Gets the data from the repository
@@ -70,11 +70,17 @@ The [tX Webhook Module](https://github.com/unfoldingWord-dev/tx-webhook) is a co
 * Interacts with the appropriate HTML conversion module
 * Uploads the resulting HTML to the appropriate S3 bucket
 
+### tX Authorization Module
+
+The [tX Authorization Module](https://github.com/unfoldingWord-dev/tx-auth) is an `authorization` module for the tX system.  The module handles the following:
+
+* Grants access to the API based on Gogs tokens
+* Counts requests made by each token
+* Blocks access if requests per minute reaches a certain threshold
+
 ### tX Conversion Modules
 
 Each conversion module accepts a specific type of text format as its input and the module returns a specific type of output document.  For example, there is a `md2pdf` module that converts Markdown text into a rendered PDF.  The conversion modules also require that you specify the resource type, which affects the formatting of the output document.
-
-All requests to modules must be valid JSON and valid JSON will be returned.
 
 #### Input Format Types
 
@@ -139,6 +145,7 @@ Every module (except tx-manager) MUST register itself with `tx-manager`.  A modu
 
 * Public endpoints
 * Private endpoints
+* Module type (one of `conversion`, `authorization`, `utility`)
 
 A conversion module MUST also provide:
 
@@ -155,11 +162,14 @@ POST https://api.door43.org/tx/module
 
 {
     "name": "md2pdf",
+    "version": "1",
+    "type": "conversion",
     "resource_types": [ "obs", "bible" ],
-    "input_format": [ "md" ]
-    "output_format": [ "pdf" ]
+    "input_format": [ "md" ],
+    "output_format": [ "pdf" ],
     "options": [ "language", "css", "line_spacing" ],
-    "links": [
+    "private_links": [ ],
+    "public_links": [
         {
             "href": "/md2pdf",
             "rel": "list",
@@ -179,11 +189,14 @@ Response:
 
 {
     "name": "md2pdf",
+    "version": "1",
+    "type": "conversion",
     "resource_types": [ "obs", "bible" ],
-    "input_format": [ "md" ]
-    "output_format": [ "pdf" ]
+    "input_format": [ "md" ],
+    "output_format": [ "pdf" ],
     "options": [ "language", "css", "line_spacing" ],
-    "links": [
+    "private_links": [ ],
+    "public_links": [
         {
             "href": "/md2pdf",
             "rel": "list",
