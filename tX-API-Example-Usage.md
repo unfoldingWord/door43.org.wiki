@@ -1,0 +1,147 @@
+# tX API Example Usage
+
+The tX conversion platform is available via an RESTful API.  First, we'll cover authentication, then show examples of using the API.
+
+## Authentication
+
+TBD
+
+Every request to the tX API must include your `user_token` in your JSON object.
+
+You may generate a token by signing in to your git.door43.org account, click the down arrow in the upper right (next to your avatar), select "Your Settings".  Click on "Applications" in the left hand bar, then select "Generate New Token".  Name the token "tX" and click "Generate Token".  Your token will be displayed at the top of the page in a light blue box (it will look something like 'd075e12826a327437800b882ae8724120b060f1a') .  Record it in a safe location for your use.
+
+## Examples
+
+### Listing Root
+
+Perform a `GET` request against https://api.door43.org/tx to determine what endpoints and methods are allowed.
+
+Request:
+```
+GET https://api.door43.org/tx
+```
+Response:
+```
+200 OK
+{
+    "version": "1",
+    "links": [
+        {
+            "href": "/job",
+            "rel": "list",
+            "method": "GET"
+        },
+        {
+            "href": "/job",
+            "rel": "create",
+            "method": "POST"
+        },
+        ...
+```
+
+### Listing Jobs
+
+To list your jobs, perform the following example.  Note that if you haven't created any jobs yet then your list will be empty.
+
+Request:
+```
+GET https://api.door43.org/tx/job
+```
+Response:
+```
+200 OK
+{
+    "job": [
+        {
+            "job_id": "413a167929d2752d34539ce315c614022e495f7694308b3f08f180d33f6322ea",
+            "created_at": "2016-12-27T16:32:00Z",
+            "eta": "2016-12-27T16:33:00Z",
+            "resource_type": "obs",
+            "input_format": "md",
+            "output_format": "pdf",
+            "options": {
+                "line_spacing": "120%"
+            },
+            "links": [
+                {
+                    "href": "/job/413a167929d2752d34539ce315c614022e495f7694308b3f08f180d33f6322ea",
+                    "rel": "self"
+                    "method": "GET"
+                }
+            ]
+        }
+    ]
+    "links": [
+        {
+            "href": "/job",
+            "rel": "create",
+            "method": "POST"
+        }
+    ]
+}
+```
+
+### Create a Conversion Job
+
+Your request should be a multi-part POST.  The first part should contain the binary representation of the data to be converted and the second part should contain a JSON object with your requested conversion options.  An example of the JSON object may be seen below:
+
+Request:
+```
+POST https://api.door43.org/tx/job
+
+{
+    "resource_type": "obs",
+    "input_format": "md",
+    "output_format": "pdf",
+    "options": {
+        "line_spacing": "120%"
+    }
+}
+```
+Response:
+```
+201 Created
+{
+    "job": {
+        "job_id": "413a167929d2752d34539ce315c614022e495f7694308b3f08f180d33f6322ea",
+        "created_at": "2016-12-27T16:32:00Z",
+        "eta": "2016-12-27T16:33:00Z",
+        "resource_type": "obs",
+        "input_format": "md",
+        "output_format": "pdf",
+        "output":  "https://cdn.door43.org/tx/jobs/413a167929d2752d34539ce315c614022e495f7694308b3f08f180d33f6322ea",
+        "output_expiration": "2016-12-28T16:32:00Z",
+        "options": {
+            "line_spacing": "120%"
+        },
+
+        "links": [
+            {
+                "href": "/jobs/413a167929d2752d34539ce315c614022e495f7694308b3f08f180d33f6322ea",
+                "rel": "self"
+                "method": "GET"
+            }
+        ]
+    },
+    "links": [
+        {
+            "href": "/job",
+            "rel": "list",
+            "method": "GET"
+        },
+    ]
+}
+```
+
+Note that if you specify invalid options in your request then you will receive a *400 Bad Request* response with a JSON payload similar to:
+
+Response
+```
+{
+    "error": "resource_type unknown",
+}
+```
+
+### Conversion Job Output
+
+To get the output from your conversion job, simply make a request to the `output` URL recorded above.  If the document is not available yet then the server will return a `404 Not Found` message.
