@@ -57,8 +57,9 @@ Every part of tX is broken into components referred to as `tX modules`.  Each tX
 The [tX Management Module](https://github.com/unfoldingWord-dev/tx-manager) provides access to three functions:
 
 * Maintains the registry for all modules in tX
-* Authorization for clients
-* Job queue management and rendered file presentation (main public API endpoint)
+* Authorization for requests via the `tx-auth` module
+* Handles the public API paths that modules register
+* Job queue management and rendered file presentation
 
 ### tX Webhook Module
 
@@ -144,10 +145,10 @@ The deployment process looks like this:
 
 ### Registering a Module
 
-Every module (except tx-manager) MUST register itself with `tx-manager`.  A module MUST provide the following information to `tx-manager`:
+Every module (except `tx-manager`) MUST register itself with `tx-manager`.  A module MUST provide the following information to `tx-manager`:
 
-* Public endpoints
-* Private endpoints
+* Public endpoints (for `tx-manager` to present)
+* Private endpoints (will not be published by `tx-manager`)
 * Module type (one of `conversion`, `authorization`, `utility`)
 
 A conversion module MUST also provide:
