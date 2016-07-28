@@ -42,6 +42,7 @@ Modules MUST all present an API endpoint that the other components of the system
 Every part of tX is broken into components referred to as `tX modules`.  Each tX module has one or more functions that it provides to the overall system.  The list of tX modules is given here, with a full description in its respective heading below.
 
 * [tX Management Module](https://github.com/unfoldingWord-dev/tx-manager)
+* [tX Authorization Module](https://github.com/unfoldingWord-dev/tx-auth)
 * [tX Webhook Module](https://github.com/unfoldingWord-dev/tx-webhook)
 * tX Conversion Modules, including:
   * [tx-md2pdf](https://github.com/unfoldingWord-dev/tx-md2pdf) - Converts Markdown to PDF
