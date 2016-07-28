@@ -78,6 +78,8 @@ The [tX Authorization Module](https://github.com/unfoldingWord-dev/tx-auth) is a
 * Counts requests made by each token
 * Blocks access if requests per minute reaches a certain threshold
 
+This module implements HTTP Basic Auth.
+
 ### tX Conversion Modules
 
 Each conversion module accepts a specific type of text format as its input and the module returns a specific type of output document.  For example, there is a `md2pdf` module that converts Markdown text into a rendered PDF.  The conversion modules also require that you specify the resource type, which affects the formatting of the output document.
