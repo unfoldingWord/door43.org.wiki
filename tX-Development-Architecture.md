@@ -26,7 +26,9 @@ Development goals are:
 
 ## Infrastructure
 
-All code for tX is run by [AWS Lambda](https://aws.amazon.com/lambda/).  Developers use [Apex](http://apex.run/), [Travis CI](https://travis-ci.org/), and [Coveralls](https://coveralls.io/).  This is a "serverless" API.
+All code for tX is run by [AWS Lambda](https://aws.amazon.com/lambda/).  The [AWS API Gateway](https://aws.amazon.com/api-gateway/) service is what provides routing from URL requests to Lambda functions.  Data and any required persistent metadata are stored in [AWS S3](https://aws.amazon.com/s3/) buckets.  This is a "serverless" API.
+
+Developers use [Apex](http://apex.run/), [Travis CI](https://travis-ci.org/), and [Coveralls](https://coveralls.io/).
 
 Modules may be written in any language supported by AWS Lambda (including some that are available via "shimming").  As of July, 2016, this list includes:
 
