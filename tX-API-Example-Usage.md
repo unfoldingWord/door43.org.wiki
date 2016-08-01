@@ -1,3 +1,5 @@
+Document Status: [Draft|**Proposal**|Accepted]
+
 # tX API Example Usage
 
 The tX conversion platform is available via an RESTful API.  First, we'll cover authentication, then show examples of using the API.
