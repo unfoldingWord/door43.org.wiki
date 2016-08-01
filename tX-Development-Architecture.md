@@ -106,6 +106,15 @@ There are currently two accepted input format types:
 * Markdown -`md`
 * Unified Standard Format Markers - `usfm`
 
+A few notes on input formatting:
+
+* Conversion modules *do not do pre-processing of the text*.  The data supplied must be well formed.
+* Conversion modules expect *a single file* either:
+  * A plaintext file of the appropriate format (`md` or `usfm`).
+  * A zip file with multiple plaintext files of the appropriate format.
+
+In the case of a zip file, the conversion module should process the files in *alphabetical* order.  According to our `obs` file naming convention and the `usfm` standard, this process should yield the correct output in both cases.
+
 #### Output Format Types
 
 For each type of input format, the following output formats are supported:
