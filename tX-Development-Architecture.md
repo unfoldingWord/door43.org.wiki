@@ -32,6 +32,8 @@ All code for tX is run by [AWS Lambda](https://aws.amazon.com/lambda/).  The [AW
 
 Developers use [Apex](http://apex.run/), [Travis CI](https://travis-ci.org/), and [Coveralls](https://coveralls.io/).
 
+Permissions (mostly for accessing S3 buckets) are managed by the `role` assigned to each Lambda function.
+
 Modules may be written in any language supported by AWS Lambda (including some that are available via "shimming").  As of July, 2016, this list includes:
 
 * Java (v8)
