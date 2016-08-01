@@ -26,6 +26,8 @@ Development goals are:
 
 ## Infrastructure
 
+### Overview
+
 All code for tX is run by [AWS Lambda](https://aws.amazon.com/lambda/).  The [AWS API Gateway](https://aws.amazon.com/api-gateway/) service is what provides routing from URL requests to Lambda functions.  Data and any required persistent metadata are stored in [AWS S3](https://aws.amazon.com/s3/) buckets.  This is a "serverless" API.
 
 Developers use [Apex](http://apex.run/), [Travis CI](https://travis-ci.org/), and [Coveralls](https://coveralls.io/).
@@ -38,6 +40,26 @@ Modules may be written in any language supported by AWS Lambda (including some t
 * Go lang (any version)
 
 Modules MUST all present an API endpoint that the other components of the system can use.  Modules MAY present API endpoints that the public can use.
+
+### Development Environment
+
+The development environment should use the WA AWS account.  There are 3 test buckets that have been created that mirror the production buckets:
+
+* test-api.door43.org - for tx-manager to manage data for tX (only /tx namespace should be used) (public access disabled on this)
+* test-cdn.door43.org - for conversion modules to upload their output to (only /tx namespace should be used) (public access enabled on this)
+* test-door43.org - For Jekyll and /u generated files to upload to (public access enabled on this)
+
+The `develop` branch for each repo should automatically deploy to this account and make use of the above buckets.
+
+### Production Environment
+
+The production environment should use the Door43 AWS account.  The production buckets are:
+
+* api.door43.org - for tx-manager to manage data for tX (only /tx namespace should be used) (public access disabled on this)
+* cdn.door43.org - for conversion modules to upload their output to (only /tx namespace should be used) (public access enabled on this)
+* door43.org - For Jekyll and /u generated files to upload to (public access enabled on this)
+
+The `master` branch for each repo should automatically deploy to this account and make use of the above buckets.
 
 ## Modules
 
