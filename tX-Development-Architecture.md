@@ -60,6 +60,7 @@ The [tX Management Module](https://github.com/unfoldingWord-dev/tx-manager) prov
 
 * Maintains the registry for all modules in tX
 * Authorization for requests via the `tx-auth` module
+  * Accepts user credentials via `HTTP Basic Auth` (over HTTPS)
   * Counts requests made by each token
   * Blocks access if requests per minute reaches a certain threshold
 * Handles the public API paths that modules register
@@ -81,8 +82,6 @@ The [tX Webhook Module](https://github.com/unfoldingWord-dev/tx-webhook) is a `u
 The [tX Authorization Module](https://github.com/unfoldingWord-dev/python-gogs-client) is an `authorization` module for the tX system.  In reality, this is just the python-gogs-client.  The `tx-manager` module uses it to perform authorization of request. The module handles the following:
 
 * Grants access to the API based on Gogs tokens
-
-This module implements HTTP Basic Auth.
 
 ### tX Conversion Modules
 
