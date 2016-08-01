@@ -45,7 +45,6 @@ Every part of tX is broken into components referred to as `tX modules`.  Each tX
 
 * [tX Management Module](https://github.com/unfoldingWord-dev/tx-manager)
 * [tX Authorization Module](https://github.com/unfoldingWord-dev/python-gogs-client) (actually just the python-gogs-client)
-* [tX Webhook Module](https://github.com/unfoldingWord-dev/tx-webhook)
 * tX Conversion Modules, including:
   * [tx-md2pdf](https://github.com/unfoldingWord-dev/tx-md2pdf) - Converts Markdown to PDF
   * [tx-md2docx](https://github.com/unfoldingWord-dev/tx-md2docx) - Converts Markdown to DOCX
@@ -65,17 +64,6 @@ The [tX Management Module](https://github.com/unfoldingWord-dev/tx-manager) prov
   * Blocks access if requests per minute reaches a certain threshold
 * Handles the public API paths that modules register
 * Job queue management and rendered file presentation
-
-### tX Webhook Module
-
-The [tX Webhook Module](https://github.com/unfoldingWord-dev/tx-webhook) is a `utility` convenience module for our Gogs repositories.  This module does the following:
-
-* Accepts the default webhook notification from `git.door43.org`
-* Gets the data from the repository
-* Identifies the Resource Type
-* Formats the request
-* Interacts with the appropriate HTML conversion module
-* Uploads the resulting HTML to the appropriate S3 bucket
 
 ### tX Authorization Module
 
@@ -215,3 +203,14 @@ Response:
     ]
 }
 ```
+
+## tX Webhook Client
+
+The [tX Webhook Client](https://github.com/unfoldingWord-dev/tx-webhook) is a client to tX.  The purpose of this client is to pre-process the `git` repos from Gogs' webhook notifications, send them through tX, and upload the resulting HTML files to the door43.org site.  The process looks like this:
+
+* Accepts the default webhook notification from `git.door43.org`
+* Gets the data from the repository (via HTTPS request)
+* Identifies the Resource Type (via name of repo or `manifest.json` file)
+* Formats the request (turns the repo into valid Markdown or USFM, then creates a zip file)
+* Sends the valid data (in zip format) through tX, requesting HTML output
+* Gets the resulting HTML file and uploads it to the door43.org S3 bucket
