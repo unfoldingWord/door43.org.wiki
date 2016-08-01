@@ -1,4 +1,4 @@
-Document Status: [Draft|**Proposal**|Accepted]
+Document Status: [Draft|Proposal|**Accepted**]
 
 # tX Development Architecture
 
@@ -10,7 +10,7 @@ Keep reading if you want to contribute to tX.
 
 ## Goals
 
-tX is intended to be a conversion tool for the content in the Door43 Platform.  The goal is to support several different input formats, output formats, and resource types.
+tX is intended to be a conversion tool for the content in the [Door43 Platform](https://door43.org).  The goal is to support several different input formats, output formats, and resource types.
 
 Development goals are:
 
