@@ -58,6 +58,7 @@ Response:
             "job_id": "413a167929d2752d34539ce315c614022e495f7694308b3f08f180d33f6322ea",
             "created_at": "2016-12-27T16:32:00Z",
             "eta": "2016-12-27T16:33:00Z",
+            "callback": "https://your.url/for_job_complete_update",
             "resource_type": "obs",
             "input_format": "md",
             "output_format": "pdf",
@@ -85,7 +86,11 @@ Response:
 
 ### Create a Conversion Job
 
-Your request should be a multi-part POST.  The first part should contain the binary representation of the data to be converted and the second part should contain a JSON object with your requested conversion options.  An example of the JSON object may be seen below:
+Your request should be a multi-part POST.  The first part should contain the binary representation of the data to be converted and the second part should contain a JSON object with your requested conversion options.
+
+You may provide a `callback` URL, which should be an endpoint that you want tX to make a POST request to that will notify your code that the conversion job is complete.  This is optional, your client is also free to GET the `output` URL as many times as you like until the content is available.
+
+An example of the JSON object may be seen below:
 
 Request:
 ```
@@ -95,6 +100,7 @@ POST https://api.door43.org/tx/job
     "resource_type": "obs",
     "input_format": "md",
     "output_format": "pdf",
+    "callback": "https://your.url/for_job_complete_update",
     "options": {
         "line_spacing": "120%"
     }
@@ -108,6 +114,7 @@ Response:
         "job_id": "413a167929d2752d34539ce315c614022e495f7694308b3f08f180d33f6322ea",
         "created_at": "2016-12-27T16:32:00Z",
         "eta": "2016-12-27T16:33:00Z",
+        "callback": "https://your.url/for_job_complete_update",
         "resource_type": "obs",
         "input_format": "md",
         "output_format": "pdf",
@@ -147,3 +154,5 @@ Response
 ### Conversion Job Output
 
 To get the output from your conversion job, simply make a request to the `output` URL recorded above.  If the document is not available yet then the server will return a `404 Not Found` message.
+
+If you provided a `callback` URL then tX will notify your code when the output file is available.
