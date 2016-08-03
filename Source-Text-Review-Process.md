@@ -1,5 +1,3 @@
-# Source Text Review Process
-
 ## Request Form
 
 **Translators that have a Gateway Language that is ready to become a source text, [will fill out this form](http://ufw.io/pub).**  They will need a Door43 account to create a request, if they do not have one, they can [sign up here](https://git.door43.org/user/sign_up).
