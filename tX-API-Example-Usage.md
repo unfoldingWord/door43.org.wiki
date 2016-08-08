@@ -6,11 +6,9 @@ The tX conversion platform is available via an RESTful API.  First, we'll cover 
 
 ## Authentication
 
-TBD
+tX uses HTTP Basic Auth over HTTPS.  You'll need to submit your Door43 username and password credentials with every request.
 
-Every request to the tX API must include your `user_token` in your JSON object.
-
-You may generate a token by signing in to your git.door43.org account, click the down arrow in the upper right (next to your avatar), select "Your Settings".  Click on "Applications" in the left hand bar, then select "Generate New Token".  Name the token "tX" and click "Generate Token".  Your token will be displayed at the top of the page in a light blue box (it will look something like 'd075e12826a327437800b882ae8724120b060f1a') .  Record it in a safe location for your use.
+We plan to support Gogs user tokens eventually.  You may generate a token by signing in to your git.door43.org account, click the down arrow in the upper right (next to your avatar), select "Your Settings".  Click on "Applications" in the left hand bar, then select "Generate New Token".  Name the token "tX" and click "Generate Token".  Your token will be displayed at the top of the page in a light blue box (it will look something like 'd075e12826a327437800b882ae8724120b060f1a') .  Record it in a safe location for your use.
 
 ## Examples
 
@@ -86,7 +84,7 @@ Response:
 
 ### Create a Conversion Job
 
-Your request should be a multi-part POST.  The first part should contain the binary representation of the data to be converted and the second part should contain a JSON object with your requested conversion options.
+Your request should contain a link to the source file(s) to be converted.  The tX app will use these link to get the source content to be converted.  Eventually, some time of multi-part POST will be accepted, which will allow you to send your data with your request.  In this case, the first part should contain the binary representation of the data to be converted and the second part should contain a JSON object with your requested conversion options.
 
 You may provide a `callback` URL, which should be an endpoint that you want tX to make a POST request to that will notify your code that the conversion job is complete.  This is optional, your client is also free to GET the `output` URL as many times as you like until the content is available.
 
@@ -100,6 +98,7 @@ POST https://api.door43.org/tx/job
     "resource_type": "obs",
     "input_format": "md",
     "output_format": "pdf",
+    "source": "https://git.door43.org/username/project/archive/master.zip",
     "callback": "https://your.url/for_job_complete_update",
     "options": {
         "line_spacing": "120%"
@@ -114,6 +113,7 @@ Response:
         "job_id": "413a167929d2752d34539ce315c614022e495f7694308b3f08f180d33f6322ea",
         "created_at": "2016-12-27T16:32:00Z",
         "eta": "2016-12-27T16:33:00Z",
+        "source": "https://git.door43.org/username/project/archive/master.zip",
         "callback": "https://your.url/for_job_complete_update",
         "resource_type": "obs",
         "input_format": "md",
