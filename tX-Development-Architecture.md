@@ -247,3 +247,8 @@ The [tX Webhook Client](https://github.com/unfoldingWord-dev/tx-webhook) is a cl
 * Formats the request (turns the repo into valid Markdown or USFM, then creates a zip file)
 * Sends the valid data (in zip format) through tX, requesting HTML output
 * Gets the resulting HTML file and uploads it to the door43.org S3 bucket
+
+
+## For Reference
+
+There is a similar API that has good documentation at https://developers.zamzar.com/docs.  This can be consulted if we run into blockers or need examples of how to implement tX.
