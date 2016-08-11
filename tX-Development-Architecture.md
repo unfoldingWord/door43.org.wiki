@@ -187,7 +187,7 @@ Request
 POST https://api.door43.org/tx/module
 
 {
-    "name": "md2pdf",
+    "name": "md2pdf_convert",
     "version": "1",
     "type": "conversion",
     "resource_types": [ "obs", "bible" ],
