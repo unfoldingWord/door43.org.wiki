@@ -13,9 +13,9 @@
     *.dist-info/
     *.pyc
     ```
-4. Create script `travis-install-apex.sh` and make it executable. See the example in the current directory. This will download the latest Apex executable and install it in the parent directory of the repository on Travis-CI.
-5. Create script `install-requirements.sh` and make it executable. See the example in the current directory. Travis CI will use this to install the python requirements from the `requirements.txt` file you created in step 1. This removes the need for checking the dependency files into Git.
-6. Create script `deploy.sh` and make it executable. See the example in the current directory. After all the tests have passed, this script will check if the function is ready to be deployed to AWS Lambda. If it is ready, it will deploy the function using Apex.
+4. Create script `travis-install-apex.sh` and make it executable. See the example [here](https://github.com/unfoldingWord-dev/slack-lambda/blob/develop/travis-install-apex.sh). This will download the latest Apex executable and install it in the parent directory of the repository on Travis-CI.
+5. Create script `install-requirements.sh` and make it executable. See the example [here](https://github.com/unfoldingWord-dev/slack-lambda/blob/develop/install-requirements.sh). Travis CI will use this to install the python requirements from the `requirements.txt` file you created in step 1. This removes the need for checking the dependency files into Git.
+6. Create script `deploy.sh` and make it executable. See the example [here](https://github.com/unfoldingWord-dev/slack-lambda/blob/develop/deploy.sh). After all the tests have passed, this script will check if the function is ready to be deployed to AWS Lambda. If it is ready, it will deploy the function using Apex.
 7. Add `"./travis-install-apex.sh"` and the install for __awscli__ to the __before_install:__ section of `.travis.yml`. The quotation marks are required.
 
     ```
