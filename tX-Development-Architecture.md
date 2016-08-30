@@ -166,18 +166,18 @@ Conversion modules MAY support these options:
 
 ### Deploying Modules
 
-Each module is initially deployed to AWS Lambda via the `apex` command.  After this, Travis CI is configured to manage continuous deployment of the module (see docs at https://docs.travis-ci.com/user/deployment/lambda).
+Each module is initially deployed to AWS Lambda via the `apex` command.  After this, Travis CI is configured to manage continuous deployment of the module (see [Deploying to AWS from Travis CI](https://github.com/unfoldingWord-dev/door43.org/wiki/Deploying-to-AWS-from-Travis-CI)).
 
 Continuous deployment of the module should be setup such that:
 
 * the `master` branch is deployed to `production` whenever it is updated
-* the `develop` branch is deployed to `staging` whenever it is updated
+* the `develop` branch is deployed to `development` whenever it is updated
 
 The deployment process looks like this:
 
 * Code in progress lives in a feature-named branch until the developer is happy and automated tests pass.
 * Code is peer-reviewed, then
-* Merged into `develop` until automated testing passes and it integrates correctly in `staging`.
+* Merged into `develop` until automated testing passes and it integrates correctly in `development`.
 * Merged into `master` which triggers the auto-deployment
 
 ### Registering a Module
