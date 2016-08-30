@@ -43,6 +43,22 @@ Modules may be written in any language supported by AWS Lambda (including some t
 
 Modules MUST all present an API endpoint that the other components of the system can use.  Modules MAY present API endpoints that the public can use.
 
+### Separating Production from Development
+
+We want our code to not know/care if it is running in production or development environments. Yet there are plenty of variables and locations that data and files are stored that vary from the two, such as different bucket names between our two AWS accounts, since all bucket names on AWS must be unique. 
+
+So that the clients, tx-manager and convert modules don't have to worry about this, everything that varies from environment will be set up in the API Gateway Stage Variables. These are variables we set up in AWS for a particular API's URL. Along with the payload sent by the requesting client, these variables will also be put into the "event" variable in the Lambda handle function.
+
+For example, such variables may be:
+
+cdn_bucket = "test-cdn.door43.org" or "cdn.door43.org"
+api_bucket = "test-api.door43.org" or "api.door43.org"
+door43_bucket = "test-door43.org" or "door43.org"
+gogs_user_token = "<a user token from test.door43.org:3000>" or "<a user token from git.door43.org>"
+gogs_username = "<username of the above user_token>"
+tx_manager_url = "<URL of the tx-manager API Gateway>"
+env = "development" or "production" (just in case you want to still do something different based on environment in your code)
+
 ### Development Environment
 
 The development environment should use the WA AWS account.  There are 3 test buckets that have been created that mirror the production buckets:
