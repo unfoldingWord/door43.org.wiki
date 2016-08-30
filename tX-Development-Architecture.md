@@ -53,9 +53,9 @@ For example, such variables may be:
   * cdn_bucket = "test-cdn.door43.org" or "cdn.door43.org"
   * api_bucket = "test-api.door43.org" or "api.door43.org"
   * door43_bucket = "test-door43.org" or "door43.org"
-  * gogs_user_token = "<a user token from test.door43.org:3000>" or "<a user token from git.door43.org>"
-  * gogs_username = "<username of the above user_token>"
-  * tx_manager_url = "<URL of the tx-manager API Gateway>"
+  * gogs_user_token = "&lt;a user token from test.door43.org:3000&gt;" or "&lt;a user token from git.door43.org&gt;"
+  * gogs_username = "&lt;username of the above user_token&gt;"
+  * tx_manager_url = "&lt;URL of the tx-manager API Gateway&gt;"
   * env = "development" or "production" (just in case you want to still do something different based on environment in your code)
 
 ### Development Environment
