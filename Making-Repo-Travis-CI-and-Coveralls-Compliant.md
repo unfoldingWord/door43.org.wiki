@@ -7,7 +7,6 @@ This document will walk through the steps involved in activating Travis-CI for c
 [Travis-CI test results](#travis-results)  
 [Coveralls initial setup](#coveralls-init)  
 [Coveralls configuration](#coveralls-config)  
-[KBase Challenges](#kbase-challenges)  
 
 ## <a name="background"></a>Background and automated testing
 
