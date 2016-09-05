@@ -1,4 +1,8 @@
+Document Status: [Draft|**Proposal**]
+
 # Making Repo Travis-CI and Coveralls Compliant
+*Contributed by Rich*
+
 This document will walk through the steps involved in activating Travis-CI for continuous, automated testing, along with Coveralls for reporting code coverage of tests.
 
 [Background and automated testing](#background)  
