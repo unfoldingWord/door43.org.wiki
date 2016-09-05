@@ -7,7 +7,7 @@ These steps were used to setup, test and deploy Lambda functions which use AWS s
 
 ### Configure a repo at travis-ci.org with AWS Credentials
 
-First a repo that will Travis-CI for testing and deployment needs to be activated by going to travis-ci.org (see [Making Repo Travis CI and Coveralls Compliant](https://github.com/unfoldingWord-dev/door43.org/wiki/Making-Repo-Travis-CI-and-Coveralls-Compliant) for details). 
+First a repo that will Travis-CI for testing and deployment needs to be activated by going to https://travis-ci.org (see [Making Repo Travis CI and Coveralls Compliant](https://github.com/unfoldingWord-dev/door43.org/wiki/Making-Repo-Travis-CI-and-Coveralls-Compliant) for details). 
 
 Next, go to the settings for that repo a https://travis-ci.org/<repo>/settings. Here environment variables that will be accessible when a repo is installed and tested. For each branch that has different AWS credentials, make three variables prefixed with the branch name and in all lowercase such as follows:
 
