@@ -50,16 +50,6 @@ python:
   - "3.5"
 ```
 
-Next we can configure Travis-CI to only integrate with certain branches. The `branches:` command gives a list of which branches to run tests against, and can generate a separate test result for each (default is only master).
-
-```
-branches:
-  only:
-  - master
-  - staging
-  - develop
-```
-
 Finally, the `script:` command is the command to run to perform the tests, and its output is used to judge whether tests pass. This can be any valid command, though `make test` might be the most common. Tests are judged to have passed only if the script finishes with exit code 0.
 
 For Python, [see an example in the Travis-CI docs](https://docs.travis-ci.com/user/languages/python#Specifying-Test-Script))
@@ -108,4 +98,3 @@ Much like it says, if the tests are successful, then the coveralls option gets r
 The configuration step can be much trickier. The short version is that your test results must create a file called `.coverage` in the root of your repo directory. The `coveralls` command sends that file to the Coveralls server for processing.
 
 Fortunately, the [Coveralls documentation](https://coveralls.zendesk.com/hc/en-us) includes instructions and examples for working with most modern languages.
-
