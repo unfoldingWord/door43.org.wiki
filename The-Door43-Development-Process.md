@@ -4,6 +4,7 @@ Document Status: [**Draft**|Proposal|Accepted]
 
 1. Fork the repository into your own Github account.
 2. Clone the main repository to your computer.
+3. Configure your git client to `autocrlf`. Instructions can be found [here](https://help.github.com/articles/dealing-with-line-endings/). All files should be pushed to Github with Unix line endings (`LF`, not `CRLF`).
 3. Configure your git client to use Git-Flow for this repository, at least master, develop and feature branches. Instructions for setting up Git-Flow using SmartGit are [here](https://blogs.endjin.com/2015/01/using-smartgit-to-follow-the-gitflow-branching-and-workflow-model/). If you prefer SourceTree, there is a tutorial [here](https://blog.sourcetreeapp.com/2012/08/01/smart-branching-with-sourcetree-and-git-flow/).
 4. Add your forked copy of the repository as another remote. Name it “myfork.”
 5. Create a feature branch locally from origin/develop. Name it the same as the Github issue (i.e. “Issue-134”).
