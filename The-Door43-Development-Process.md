@@ -10,7 +10,7 @@ Document Status: [**Draft**|Proposal|Accepted]
 
 ## Development Workflow
 
-1. Write at least one unit test that fails, but that would pass if you had already completed the task. For a new feature this will verify your code implements all the requirements for the feature. If the task is a bug fix, make sure the tests fail for the right reason (because of the bug) and when you have finish the task they will prove you actually fixed the bug.
+1. Write at least one unit test that fails, but that would pass if you had already completed the task. For a new feature this will verify your code implements all the requirements for the feature. If the task is a bug fix, make sure the tests fail for the right reason (because of the bug) and when you have finished the task they will prove you actually fixed the bug.
 2. Write code to implement the feature or fix the bug.
 3. Run all the unit tests. Write more if you discover a new scenario that should be tested.
 4. If you find another bug/problem, write up a separate issue for it. Do not add it to your current task.
