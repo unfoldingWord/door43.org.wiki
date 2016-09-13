@@ -45,15 +45,23 @@ To list your jobs, perform the following example.  Note that if you haven't crea
 
 Request:
 ```
-GET https://api.door43.org/tx/job
+GET https://api.door43.org/tx/job?user_token=<gogs_user_token>
 ```
+or
+
+POST https://api.door43.org/tx/job
+
+{
+    "user_token": "<gogs_user_token>"
+}
+
 Response:
 ```
 200 OK
 {
     "job": [
         {
-            "job_id": "413a167929d2752d34539ce315c614022e495f7694308b3f08f180d33f6322ea",
+            "job_id": "b2df28c8-7696-11e6-a03d-278f51ff8a84",
             "created_at": "2016-12-27T16:32:00Z",
             "eta": "2016-12-27T16:33:00Z",
             "callback": "https://your.url/for_job_complete_update",
@@ -65,7 +73,7 @@ Response:
             },
             "links": [
                 {
-                    "href": "/job/413a167929d2752d34539ce315c614022e495f7694308b3f08f180d33f6322ea",
+                    "href": "/job/f9912771-768b-11e6-9f9b-2bbf72889dc8",
                     "rel": "self"
                     "method": "GET"
                 }
@@ -88,13 +96,14 @@ Your request should contain a link to the source file(s) to be converted.  The t
 
 You may provide a `callback` URL, which should be an endpoint that you want tX to make a POST request to that will notify your code that the conversion job is complete.  This is optional, your client is also free to GET the `output` URL as many times as you like until the content is available.
 
-An example of the JSON object may be seen below:
+An example of the JSON object may be seen below (user_token can be in the URL or the JSON payload):
 
 Request:
 ```
-POST https://api.door43.org/tx/job
+POST https://api.door43.org/tx/job?user_token=<gogs_user_token>
 
 {
+    "user_token": "<gogs_user_token>",
     "resource_type": "obs",
     "input_format": "md",
     "output_format": "pdf",
@@ -110,7 +119,7 @@ Response:
 201 Created
 {
     "job": {
-        "job_id": "413a167929d2752d34539ce315c614022e495f7694308b3f08f180d33f6322ea",
+        "job_id": "b2df28c8-7696-11e6-a03d-278f51ff8a84",
         "created_at": "2016-12-27T16:32:00Z",
         "eta": "2016-12-27T16:33:00Z",
         "source": "https://git.door43.org/username/project/archive/master.zip",
@@ -147,7 +156,7 @@ Note that if you specify invalid options in your request then you will receive a
 Response
 ```
 {
-    "error": "resource_type unknown",
+    "errorMessage": "resource_type unknown",
 }
 ```
 
