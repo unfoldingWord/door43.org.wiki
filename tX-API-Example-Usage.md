@@ -104,6 +104,7 @@ POST https://api.door43.org/tx/job?user_token=<gogs_user_token>
 
 {
     "user_token": "<gogs_user_token>",
+    "identifier": "[(optional) your unique identifier for the job that will be sent back with the callback]",
     "resource_type": "obs",
     "input_format": "md",
     "output_format": "pdf",
@@ -127,7 +128,7 @@ Response:
         "resource_type": "obs",
         "input_format": "md",
         "output_format": "pdf",
-        "output":  "https://cdn.door43.org/tx/jobs/413a167929d2752d34539ce315c614022e495f7694308b3f08f180d33f6322ea",
+        "output":  "https://cdn.door43.org/tx/jobs/b2df28c8-7696-11e6-a03d-278f51ff8a84.zip",
         "output_expiration": "2016-12-28T16:32:00Z",
         "options": {
             "line_spacing": "120%"
@@ -135,7 +136,7 @@ Response:
 
         "links": [
             {
-                "href": "/jobs/413a167929d2752d34539ce315c614022e495f7694308b3f08f180d33f6322ea",
+                "href": "/jobs/b2df28c8-7696-11e6-a03d-278f51ff8a84",
                 "rel": "self"
                 "method": "GET"
             }
@@ -164,4 +165,22 @@ Response
 
 To get the output from your conversion job, simply make a request to the `output` URL recorded above.  If the document is not available yet then the server will return a `404 Not Found` message.
 
-If you provided a `callback` URL then tX will notify your code when the output file is available.
+If you provided a `callback` URL then tX will notify your code when the output file is available with a JSON in the body of a POST to your callback such as the following:
+
+```
+{
+    "job_id": "b2df28c8-7696-11e6-a03d-278f51ff8a84",
+    "identifier": "<the unique identifier you sent in the job request if you specified one>",
+    "success": true, # true = was able to convert files even if had warnings, false = failed to convert
+    "status": "success", # See "Job Status" 
+    "message": "Converted successful", # A message about the status
+    "output":  "https://cdn.door43.org/tx/jobs/b2df28c8-7696-11e6-a03d-278f51ff8a84.zip",
+    "output_expiration": "2016-12-28T16:32:00Z",
+    "log": ['Started converstion', ..., "Completed conversion"],
+    "warnings": [],
+    "errors": [],
+    "created_at": "2016-12-27T16:32:00Z",
+    "started_at": "2016-12-27T16:32:21Z",
+    "ended_at": "2016-12-27T16:33:13Z"
+}
+```
