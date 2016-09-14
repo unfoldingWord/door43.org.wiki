@@ -27,12 +27,12 @@ Response:
     "version": "1",
     "links": [
         {
-            "href": "/job",
+            "href": "https://api.door43.org/tx/job",
             "rel": "list",
             "method": "GET"
         },
         {
-            "href": "/job",
+            "href": "https://api.door43.org/tx/job",
             "rel": "create",
             "method": "POST"
         },
@@ -73,7 +73,7 @@ Response:
             },
             "links": [
                 {
-                    "href": "/job/f9912771-768b-11e6-9f9b-2bbf72889dc8",
+                    "href": "https://api.door43.org/tx/job/f9912771-768b-11e6-9f9b-2bbf72889dc8",
                     "rel": "self"
                     "method": "GET"
                 }
@@ -82,7 +82,7 @@ Response:
     ]
     "links": [
         {
-            "href": "/job",
+            "href": "https://api.door43.org/tx/job",
             "rel": "create",
             "method": "POST"
         }
@@ -136,7 +136,7 @@ Response:
 
         "links": [
             {
-                "href": "/jobs/b2df28c8-7696-11e6-a03d-278f51ff8a84",
+                "href": "https://api.door43.org/tx/job/b2df28c8-7696-11e6-a03d-278f51ff8a84",
                 "rel": "self"
                 "method": "GET"
             }
@@ -144,7 +144,7 @@ Response:
     },
     "links": [
         {
-            "href": "/job",
+            "href": "https://api.door43.org/tx/job",
             "rel": "list",
             "method": "GET"
         },
