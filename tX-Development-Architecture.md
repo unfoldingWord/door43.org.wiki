@@ -49,14 +49,14 @@ We want our code to not know/care if it is running in production or development 
 
 So that the clients, tx-manager and convert modules don't have to worry about this, everything that varies from environment will be set up in the API Gateway Stage Variables. These are variables we set up in AWS for a particular API's URL. Along with the payload sent by the requesting client, these variables will also be put into the "event" variable in the Lambda handle function.
 
-For example, such variables may be:
-  * cdn_bucket = "test-cdn.door43.org" or "cdn.door43.org"
-  * api_bucket = "test-api.door43.org" or "api.door43.org"
-  * door43_bucket = "test-door43.org" or "door43.org"
-  * gogs_user_token = "&lt;a user token from test.door43.org:3000&gt;" or "&lt;a user token from git.door43.org&gt;"
+For example, such variables may be (development | production):
+  * cdn_bucket = "test-cdn.door43.org" | "cdn.door43.org"
+  * api_bucket = "test-api.door43.org" | "api.door43.org"
+  * door43_bucket = "test-door43.org" o| "door43.org"
+  * api_url = "https://test-api.door43.org" | "https://api.door43.org"
+  * gogs_user_token = "&lt;a user token from test.door43.org:3000&gt;" | "&lt;a user token from git.door43.org&gt;"
   * gogs_username = "&lt;username of the above user_token&gt;"
-  * api_url = "&lt;URL of all APIs&gt;"
-  * env = "development" or "production" (just in case you want to still do something different based on environment in your code)
+  * env = "dev" or "prod" (just in case you want to still do something different based on environment in your code)
 
 ### Development Environment
 
