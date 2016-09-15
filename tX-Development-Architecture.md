@@ -176,7 +176,7 @@ Conversion modules MAY support these options:
 * `"toc_levels": [1, 2, 3, 4, ...]` - To specify how many heading levels you want to appear in your TOC.
 * `"page_margins": { "top": ".5in","right": ".5in","bottom": ".5in","left": ".5in" }` - If you want to override the default page margins for PDF or DOCX output.
 
-### Deploying Modules
+#### Deploying Modules
 
 Each module is initially deployed to AWS Lambda via the `apex` command.  After this, Travis CI is configured to manage continuous deployment of the module (see [Deploying to AWS from Travis CI](https://github.com/unfoldingWord-dev/door43.org/wiki/Deploying-to-AWS-from-Travis-CI)).
 
@@ -192,7 +192,7 @@ The deployment process looks like this:
 * Merged into `develop` until automated testing passes and it integrates correctly in `development`.
 * Merged into `master` which triggers the auto-deployment
 
-### Registering a Module
+#### Registering a Module
 
 Every module (except `tx-manager`) MUST register itself with `tx-manager`.  A module MUST provide the following information to `tx-manager`:
 
