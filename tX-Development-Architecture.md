@@ -273,13 +273,13 @@ When a Gogs webhook is triggered:
   * Identifies the Resource Type (via name of repo or `manifest.json` file)
   * Formats the request (turns the repo into valid Markdown or USFM file(s), then creates a zip file with the files being in the root of the archive)
   * Sends the valid data (in zip format) through an API call to the [tX Manager Module](#tx-manager-module), requesting HTML output, which it then should get a confirmation (JSON) that the job has been queued ('status' = 'requested')
-  * Uploads an initial `build_log.json` file to the `cdn.door43.org` bucket as `u/&lt;owner&gt;/&lt;repo&gt;/&lt;commit&gt;/build_log.json` with information returned from the call to the tX Manager (this file will be updated when job is completed)
-  * Uploads the repo's `manifest.json` file to the `cdn.door43.org` bucket as `u/&lt;owner&gt;/&lt;repo&gt;/&lt;commit&gt;/manifest.json`
+  * Uploads an initial `build_log.json` file to the `cdn.door43.org` bucket as `u/<owner>/<repo>/<commit>/build_log.json` with information returned from the call to the tX Manager (this file will be updated when job is completed)
+  * Uploads the repo's `manifest.json` file to the `cdn.door43.org` bucket as `u/<owner>/<repo>/<commit>/manifest.json`
   * Returns its own JSON response which will be seen in the Gogs' webhook request results, stating the request was made, the source ZIP and the expected output ZIP locations
 
 When callback is made:
-  * Extract each file from the resulting output ZIP file to the `cdn.door43.org` bucket with the prefix key of `u/&lt;owner&gt;/&lt;repo&gt;/&lt;commit&gt;/`
-  * Updates the `u/&lt;owner&gt;/&lt;repo&gt;/&lt;commit&gt;/build_log.json` in the `cdn.door43.org` bucket with the information given by tX Manager through the callback (e.g. conversion status, log, warnings, errors, timestamps, etc.)
+  * Extract each file from the resulting output ZIP file to the `cdn.door43.org` bucket with the prefix key of `u/<owner>/<repo>/<commit>/`
+  * Updates the `u/<owner>/<repo>/<commit>/build_log.json` in the `cdn.door43.org` bucket with the information given by tX Manager through the callback (e.g. conversion status, log, warnings, errors, timestamps, etc.)
 
 tX Webhook Client does NOT concern itself with:
   * Converting files for presentation on `door43.org`
@@ -288,7 +288,7 @@ tX Webhook Client does NOT concern itself with:
 
 The [tX Door43 Module](https://github.com/unfoldingWord-dev/tx-door43) contains processes that will update the `door43.org` bucket/site when conversion jobs are completed. It works behind the scenes, so is not an API. Its tasks include:
 
-  * convert the files for presentation on `door43.org` when a conversion job is completed and files have been deployed to the `cdn.door43.org` bucket, applying a template and other styling and JavaScript, and deploy them to the `door43.org` bucket, prefixed with `u/&lt;owner&gt;/&lt;repo&gt;/&lt;commit&gt;`
+  * convert the files for presentation on `door43.org` when a conversion job is completed and files have been deployed to the `cdn.door43.org` bucket, applying a template and other styling and JavaScript, and deploy them to the `door43.org` bucket, prefixed with `u/<owner>/<repo>/<commit>`
   * Update stats of a project or revision such as views, followers and stars from `git.door43.org`
 
 
