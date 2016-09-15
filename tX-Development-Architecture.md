@@ -82,15 +82,15 @@ The `master` branch for each repo should automatically deploy to this account an
 
 Every part of tX is broken into components referred to as `tX modules`.  Each tX module has one or more functions that it provides to the overall system.  The list of tX modules is given here, with a full description in its respective heading below.
 
-* [tX Webhook Client](https://github.com/unfoldingWord-dev/tx-webhook) - Handles webhooks from git.door43.org (Gogs) to format the repo files, massaging them based on resource and format into a flat directory structure and zips it up to invoke a job request with the [tX Management Module](#tx-manager-module).
-* [tX Management Module](#tx-manager-module) - Manages the registration of [conversion modules](#tx-conversion-modules) and handles job requests for conversions. Makes a callback to the [client](#tx-webhook-client) when conversion job is complete.
+* [tX Webhook Client](#tx-webhook-client) - Handles webhooks from git.door43.org (Gogs) to format the repo files, massaging them based on resource and format into a flat directory structure and zips it up to invoke a job request with the [tX Manager Module](#tx-manager-module).
+* [tX Manager Module](#tx-manager-module) - Manages the registration of [conversion modules](#tx-conversion-modules) and handles job requests for conversions. Makes a callback to the [client](#tx-webhook-client) when conversion job is complete.
 * [tX Authorization Module](#tx-authorization-module) (actually just the python-gogs-client)
 * [tX Conversion Modules](#tx-conversion-modules) - modules that handle the conversion from one file format to another of one or more resources
-* [tX Door43 Module](#tx-door43-module) - When a conversion job is completed, it is invoked to make the converted file accessible through the live.door43.org site, setting up a new revision page for the corresponding Gogs repository. It also maintain stats on the particular project or project revision, such as views and stars
+* [tX Door43 Module](#tx-door43-module) - When a conversion job is completed, it is invoked to make the converted file accessible through the door43.org site, setting up a new revision page for the corresponding Gogs repository. It also maintain stats on the particular project or project revision, such as views and stars
 
-### tX Management Module
+### tX Manager Module
 
-The [tX Management Module](https://github.com/unfoldingWord-dev/tx-manager) provides access to three functions:
+The [tX Manager Module](https://github.com/unfoldingWord-dev/tx-manager) provides access to three functions:
 
 * Maintains the registry for all [tX Conversion Modules](#tx-conversion-modules)
 * Authorization for requests via the [`tx-auth` module](#tx-authorization-module)
@@ -282,7 +282,7 @@ When callback is made:
   * Extract each file from the resulting output ZIP file to the cdn.door43.org bucket with the prefix key of u/<owner>/<repo>/<commit>/
   * Updates the u/<owner>/<repo>/<commit>/build_log.json in the cdn.door43.org bucket with the information given by tX Manager through the callback (e.g. conversion status, log, warnings, errors, timestamps, etc.)
 
-tX Webhook does NOT concern itself with:
+tX Webhook Client does NOT concern itself with:
   * Converting files for presentation on door43.org
 
 ### tX Door43 Module
