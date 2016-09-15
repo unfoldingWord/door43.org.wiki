@@ -55,7 +55,7 @@ For example, such variables may be:
   * door43_bucket = "test-door43.org" or "door43.org"
   * gogs_user_token = "&lt;a user token from test.door43.org:3000&gt;" or "&lt;a user token from git.door43.org&gt;"
   * gogs_username = "&lt;username of the above user_token&gt;"
-  * tx_manager_url = "&lt;URL of the tx-manager API Gateway&gt;"
+  * api_url = "&lt;URL of all APIs&gt;"
   * env = "development" or "production" (just in case you want to still do something different based on environment in your code)
 
 ### Development Environment
@@ -82,37 +82,49 @@ The `master` branch for each repo should automatically deploy to this account an
 
 Every part of tX is broken into components referred to as `tX modules`.  Each tX module has one or more functions that it provides to the overall system.  The list of tX modules is given here, with a full description in its respective heading below.
 
-* [tX Management Module](https://github.com/unfoldingWord-dev/tx-manager)
-* [tX Authorization Module](https://github.com/unfoldingWord-dev/python-gogs-client) (actually just the python-gogs-client)
-* tX Conversion Modules, including:
-  * [tx-md2pdf](https://github.com/unfoldingWord-dev/tx-md2pdf) - Converts Markdown to PDF
-  * [tx-md2docx](https://github.com/unfoldingWord-dev/tx-md2docx) - Converts Markdown to DOCX
-  * [tx-md2html](https://github.com/unfoldingWord-dev/tx-md2html) - Converts Markdown to HTML
-  * [tx-usfm2pdf](https://github.com/unfoldingWord-dev/tx-usfm2pdf) - Converts USFM to PDF
-  * [tx-usfm2docx](https://github.com/unfoldingWord-dev/tx-usfm2docx) - Converts USFM to DOCX
-  * [tx-usfm2html](https://github.com/unfoldingWord-dev/tx-usfm2html) - Converts USFM to HTML
+* [tX Webhook Client](https://github.com/unfoldingWord-dev/tx-webhook) - Handles webhooks from git.door43.org (Gogs) to format the repo files, massaging them based on resource and format into a flat directory structure and zips it up to invoke a job request with the [tX Management Module](#tx-manager-module).
+* [tX Management Module](#tx-manager-module) - Manages the registration of [conversion modules](#tx-conversion-modules) and handles job requests for conversions. Makes a callback to the [client](#tx-webhook-client) when conversion job is complete.
+* [tX Authorization Module](#tx-authorization-module) (actually just the python-gogs-client)
+* [tX Conversion Modules](#tx-conversion-modules) - modules that handle the conversion from one file format to another of one or more resources
+* [tX Door43 Module](#tx-door43-module) - When a conversion job is completed, it is invoked to make the converted file accessible through the live.door43.org site, setting up a new revision page for the corresponding Gogs repository. It also maintain stats on the particular project or project revision, such as views and stars
 
 ### tX Management Module
 
 The [tX Management Module](https://github.com/unfoldingWord-dev/tx-manager) provides access to three functions:
 
-* Maintains the registry for all modules in tX
-* Authorization for requests via the `tx-auth` module
-  * Accepts user credentials via `HTTP Basic Auth` (over HTTPS)
-  * Counts requests made by each token
-  * Blocks access if requests per minute reaches a certain threshold
-* Handles the public API paths that modules register
-* Job queue management and rendered file presentation
+* Maintains the registry for all [tX Conversion Modules](#tx-conversion-modules)
+* Authorization for requests via the [`tx-auth` module](#tx-authorization-module)
+  * Accepts user credentials via `HTTP Basic Auth` (over HTTPS) to verify the calling client is a gogs user
+  * Counts requests made by each token [not implemented]
+  * Blocks access if requests per minute reaches a certain threshold [not implemented]
+  * Handles the public API paths that a tX Convertion modules register
+  * Job queue management. Accepts job requests with parameters given to it, the most important being a URL to a zip file of the source files, the resource type, input format, and output format. These files must be in a flat ZIP file (no sub-directories, at least not for the files of the input format), conforming to what the tX Converter expects
+  * Makes a callback to client when job is completed or has failed, if a callback URL was given by the client when the job was requested
+
+The tX manager does NOT concern itself with:
+  * Gogs repositories
+  * Door43.org pages
 
 ### tX Authorization Module
 
 The [tX Authorization Module](https://github.com/unfoldingWord-dev/python-gogs-client) is an `authorization` module for the tX system.  In reality, this is just the python-gogs-client.  The `tx-manager` module uses it to perform authorization of request. The module handles the following:
 
-* Grants access to the API based on Gogs tokens
+* Grants access to the API based on a Gogs user token
 
 ### tX Conversion Modules
 
-Each conversion module accepts a specific type of text format as its input and the module returns a specific type of output document.  For example, there is a `md2pdf` module that converts Markdown text into a rendered PDF.  The conversion modules also require that you specify the resource type, which affects the formatting of the output document.
+Conversion modules include:
+  * [tx-md2html](https://github.com/unfoldingWord-dev/tx-md2html) - Converts Markdown to HTML (obs, ta*, tn*, tw*, tq*)
+  * [tx-md2pdf](https://github.com/unfoldingWord-dev/tx-md2pdf)* - Converts Markdown to PDF (obs, ta, tn, tw, tq)
+  * [tx-md2docx](https://github.com/unfoldingWord-dev/tx-md2docx)* - Converts Markdown to DOCX (obs, ta, tn, tw, tq)
+  * [tx-md2epub](https://github.com/unfoldingWord-dev/tx-md2epub)* - Converts Markdown to ePub (obs, ta, tn, tw, tq)
+  * [tx-usfm2html](https://github.com/unfoldingWord-dev/tx-usfm2html) - Converts USFM to HTML (bible)
+  * [tx-usfm2pdf](https://github.com/unfoldingWord-dev/tx-usfm2pdf)* - Converts USFM to PDF (bible)
+  * [tx-usfm2docx](https://github.com/unfoldingWord-dev/tx-usfm2docx)* - Converts USFM to DOCX (bible)
+  * [tx-usfm2epub](https://github.com/unfoldingWord-dev/tx-usfm2epub)* - Converts USFM to ePub (bible)
+*Not yet implemented
+
+Each conversion module accepts a specific type of text format as its input and the module returns a specific type of output document.  For example, there is a [`md2pdf`](https://github.com/unfoldingWord-dev/tx-md2pdf) module that converts Markdown text into a rendered PDF.  The conversion modules also require that you specify the resource type (e.g. obs, ta, tn, tw or tq), which affects the formatting of the output document.
 
 #### Input Format Types
 
@@ -252,16 +264,33 @@ Response:
 }
 ```
 
-## tX Webhook Client
+### tX Webhook Client
 
-The [tX Webhook Client](https://github.com/unfoldingWord-dev/tx-webhook) is a client to tX.  The purpose of this client is to pre-process the `git` repos from Gogs' webhook notifications, send them through tX, and upload the resulting HTML files to the door43.org site.  The process looks like this:
+The [tX Webhook Client](https://github.com/unfoldingWord-dev/tx-webhook) is a client to tX.  The purpose of this client is to pre-process the `git` repos from Gogs' webhook notifications, send them through tX, and upload the resulting HTML files to our CDN bucket.  The process looks like this:
 
-* Accepts the default webhook notification from `git.door43.org`
-* Gets the data from the repository (via HTTPS request)
-* Identifies the Resource Type (via name of repo or `manifest.json` file)
-* Formats the request (turns the repo into valid Markdown or USFM, then creates a zip file)
-* Sends the valid data (in zip format) through tX, requesting HTML output
-* Gets the resulting HTML file and uploads it to the door43.org S3 bucket
+When webhook is triggered:
+  * Accepts the default webhook notification from `git.door43.org`
+  * Gets the data from the repository for the given commit (via HTTPS request that returns a zip file)
+  * Identifies the Resource Type (via name of repo or `manifest.json` file)
+  * Formats the request (turns the repo into valid Markdown or USFM file(s), then creates a zip file with the files being in the root of the archive)
+  * Sends the valid data (in zip format) through an API call to the [tX Manager Module](#tx-manager-module), requesting HTML output, which it then should get a confirmation (JSON) that the job has been queued ('status' = 'requested')
+  * Uploads an initial build_log.json file to the cdn.door43.org bucket as u/<owner>/<repo>/<commit>/build_log.json with information returned fom the call to the tX Manager (will be updated when job is completed)
+  * Uploads the repo's manifest.json file to the cdn.door43.org bucket as u/<owner>/<repo>/<commit>/manifest.json
+  * Returns its own JSON response which will be seen in the Gogs' webhook request results, stating the request was made, the source ZIP and the expected output ZIP locations
+
+When callback is made:
+  * Extract each file from the resulting output ZIP file to the cdn.door43.org bucket with the prefix key of u/<owner>/<repo>/<commit>/
+  * Updates the u/<owner>/<repo>/<commit>/build_log.json in the cdn.door43.org bucket with the information given by tX Manager through the callback (e.g. conversion status, log, warnings, errors, timestamps, etc.)
+
+tX Webhook does NOT concern itself with:
+  * Converting files for presentation on door43.org
+
+### tX Door43 Module
+
+The [tX Door43 Module](https://github.com/unfoldingWord-dev/tx-door43) contains processes that will update the door43.org bucket/site when conversion jobs are completed. It works behind the scenes, so is not an API. Its tasks include:
+
+  * When a conversion job is completed and files have been deployed to the cdn.door43.org bucket, it will convert the files for presentation in door43.org, applying a template and other styling and JavaScript, and deploy them to the door43.org bucket
+  * Update stats of a project or revision such as views, followers and stars
 
 
 ## Including Python Packages in a Lambda Function
