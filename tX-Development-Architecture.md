@@ -114,15 +114,14 @@ The [tX Authorization Module](https://github.com/unfoldingWord-dev/python-gogs-c
 ### tX Conversion Modules
 
 Conversion modules include:
-  * [tx-md2html](https://github.com/unfoldingWord-dev/tx-md2html) - Converts Markdown to HTML (obs, ta*, tn*, tw*, tq*)
-  * [tx-md2pdf](https://github.com/unfoldingWord-dev/tx-md2pdf)* - Converts Markdown to PDF (obs, ta, tn, tw, tq)
-  * [tx-md2docx](https://github.com/unfoldingWord-dev/tx-md2docx)* - Converts Markdown to DOCX (obs, ta, tn, tw, tq)
-  * [tx-md2epub](https://github.com/unfoldingWord-dev/tx-md2epub)* - Converts Markdown to ePub (obs, ta, tn, tw, tq)
+  * [tx-md2html](https://github.com/unfoldingWord-dev/tx-md2html) - Converts Markdown to HTML (obs, ta, tn, tw, tq)
+  * [tx-md2pdf](https://github.com/unfoldingWord-dev/tx-md2pdf) - Converts Markdown to PDF (obs, ta, tn, tw, tq)
+  * [tx-md2docx](https://github.com/unfoldingWord-dev/tx-md2docx) - Converts Markdown to DOCX (obs, ta, tn, tw, tq)
+  * [tx-md2epub](https://github.com/unfoldingWord-dev/tx-md2epub) - Converts Markdown to ePub (obs, ta, tn, tw, tq)
   * [tx-usfm2html](https://github.com/unfoldingWord-dev/tx-usfm2html) - Converts USFM to HTML (bible)
-  * [tx-usfm2pdf](https://github.com/unfoldingWord-dev/tx-usfm2pdf)* - Converts USFM to PDF (bible)
-  * [tx-usfm2docx](https://github.com/unfoldingWord-dev/tx-usfm2docx)* - Converts USFM to DOCX (bible)
-  * [tx-usfm2epub](https://github.com/unfoldingWord-dev/tx-usfm2epub)* - Converts USFM to ePub (bible)
-*Not yet implemented
+  * [tx-usfm2pdf](https://github.com/unfoldingWord-dev/tx-usfm2pdf) - Converts USFM to PDF (bible)
+  * [tx-usfm2docx](https://github.com/unfoldingWord-dev/tx-usfm2docx) - Converts USFM to DOCX (bible)
+  * [tx-usfm2epub](https://github.com/unfoldingWord-dev/tx-usfm2epub) - Converts USFM to ePub (bible)
 
 Each conversion module accepts a specific type of text format as its input and the module returns a specific type of output document.  For example, there is a [`md2pdf`](https://github.com/unfoldingWord-dev/tx-md2pdf) module that converts Markdown text into a rendered PDF.  The conversion modules also require that you specify the resource type (e.g. obs, ta, tn, tw or tq), which affects the formatting of the output document.
 
