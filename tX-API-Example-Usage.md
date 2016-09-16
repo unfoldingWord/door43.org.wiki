@@ -104,7 +104,6 @@ POST https://api.door43.org/tx/job?user_token=<gogs_user_token>
 
 {
     "user_token": "<gogs_user_token>",
-    "identifier": "[(optional) your unique identifier for the job that will be sent back with the callback]",
     "resource_type": "obs",
     "input_format": "md",
     "output_format": "pdf",
@@ -133,7 +132,8 @@ Response:
         "options": {
             "line_spacing": "120%"
         },
-
+        "status": "requested",
+        "success": null,
         "links": [
             {
                 "href": "https://api.door43.org/tx/job/b2df28c8-7696-11e6-a03d-278f51ff8a84",
