@@ -1,5 +1,6 @@
 # Welcome to the door43.org dev wiki!
 
+Interested in where we are going?  See the [Roadmap](https://github.com/unfoldingWord-dev/door43.org/wiki/New-Door43-Roadmap).
 
 ## Documents
 
