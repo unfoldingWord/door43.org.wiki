@@ -17,6 +17,6 @@ Thread 2
  * Callback function, if conversion was a success, unpacks the 'output' ZIP into cdn.door43.org/u/<owner_of_repo>/<repo_name>/<commit_10_chars> and puts the info about the job in build_log.json in the same directory, as well as the manifest.json file of the repo if there is one (S3)
  * Callback triggers the Door43 deploy with job payload at api.door43.org/deploy (Lambda)
  * Door43 Deploy function templates the raw converted files based on resource_type and uploads those files, the build_log.json, the manifest.json and a project.json of all project commits to door43.org/u/<owner_of_repo>/<repo_name>/<commit_id> (S3)
-  * Door43 returns to Callback, Callback ends (END)
+ * Door43 returns to Callback, Callback ends (END)
 
 Note: Output of all Lambda functions can be viewed from their "Monitor" tab.
