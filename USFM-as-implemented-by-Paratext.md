@@ -26,4 +26,4 @@ Note styles are a little different. The opening note tag requires a closing tag,
 
     \f + \fr 5.12: \fk make me clean: \ft This disease was considered to make a person ritually unclean.\f*
 
-The most notable exception to these rules is verse markers, `\v`. There is no closing marker for a verse. A verse is closed by the next verse marker, a chapter marker, or the end of the book. 
+The most notable exception to these rules is the verse marker, `\v`. Even though the verse marker is a character style, there is no closing marker. A verse is closed by the next verse marker, a chapter marker, or the end of the book. 
