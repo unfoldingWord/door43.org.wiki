@@ -7,7 +7,7 @@
 
 ### Things to keep in mind
 
-__There are 3 broad categories of USFM tags, "paragraph styles" and "character styles."__
+__There are 3 broad categories of USFM tags, "paragraph styles", "character styles" and "note styles."__
 
 1. _Paragraph styles_ are what the name suggests - when it is printed there will be a line break at the end. These tags cannot be nested inside other tags. A paragraph style tag always closes the previous paragraph style block.
 2. _Character styles_ are inline elements that are contained within a paragraph style block. Unlike paragraph style tags, character style tags can be nested inside other tags. When this occurs, a closing tag is required. The closing tag is formed by appending an asterisk to the opening tag, for example, the `\em` tag is closed by `\em*`.
