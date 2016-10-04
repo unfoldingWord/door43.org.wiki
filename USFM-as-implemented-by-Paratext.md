@@ -18,7 +18,7 @@ __There are 3 broad categories of USFM tags, "paragraph styles", "character styl
 
 ### Paratext implementation
 
-The most obvious deviation from the standard is Paratext does not require ending or closing markers in many situations. For paragraph styles (\p, \q etc) closing tags are never used since paragraphs cannot be nested; a paragraph style marker automatically closes the previous paragraph block. 
+The most obvious deviation from the published USFM standard is Paratext does not require ending or closing markers in many situations. For paragraph styles (\p, \q etc) closing tags are never used since paragraphs cannot be nested; a paragraph style marker automatically closes the previous paragraph block. 
 
 However, closing markers are required for most character styles. Since they can span paragraphs, character markers need to have an explicit closer.
 
