@@ -2,6 +2,8 @@ Document Status: [Draft|**Proposal**|Accepted]
 
 *Contributed by Ethan, from https://github.com/unfoldingWord-dev/door43.org/issues/210.*
 
+To be considered: https://github.com/simoncozens/sile/ .
+
 ## 1. Pandoc
 
 It seems to be possible to use pandoc in Lambda (see [here](https://claudiajs.com/tutorials/pandoc-lambda.html)). Assuming that pandoc's output are of sufficient quality, this seems to be the best option. It supports docx, pdf, and epub outputs.
