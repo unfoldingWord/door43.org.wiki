@@ -68,31 +68,36 @@ You can edit the current draft is at  http://jsoneditoronline.org/?id=23c65f3e7f
                   "package_version": "2.4",
                   "mime_type": "text/usfm",
                   "modified_at": 20151222120130,
-                  "url": "https://cdn.door43.org/en/gen/v3/ulb.usfm"
+                  "url": "https://cdn.door43.org/en/gen/v3/ulb.usfm",
+                  "sig": "https://cdn.door43.org/en/gen/v3/ulb.usfm.sig"
                 },
                 {
                   "package_version": "2.1.1",
                   "mime_type": "text/osis",
                   "modified_at": 20151222120130,
-                  "url": "https://cdn.door43.org/en/gen/v3/ulb.osis"
+                  "url": "https://cdn.door43.org/en/gen/v3/ulb.osis",
+                  "sig": "https://cdn.door43.org/en/gen/v3/ulb.osis.sig"
                 },
                 {
                   "package_version": "1.7",
                   "mime_type": "application/pdf",
                   "modified_at": 20151222120130,
-                  "url": "https://cdn.door43.org/en/gen/v3/ulb.pdf"
+                  "url": "https://cdn.door43.org/en/gen/v3/ulb.pdf",
+                  "sig": "https://cdn.door43.org/en/gen/v3/ulb.pdf.sig"
                 },
                 {
                   "package_version": "1.0",
                   "mime_type": "application/ts+book",
                   "modified_at": 20151222120130,
-                  "url": "https://cdn.door43.org/en/gen/v3/ulb.tsrc"
+                  "url": "https://cdn.door43.org/en/gen/v3/ulb.tsrc",
+                  "sig": "https://cdn.door43.org/en/gen/v3/ulb.tsrc.sig"
                 },
                 {
                   "package_version": "3",
                   "mime_type": "audio/mpeg",
                   "modified_at": 20151222120130,
-                  "url": "https://cdn.door43.org/en/gen/v3/ulb.mp3"
+                  "url": "https://cdn.door43.org/en/gen/v3/ulb.mp3",
+                  "sig": "https://cdn.door43.org/en/gen/v3/ulb.mp3.sig"
                 }
               ]
             },
@@ -131,31 +136,36 @@ You can edit the current draft is at  http://jsoneditoronline.org/?id=23c65f3e7f
                   "package_version": "2.4",
                   "mime_type": "text/usfm",
                   "modified_at": 20151222120130,
-                  "url": "https://cdn.door43.org/en/gen/v3/udb.usfm"
+                  "url": "https://cdn.door43.org/en/gen/v3/udb.usfm",
+                  "sig": "https://cdn.door43.org/en/gen/v3/udb.usfm.sig"
                 },
                 {
                   "package_version": "2.1.1",
                   "mime_type": "text/osis",
                   "modified_at": 20151222120130,
-                  "url": "https://cdn.door43.org/en/gen/v3/ulb.osis"
+                  "url": "https://cdn.door43.org/en/gen/v3/ulb.osis",
+                  "sig": "https://cdn.door43.org/en/gen/v3/udb.osis.sig"
                 },
                 {
                   "package_version": "1.7",
                   "mime_type": "application/pdf",
                   "modified_at": 20151222120130,
-                  "url": "https://cdn.door43.org/en/gen/v3/ulb.pdf"
+                  "url": "https://cdn.door43.org/en/gen/v3/ulb.pdf",
+                  "sig": "https://cdn.door43.org/en/gen/v3/udb.pdf.sig"
                 },
                 {
                   "package_version": "1.0",
                   "mime_type": "application/ts+book",
                   "modified_at": 20151222120130,
-                  "url": "https://cdn.door43.org/en/gen/v3/udb.tsrc"
+                  "url": "https://cdn.door43.org/en/gen/v3/udb.tsrc",
+                  "sig": "https://cdn.door43.org/en/gen/v3/udb.tsrc.sig"
                 },
                 {
                   "package_version": "3",
                   "mime_type": "audio/mpeg",
                   "modified_at": 20151222120130,
-                  "url": "https://cdn.door43.org/en/gen/v3/udb.mp3"
+                  "url": "https://cdn.door43.org/en/gen/v3/udb.mp3",
+                  "sig": "https://cdn.door43.org/en/gen/v3/udb.mp3.sig"
                 }
               ]
             },
@@ -194,7 +204,8 @@ You can edit the current draft is at  http://jsoneditoronline.org/?id=23c65f3e7f
                   "package_version": "1.0",
                   "mime_type": "application/ts+help",
                   "modified_at": 20151222120130,
-                  "url": "https://cdn.door43.org/en/gen/v3/tn.tsrc"
+                  "url": "https://cdn.door43.org/en/gen/v3/tn.tsrc",
+                  "sig": "https://cdn.door43.org/en/gen/v3/tn.tsrc.sig"
                 }
               ]
             },
@@ -233,7 +244,8 @@ You can edit the current draft is at  http://jsoneditoronline.org/?id=23c65f3e7f
                   "package_version": "1.0",
                   "mime_type": "application/ts+help",
                   "modified_at": 20151222120130,
-                  "url": "https://cdn.door43.org/en/gen/v3/tq.tsrc"
+                  "url": "https://cdn.door43.org/en/gen/v3/tq.tsrc",
+                  "sig": "https://cdn.door43.org/en/gen/v3/tq.tsrc.sig"
                 }
               ]
             }
@@ -282,7 +294,8 @@ You can edit the current draft is at  http://jsoneditoronline.org/?id=23c65f3e7f
                   "package_version": "1.0",
                   "mime_type": "application/ts+dict",
                   "modified_at": 20151222120130,
-                  "url": "https://cdn.door43.org/en/bible/v3/tw.tsrc"
+                  "url": "https://cdn.door43.org/en/bible/v3/tw.tsrc",
+                  "sig": "https://cdn.door43.org/en/gen/v3/tw.tsrc.sig"
                 }
               ]
             }
@@ -333,7 +346,8 @@ You can edit the current draft is at  http://jsoneditoronline.org/?id=23c65f3e7f
                   "package_version": "1.0",
                   "mime_type": "application/ts+man",
                   "modified_at": 20151222120130,
-                  "url": "https://cdn.door43.org/en/ta-translate/v3/vol1.tsrc"
+                  "url": "https://cdn.door43.org/en/ta-translate/v3/vol1.tsrc",
+                  "sig": "https://cdn.door43.org/en/ta-translate/v3/vol1.tsrc.sig"
                 }
               ]
             },
@@ -372,7 +386,8 @@ You can edit the current draft is at  http://jsoneditoronline.org/?id=23c65f3e7f
                   "package_version": "1.0",
                   "mime_type": "application/ts+man",
                   "modified_at": 20151222120130,
-                  "url": "https://cdn.door43.org/en/ta-translate/v3/vol2.tsrc"
+                  "url": "https://cdn.door43.org/en/ta-translate/v3/vol2.tsrc",
+                  "sig": "https://cdn.door43.org/en/ta-translate/v3/vol2.tsrc.sig"
                 }
               ]
             }
