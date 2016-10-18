@@ -446,6 +446,8 @@ Most of the catalog should be self explanatory. Below are further details about 
 
 * `languages > versification_labels`: provides human readable labels to the different versification systems available in the catalog. These labels may be used, for example, when a user imports raw content such as usfm and are given the opportunity to select the appropriate versification system.
 
+* slug cannot have underscores, see resource container spec thingy
+
 #Usages
 
 ##Translating
