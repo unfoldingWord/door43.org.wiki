@@ -1,5 +1,5 @@
 #Description
-The resource catalog provides a structured hierarchy of resources organized by languge and project. Resources may be available in a number of different formats from [Resource Containers](http://discourse.door43.org/t/resource-containers/53) which are highly structured translation modules, to binary outputs such as `pdf`.
+The resource catalog provides a structured hierarchy of resources organized by languge and project. Resources may be available in a number of different formats from [Resource Containers](http://resource-container.readthedocs.io/en/latest/index.html) which are highly structured translation modules, to binary outputs such as `pdf`.
 
 The catalog current provided in `JSON` format.
 
@@ -428,10 +428,10 @@ Most of the catalog should be self explanatory. Below are further details about 
 
 * `languages > projects > categories`: indicates the hierarchy under which the project is to be displayed. For example: the project `gen` would be nested under the `bible-ot` category when viewed in an application. Localized titles for each category are available in `languages > catalogs`.
 
-* `languages > projects > resources > type`: indicates the type of resource represented. See [Resource Containers](http://discourse.door43.org/t/resource-containers/53) for more information about resource types.
+* `languages > projects > resources > type`: indicates the type of resource represented. See [Resource Containers](http://resource-container.readthedocs.io/en/latest/index.html) for more information about resource types.
 
 * `languages > projects > resources > formats`: provides links to the resource content in a number of different formats.
- * The `mime_type` field indicates the type of content that is available. In particular, the `application/ts` formats are resource containers which will most often be used by translation apps such as translationStudio. The `[+suffix]` indicates the type of resource container being used. See [Resource Containers](http://discourse.door43.org/t/resource-containers/53) for more information.
+ * The `mime_type` field indicates the type of content that is available. In particular, the `application/ts` formats are resource containers which will most often be used by translation apps such as translationStudio. The `[+suffix]` indicates the type of resource container being used. See [Resource Containers](http://resource-container.readthedocs.io/en/latest/index.html) for more information.
 
 * `languages > projects > resources > status > translate_mode`: indicates how/if the resource is translatable. 
  * `all`: the resource is always translatable.
