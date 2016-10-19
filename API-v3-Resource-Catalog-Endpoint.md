@@ -12,7 +12,7 @@ The catalog current provided in `JSON` format.
 
 #Content
 
-The following is an example JSON catalog endpoint and is the reference guide.
+The following is an example JSON catalog endpoint and is the **in-progress** reference guide.
 
 ```
 {
@@ -21,375 +21,324 @@ The following is an example JSON catalog endpoint and is the reference guide.
       "slug": "en",
       "name": "English",
       "dir": "ltr",
-      "projects": [
+      "resources": [
         {
-          "name": "Genesis",
-          "desc": "",
-          "slug": "gen",
-          "icon": "https://cdn.door43.org/en/gen/v3/icon.jpg",
-          "sort": 1,
-          "categories": [
-            "bible-ot"
+          "slug": "en-ulb",
+          "name": "Unlocked Literal Bible",
+          "icon": "https://cdn.door43.org/en/ulb/v7/icon.jpg",
+          "status": {
+            "translate_mode": "all",
+            "checking_entity": [
+              "Wycliffe Associates"
+            ],
+            "checking_level": "3",
+            "comments": "",
+            "contributors": [
+              "Wycliffe Associates"
+            ],
+            "pub_date": "2016-10-03",
+            "license": "CC BY-SA",
+            "checks_performed": [
+              "keyword",
+              "metaphor",
+              "etc..."
+            ],
+            "source_translations": [
+              {
+                "language_slug": "en",
+                "resource_slug": "en-ulb",
+                "version": "7"
+              }
+            ],
+            "version": "7"
+          },
+          "formats": [
+            {
+              "mime_type_version": "2.4",
+              "mime_type": "text/zip+usfm",
+              "modified_at": 20151222120130,
+              "size": 2171200,
+              "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-usfm.zip",
+              "sig": "https://cdn.door43.org/en/ulb/v7/en-ulb-usfm.zip.sig"
+            },
+            {
+              "mime_type_version": "3",
+              "mime_type": "text/zip+mp3",
+              "bitrate": "64",
+              "modified_at": 20151222120130,
+              "size": 2171200,
+              "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-mp3-64kbps.zip",
+              "sig": "https://cdn.door43.org/en/ulb/v7/en-ulb-mp3-64kbps.zip.sig"
+            },
+            {
+              "mime_type_version": "3",
+              "mime_type": "text/zip+mp3",
+              "bitrate": "32",
+              "modified_at": 20151222120130,
+              "size": 2171200,
+              "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-mp3-32kbps.zip",
+              "sig": "https://cdn.door43.org/en/ulb/v7/en-ulb-mp3-32kbps.zip.sig"
+            }
           ],
-          "chunks_url": "https://cdn.door43.org/bible/gen/v7/chunks.json",
-          "resources": [
+          "projects": [
             {
-              "slug": "ulb",
-              "name": "Unlocked Literal Bible",
-              "type": "book",
-              "status": {
-                "translate_mode": "all",
-                "checking_entity": [
-                  "Wycliffe Associates"
-                ],
-                "checking_level": "3",
-                "comments": "",
-                "contributors": [
-                  "Wycliffe Associates"
-                ],
-                "pub_date": "2015-12-17",
-                "license": "CC BY-SA",
-                "checks_performed": [
-                  "keyword",
-                  "metaphor",
-                  "etc..."
-                ],
-                "source_translations": [
-                  {
-                    "language_slug": "en",
-                    "resource_slug": "ulb",
-                    "version": "7"
-                  }
-                ],
-                "version": "7"
-              },
+              "name": "Genesis",
+              "desc": "",
+              "slug": "gen",
+              "sort": 1,
+              "categories": [
+                "bible-ot"
+              ],
+              "chunks_url": "https://cdn.door43.org/bible/gen/v3/chunks.json",
               "formats": [
                 {
-                  "package_version": "2.4",
+                  "mime_type_version": "2.4",
                   "mime_type": "text/usfm",
                   "modified_at": 20151222120130,
-                  "url": "https://cdn.door43.org/en/gen/v7/ulb.usfm",
-                  "sig": "https://cdn.door43.org/en/gen/v7/ulb.usfm.sig"
+                  "size": 2171200,
+                  "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-gen.usfm",
+                  "sig": ""
                 },
                 {
-                  "package_version": "2.1.1",
-                  "mime_type": "text/osis",
-                  "modified_at": 20151222120130,
-                  "url": "https://cdn.door43.org/en/gen/v7/ulb.osis",
-                  "sig": "https://cdn.door43.org/en/gen/v7/ulb.osis.sig"
-                },
-                {
-                  "package_version": "1.7",
+                  "mime_type_version": "1.7",
                   "mime_type": "application/pdf",
                   "modified_at": 20151222120130,
-                  "url": "https://cdn.door43.org/en/gen/v7/ulb.pdf",
-                  "sig": "https://cdn.door43.org/en/gen/v7/ulb.pdf.sig"
+                  "size": 2171200,
+                  "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-gen.pdf",
+                  "sig": "https://cdn.door43.org/en/ulb/v7/en-ulb-gen.pdf.sig"
                 },
                 {
-                  "package_version": "1.0",
-                  "mime_type": "application/ts+book",
+                  "mime_type_version": "0.1",
+                  "mime_type": "application/zip+rc",
+                  "rc_type": "book",
                   "modified_at": 20151222120130,
-                  "url": "https://cdn.door43.org/en/gen/v7/ulb.tsrc",
-                  "sig": "https://cdn.door43.org/en/gen/v7/ulb.tsrc.sig"
+                  "size": 2171200,
+                  "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-gen-rc.zip",
+                  "sig": "https://cdn.door43.org/en/ulb/v7/en-ulb-gen-rc.zip.sig"
                 },
                 {
-                  "package_version": "3",
-                  "mime_type": "audio/mpeg",
+                  "mime_type_version": "0.1",
+                  "mime_type": "application/zip+rc",
+                  "rc_type": "video",
                   "modified_at": 20151222120130,
-                  "url": "https://cdn.door43.org/en/gen/v7/ulb.mp3",
-                  "sig": "https://cdn.door43.org/en/gen/v7/ulb.mp3.sig"
+                  "size": 2171200,
+                  "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-gen-rc-video.zip",
+                  "sig": "https://cdn.door43.org/en/ulb/v7/en-ulb-gen-rc-video.zip.sig"
+                },
+                {
+                  "mime_type_version": "0.1",
+                  "mime_type": "application/zip+rc",
+                  "rc_type": "audio",
+                  "modified_at": 20151222120130,
+                  "size": 2171200,
+                  "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-gen-rc-audio.zip",
+                  "sig": "https://cdn.door43.org/en/ulb/v7/en-ulb-gen-rc-audio.zip.sig"
                 }
               ]
             },
             {
-              "slug": "udb",
-              "name": "Unlocked Dynamic Bible",
-              "type": "book",
-              "status": {
-                "translate_mode": "gl",
-                "checking_entity": [
-                  "Wycliffe Associates"
-                ],
-                "checking_level": "3",
-                "comments": "",
-                "contributors": [
-                  "Wycliffe Associates"
-                ],
-                "pub_date": "2015-12-17",
-                "license": "CC BY-SA",
-                "checks_performed": [
-                  "keyword",
-                  "metaphor",
-                  "etc..."
-                ],
-                "source_translations": [
-                  {
-                    "language_slug": "en",
-                    "resource_slug": "udb",
-                    "version": "7"
-                  }
-                ],
-                "version": "7"
-              },
+              "name": "Exodus",
+              "desc": "",
+              "slug": "exo",
+              "icon": "https://cdn.door43.org/en/ulb/v7/exo/icon.jpg",
+              "sort": 1,
+              "categories": [
+                "bible-ot"
+              ],
+              "chunks_url": "https://cdn.door43.org/bible/exo/v3/chunks.json",
               "formats": [
                 {
-                  "package_version": "2.4",
+                  "mime_type_version": "2.4",
                   "mime_type": "text/usfm",
                   "modified_at": 20151222120130,
-                  "url": "https://cdn.door43.org/en/gen/v7/udb.usfm",
-                  "sig": "https://cdn.door43.org/en/gen/v7/udb.usfm.sig"
+                  "size": 2171200,
+                  "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-exo.usfm",
+                  "sig": ""
                 },
                 {
-                  "package_version": "2.1.1",
-                  "mime_type": "text/osis",
-                  "modified_at": 20151222120130,
-                  "url": "https://cdn.door43.org/en/gen/v7/ulb.osis",
-                  "sig": "https://cdn.door43.org/en/gen/v7/udb.osis.sig"
-                },
-                {
-                  "package_version": "1.7",
+                  "mime_type_version": "1.7",
                   "mime_type": "application/pdf",
                   "modified_at": 20151222120130,
-                  "url": "https://cdn.door43.org/en/gen/v7/ulb.pdf",
-                  "sig": "https://cdn.door43.org/en/gen/v7/udb.pdf.sig"
+                  "size": 2171200,
+                  "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-exo.pdf",
+                  "sig": "https://cdn.door43.org/en/ulb/v7/en-ulb-exo.pdf.sig"
                 },
                 {
-                  "package_version": "1.0",
-                  "mime_type": "application/ts+book",
+                  "mime_type_version": "0.1",
+                  "mime_type": "application/zip+rc",
                   "modified_at": 20151222120130,
-                  "url": "https://cdn.door43.org/en/gen/v7/udb.tsrc",
-                  "sig": "https://cdn.door43.org/en/gen/v7/udb.tsrc.sig"
+                  "size": 2171200,
+                  "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-exo-rc.zip",
+                  "sig": "https://cdn.door43.org/en/ulb/v7/en-ulb-exo-rc.zip.sig"
                 },
                 {
-                  "package_version": "3",
+                  "mime_type_version": "3",
                   "mime_type": "audio/mpeg",
+                  "bitrate": "32kbps",
+                  "length": 203085,
                   "modified_at": 20151222120130,
-                  "url": "https://cdn.door43.org/en/gen/v7/udb.mp3",
-                  "sig": "https://cdn.door43.org/en/gen/v7/udb.mp3.sig"
-                }
-              ]
-            },
-            {
-              "slug": "tn",
-              "name": "translationNotes",
-              "type": "help",
-              "status": {
-                "translate_mode": "gl",
-                "checking_entity": [
-                  "Wycliffe Associates"
-                ],
-                "checking_level": "3",
-                "comments": "",
-                "contributors": [
-                  "Wycliffe Associates"
-                ],
-                "pub_date": "2015-12-17",
-                "license": "CC BY-SA",
-                "checks_performed": [
-                  "keyword",
-                  "metaphor",
-                  "etc..."
-                ],
-                "source_translations": [
-                  {
-                    "language_slug": "en",
-                    "resource_slug": "tn",
-                    "version": "4"
-                  }
-                ],
-                "version": "4"
-              },
-              "formats": [
-                {
-                  "package_version": "1.0",
-                  "mime_type": "application/ts+help",
-                  "modified_at": 20151222120130,
-                  "url": "https://cdn.door43.org/en/gen/v4/tn.tsrc",
-                  "sig": "https://cdn.door43.org/en/gen/v4/tn.tsrc.sig"
-                }
-              ]
-            },
-            {
-              "slug": "tq",
-              "name": "translationQuestions",
-              "type": "help",
-              "status": {
-                "translate_mode": "gl",
-                "checking_entity": [
-                  "Wycliffe Associates"
-                ],
-                "checking_level": "3",
-                "comments": "",
-                "contributors": [
-                  "Wycliffe Associates"
-                ],
-                "pub_date": "2015-12-17",
-                "license": "CC BY-SA",
-                "checks_performed": [
-                  "keyword",
-                  "metaphor",
-                  "etc..."
-                ],
-                "source_translations": [
-                  {
-                    "language_slug": "en",
-                    "resource_slug": "tq",
-                    "version": "4"
-                  }
-                ],
-                "version": "4"
-              },
-              "formats": [
-                {
-                  "package_version": "1.0",
-                  "mime_type": "application/ts+help",
-                  "modified_at": 20151222120130,
-                  "url": "https://cdn.door43.org/en/gen/v4/tq.tsrc",
-                  "sig": "https://cdn.door43.org/en/gen/v4/tq.tsrc.sig"
+                  "size": 2171200,
+                  "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-exo.mp3",
+                  "sig": "https://cdn.door43.org/en/ulb/v7/en-ulb-exo.mp3.sig"
                 }
               ]
             }
           ]
         },
         {
+          "slug": "en-obs",
+          "name": "Open Bible Stories",
+          "type": "book",
+          "icon": "https://cdn.door43.org/en/obs/v4/icon.jpg",
+          "status": {
+            "translate_mode": "all",
+            "checking_entity": [
+              "Distant Shores Media",
+              "Wycliffe Associates"
+            ],
+            "checking_level": "3",
+            "comments": "Original source text.",
+            "contributors": [
+              "Text: Distant Shores Media",
+              "Audio: Narrator: Steve Lossing, Checker: Brad Harrington, Engineer: Brad Harrington"
+            ],
+            "pub_date": "2015-08-26",
+            "license": "CC BY-SA",
+            "checks_performed": [],
+            "source_translations": [
+              {
+                "language_slug": "en",
+                "resource_slug": "en-obs",
+                "version": "4"
+              }
+            ],
+            "version": "4"
+          },
+          "formats": [
+            {
+              "package_version": "1.7",
+              "mime_type": "application/pdf",
+              "modified_at": 20151222120130,
+              "size": 2171200,
+              "url": "https://cdn.door43.org/en/obs/v4/en-obs-v4.pdf",
+              "sig": "https://cdn.door43.org/en/obs/v4/en-obs-v4.pdf.sig"
+            },
+            {
+              "package_version": "0.1",
+              "mime_type": "application/zip+rc",
+              "modified_at": 20151222120130,
+              "size": 2171200,
+              "url": "https://cdn.door43.org/en/obs/v4/en-obs-rc.zip",
+              "sig": "https://cdn.door43.org/en/obs/v4/en-obs-rc.zip.sig"
+            },
+            {
+              "mime_type_version": "3",
+              "mime_type": "application/zip+rc+audio",
+              "modified_at": 20151222120130,
+              "size": 2171200,
+              "url": "https://cdn.door43.org/en/obs/v4/en-obs-rc-audio.zip",
+              "sig": "https://cdn.door43.org/en/obs/v4/en-obs-rc-audio.zip.sig"
+            },
+            {
+              "mime_type_version": "3",
+              "mime_type": "application/zip+mp3",
+              "bitrate": "32",
+              "modified_at": 20151222120130,
+              "size": 2171200,
+              "url": "https://cdn.door43.org/en/obs/v4/en-obs-mp3-32kbps.zip",
+              "sig": "https://cdn.door43.org/en/obs/v4/en-obs-mp3-32kbps.zip.sig"
+            }
+          ]
+        },
+        {
+          "slug": "en-tn",
+          "name": "translationNotes",
+          "type": "help",
+          "icon": "https://cdn.door43.org/en/tn/v4/icon.jpg",
+          "status": {
+            "translate_mode": "gl",
+            "checking_entity": [
+              "Wycliffe Associates"
+            ],
+            "checking_level": "3",
+            "comments": "",
+            "contributors": [
+              "Wycliffe Associates"
+            ],
+            "pub_date": "2015-12-17",
+            "license": "CC BY-SA",
+            "checks_performed": [],
+            "source_translations": [
+              {
+                "language_slug": "en",
+                "resource_slug": "en-tn",
+                "version": "4"
+              }
+            ],
+            "version": "4"
+          },
+          "formats": [
+            {
+              "package_version": "1.7",
+              "mime_type": "application/pdf",
+              "modified_at": 20151222120130,
+              "size": 2171200,
+              "url": "https://cdn.door43.org/en/tn/v4/en-tn.pdf",
+              "sig": "https://cdn.door43.org/en/tn/v4/en-tn.pdf.sig"
+            },
+            {
+              "package_version": "0.1",
+              "mime_type": "application/zip+rc",
+              "modified_at": 20151222120130,
+              "size": 2171200,
+              "url": "https://cdn.door43.org/en/tn/v4/en-tn-rc.zip",
+              "sig": "https://cdn.door43.org/en/tn/v4/en-tn-rc.zip.sig"
+            }
+          ]
+        },
+        {
+          "slug": "en-tw",
           "name": "translationWords",
-          "desc": "",
-          "slug": "bible",
-          "icon": "https://cdn.door43.org/en/bible/v4/icon.jpg",
-          "sort": 99,
-          "categories": [],
-          "resources": [
-            {
-              "slug": "tw",
-              "name": "translationWords",
-              "type": "dict",
-              "status": {
-                "translate_mode": "gl",
-                "checking_entity": [
-                  "Wycliffe Associates"
-                ],
-                "checking_level": "3",
-                "comments": "",
-                "contributors": [
-                  "Wycliffe Associates"
-                ],
-                "pub_date": "2015-12-17",
-                "license": "CC BY-SA",
-                "checks_performed": [
-                  "keyword",
-                  "metaphor",
-                  "etc..."
-                ],
-                "source_translations": [
-                  {
-                    "language_slug": "en",
-                    "resource_slug": "tw",
-                    "version": "4"
-                  }
-                ],
+          "type": "dict",
+          "icon": "https://cdn.door43.org/en/tw/v4/icon.jpg",
+          "status": {
+            "translate_mode": "gl",
+            "checking_entity": [
+              "Wycliffe Associates"
+            ],
+            "checking_level": "3",
+            "comments": "",
+            "contributors": [
+              "Wycliffe Associates"
+            ],
+            "pub_date": "2015-12-17",
+            "license": "CC BY-SA",
+            "checks_performed": [],
+            "source_translations": [
+              {
+                "language_slug": "en",
+                "resource_slug": "en-tw",
                 "version": "4"
-              },
-              "formats": [
-                {
-                  "package_version": "1.0",
-                  "mime_type": "application/ts+dict",
-                  "modified_at": 20151222120130,
-                  "url": "https://cdn.door43.org/en/bible/v4/tw.tsrc",
-                  "sig": "https://cdn.door43.org/en/gen/v4/tw.tsrc.sig"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Translate",
-          "desc": "",
-          "slug": "ta-translate",
-          "icon": "https://cdn.door43.org/en/ta-translate/v4/icon.jpg",
-          "sort": 100,
-          "categories": [
-            "ta"
-          ],
-          "resources": [
+              }
+            ],
+            "version": "4"
+          },
+          "formats": [
             {
-              "slug": "vol1",
-              "name": "Vol 1",
-              "type": "man",
-              "status": {
-                "translate_mode": "gl",
-                "checking_entity": [
-                  "Wycliffe Associates"
-                ],
-                "checking_level": "3",
-                "comments": "",
-                "contributors": [
-                  "Wycliffe Associates"
-                ],
-                "pub_date": "2015-12-17",
-                "license": "CC BY-SA",
-                "checks_performed": [
-                  "keyword",
-                  "metaphor",
-                  "etc..."
-                ],
-                "source_translations": [
-                  {
-                    "language_slug": "en",
-                    "resource_slug": "vol1",
-                    "version": "4"
-                  }
-                ],
-                "version": "4"
-              },
-              "formats": [
-                {
-                  "package_version": "1.0",
-                  "mime_type": "application/ts+man",
-                  "modified_at": 20151222120130,
-                  "url": "https://cdn.door43.org/en/ta-translate/v4/vol1.tsrc",
-                  "sig": "https://cdn.door43.org/en/ta-translate/v4/vol1.tsrc.sig"
-                }
-              ]
+              "package_version": "1.7",
+              "mime_type": "application/pdf",
+              "modified_at": 20151222120130,
+              "size": 2171200,
+              "url": "https://cdn.door43.org/en/tw/v4/en-tw.pdf",
+              "sig": "https://cdn.door43.org/en/tw/v4/en-tw.pdf.sig"
             },
             {
-              "slug": "vol2",
-              "name": "Vol 2",
-              "type": "man",
-              "status": {
-                "translate_mode": "gl",
-                "checking_entity": [
-                  "Wycliffe Associates"
-                ],
-                "checking_level": "3",
-                "comments": "",
-                "contributors": [
-                  "Wycliffe Associates"
-                ],
-                "pub_date": "2015-12-17",
-                "license": "CC BY-SA",
-                "checks_performed": [
-                  "keyword",
-                  "metaphor",
-                  "etc..."
-                ],
-                "source_translations": [
-                  {
-                    "language_slug": "en",
-                    "resource_slug": "vol2",
-                    "version": "4"
-                  }
-                ],
-                "version": "4"
-              },
-              "formats": [
-                {
-                  "package_version": "1.0",
-                  "mime_type": "application/ts+man",
-                  "modified_at": 20151222120130,
-                  "url": "https://cdn.door43.org/en/ta-translate/v4/vol2.tsrc",
-                  "sig": "https://cdn.door43.org/en/ta-translate/v4/vol2.tsrc.sig"
-                }
-              ]
+              "package_version": "0.1",
+              "mime_type": "application/zip+rc",
+              "modified_at": 20151222120130,
+              "size": 2171200,
+              "url": "https://cdn.door43.org/en/tw/v4/en-tw-rc.zip",
+              "sig": "https://cdn.door43.org/en/tw/v4/en-tw-rc.zip.sig"
             }
           ]
         }
@@ -404,7 +353,8 @@ The following is an example JSON catalog endpoint and is the reference guide.
         "bible-nt": "Bible: NT"
       },
       "versification_labels": {
-        "someid": " Some label"
+        "kjv": "King James Version",
+        "mt": "Masoretic Text (Hebrew Bible)"
       }
     }
   ],
@@ -412,7 +362,7 @@ The following is an example JSON catalog endpoint and is the reference guide.
     {
       "slug": "langnames",
       "modified_at": 20151222120130,
-      "url": "https://cdn.door43.org/v3/langnames.json"
+      "url": "https://cdn.door43.org/lang/v2/langnames.json"
     },
     {
       "slug": "new-language-questions",
