@@ -1,16 +1,18 @@
-#Description
-The resource catalog provides a structured hierarchy of resources organized by languge and project. Resources may be available in a number of different formats from [Resource Containers](http://resource-container.readthedocs.io/en/latest/index.html) which are highly structured translation modules, to binary outputs such as `pdf`.
+## Description
 
-The catalog current provided in `JSON` format.
+The resource catalog provides a structured hierarchy of resources organized by language and project. Resources may be available in a number of different formats from [Resource Containers](http://resource-container.readthedocs.io/en/latest/index.html) which are highly structured translation modules, to binary outputs such as `pdf`.
+
+The catalog is provided in `JSON` format.
 
 > In the future this catalog may be updated to conform to [JSON LD](http://json-ld.org/) or [JSON API](http://jsonapi.org/).
 
-##Guidelines
-* All timestamps are numbers in the form `yyyymmddhhmmss`.
-* The catalog will be available at https://cdn.door43.org/v3/catalog.json. Where v3 is the api version.
-* Content linked to from within the catalog will be available on https://cdn.door43.org.
+## Guidelines
 
-#Content
+* All timestamps are numbers in the form `yyyymmddhhmmss`.
+* The catalog will be available at https://api.door43.org/v3/catalog.json. Where v3 is the API version.
+* Content linked to within the catalog will be available predominantly (though not exclusively) from https://cdn.door43.org.
+
+## Catalog Structure
 
 The following is an example JSON catalog endpoint and is the **in-progress** reference guide.
 
@@ -347,35 +349,35 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
 }
 ```
 
-##Definitions
-Most of the catalog should be self explanatory. Below are further details about less obvious terms.
+## Catalog Definitions
 
-* `languages > projects > categories`: indicates the hierarchy under which the project is to be displayed. For example: the project `gen` would be nested under the `bible-ot` category when viewed in an application. Localized titles for each category are available in `languages > catalogs`.
+Much of the catalog should be self explanatory. Below are further details about less obvious terms.
 
-* `languages > projects > resources > type`: indicates the type of resource represented. See [Resource Containers](http://resource-container.readthedocs.io/en/latest/index.html) for more information about resource types.
+* `slug` cannot have underscores, see [resource container slug spec](http://resource-container.readthedocs.io/en/latest/structure.html#slug) for more information.
 
-* `languages > projects > resources > formats`: provides links to the resource content in a number of different formats.
- * The `mime_type` field indicates the type of content that is available. In particular, the `application/ts` formats are resource containers which will most often be used by translation apps such as translationStudio. The `[+suffix]` indicates the type of resource container being used. See [Resource Containers](http://resource-container.readthedocs.io/en/latest/index.html) for more information.
-
-* `languages > projects > resources > status > translate_mode`: indicates how/if the resource is translatable. 
+* `languages` → `resources` → `status` → `translate_mode` indicates how/if the resource is translatable. 
  * `all`: the resource is always translatable.
- * `gl`: the resource is only translatable when gateway language mode is activated within the app.
+ * `gl`: the resource is only translatable when gateway language mode is activated within an app.
  * `none`: the resource is never translatable.
+
+* `languages` → `resources` → `projects` → `categories` indicates the hierarchy under which the project is to be displayed. For example: the project `gen` would be nested under the `bible-ot` category when viewed in an application. Localized titles for each category are available in `languages` → `catalogs`.
+
+* The `formats` array provides links to the content in various media types.
+  * The `mime_type` field indicates the type of content that is available.  The most likely mime types to occur are USFM, PDF, and Zip.  The `application/zip+rc` formats are resource containers which will most often be used by translation apps such as [translationStudio](http://ufw.io/ts).
+  * `rc_type` in the array indicates the type of resource container represented. See [Resource Container Types](http://resource-container.readthedocs.io/en/latest/resource_types.html) for more information.
 
 * `catalogs`: provides links to other supporting content.
 
-* version numbers in the urls such as `v3` indicate the version of the resource or asset. This is not the same as the api version seen in the catalog url. Resources and assets may be updated freely so long as they are organized under the correct version directory. In this way older catalogs will continue to function properly off of the old resources and assets while not inhibiting new versions of the catalog.
+* version numbers in the urls such as `v7` indicate the version of the resource or asset. This is not the same as the api version seen in the catalog url.
 
-* `languages > projects > chunks_url`: provides a catalog of versification system defined chunks used in splitting a book. See [Chunk Markers](http://discourse.door43.org/t/chunk-markers/87) for more information.
+* `languages` → `resources` → `projects` → `chunks_url`: provides a catalog that maps divisions in the text with various versification systems. See [API v3 Chunk Markers](https://github.com/unfoldingWord-dev/door43.org/wiki/API-v3-Chunk-Markers) for more information.
 
-* `languages > versification_labels`: provides human readable labels to the different versification systems available in the catalog. These labels may be used, for example, when a user imports raw content such as usfm and are given the opportunity to select the appropriate versification system.
+* `languages` → `versification_labels`: provides human readable labels to the different versification systems available in the catalog. These labels may be used, for example, when a user imports raw content such as USFM and are given the opportunity to select the appropriate versification system.
 
-* slug cannot have underscores, see resource container spec thingy
 
-#Usages
+## Translating
 
-##Translating
-When used by a translation application the `application/x.res-container` format will most often be used as the source translation. Other formats may also be used.
+When used by a translation application the `application/zip+rc` format will most often be used as the source translation. Other formats may also be used.
 
-##Consuming
+## Consuming
 When used by a consuming application (a read only application) any format may be used.
