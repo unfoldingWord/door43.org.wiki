@@ -62,22 +62,13 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
               "sig": "https://cdn.door43.org/en/ulb/v7/en-ulb-usfm.zip.sig"
             },
             {
-              "mime_type_version": "3",
-              "mime_type": "text/zip+mp3",
-              "bitrate": "64",
+              "mime_type_version": "0.1",
+              "mime_type": "application/zip+rc",
+              "rc_type": "audio",
               "modified_at": 20151222120130,
               "size": 2171200,
-              "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-mp3-64kbps.zip",
-              "sig": "https://cdn.door43.org/en/ulb/v7/en-ulb-mp3-64kbps.zip.sig"
-            },
-            {
-              "mime_type_version": "3",
-              "mime_type": "text/zip+mp3",
-              "bitrate": "32",
-              "modified_at": 20151222120130,
-              "size": 2171200,
-              "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-mp3-32kbps.zip",
-              "sig": "https://cdn.door43.org/en/ulb/v7/en-ulb-mp3-32kbps.zip.sig"
+              "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-rc-audio.zip",
+              "sig": "https://cdn.door43.org/en/ulb/v7/en-ulb-rc-audio.zip.sig"
             }
           ],
           "projects": [
@@ -115,15 +106,6 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                   "size": 2171200,
                   "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-gen-rc.zip",
                   "sig": "https://cdn.door43.org/en/ulb/v7/en-ulb-gen-rc.zip.sig"
-                },
-                {
-                  "mime_type_version": "0.1",
-                  "mime_type": "application/zip+rc",
-                  "rc_type": "video",
-                  "modified_at": 20151222120130,
-                  "size": 2171200,
-                  "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-gen-rc-video.zip",
-                  "sig": "https://cdn.door43.org/en/ulb/v7/en-ulb-gen-rc-video.zip.sig"
                 },
                 {
                   "mime_type_version": "0.1",
@@ -166,20 +148,11 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                 {
                   "mime_type_version": "0.1",
                   "mime_type": "application/zip+rc",
+                  "rc_type": "book",
                   "modified_at": 20151222120130,
                   "size": 2171200,
                   "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-exo-rc.zip",
                   "sig": "https://cdn.door43.org/en/ulb/v7/en-ulb-exo-rc.zip.sig"
-                },
-                {
-                  "mime_type_version": "3",
-                  "mime_type": "audio/mpeg",
-                  "bitrate": "32kbps",
-                  "length": 203085,
-                  "modified_at": 20151222120130,
-                  "size": 2171200,
-                  "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-exo.mp3",
-                  "sig": "https://cdn.door43.org/en/ulb/v7/en-ulb-exo.mp3.sig"
                 }
               ]
             }
@@ -188,7 +161,6 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
         {
           "slug": "en-obs",
           "name": "Open Bible Stories",
-          "type": "book",
           "icon": "https://cdn.door43.org/en/obs/v4/icon.jpg",
           "status": {
             "translate_mode": "all",
@@ -226,34 +198,35 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
             {
               "package_version": "0.1",
               "mime_type": "application/zip+rc",
+              "rc_type": "book",
               "modified_at": 20151222120130,
               "size": 2171200,
               "url": "https://cdn.door43.org/en/obs/v4/en-obs-rc.zip",
               "sig": "https://cdn.door43.org/en/obs/v4/en-obs-rc.zip.sig"
             },
             {
-              "mime_type_version": "3",
-              "mime_type": "application/zip+rc+audio",
+              "mime_type_version": "0.1",
+              "mime_type": "application/zip+rc",
+              "rc_type": "video",
+              "modified_at": 20151222120130,
+              "size": 21712000,
+              "url": "https://cdn.door43.org/en/obs/v4/en-obs-rc-video.zip",
+              "sig": "https://cdn.door43.org/en/obs/v4/en-obs-rc-video.zip.sig"
+            },
+            {
+              "mime_type_version": "0.1",
+              "mime_type": "application/zip+rc",
+              "rc_type": "audio",
               "modified_at": 20151222120130,
               "size": 2171200,
               "url": "https://cdn.door43.org/en/obs/v4/en-obs-rc-audio.zip",
               "sig": "https://cdn.door43.org/en/obs/v4/en-obs-rc-audio.zip.sig"
-            },
-            {
-              "mime_type_version": "3",
-              "mime_type": "application/zip+mp3",
-              "bitrate": "32",
-              "modified_at": 20151222120130,
-              "size": 2171200,
-              "url": "https://cdn.door43.org/en/obs/v4/en-obs-mp3-32kbps.zip",
-              "sig": "https://cdn.door43.org/en/obs/v4/en-obs-mp3-32kbps.zip.sig"
             }
           ]
         },
         {
           "slug": "en-tn",
           "name": "translationNotes",
-          "type": "help",
           "icon": "https://cdn.door43.org/en/tn/v4/icon.jpg",
           "status": {
             "translate_mode": "gl",
@@ -289,6 +262,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
             {
               "package_version": "0.1",
               "mime_type": "application/zip+rc",
+              "rc_type": "help",
               "modified_at": 20151222120130,
               "size": 2171200,
               "url": "https://cdn.door43.org/en/tn/v4/en-tn-rc.zip",
@@ -299,7 +273,6 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
         {
           "slug": "en-tw",
           "name": "translationWords",
-          "type": "dict",
           "icon": "https://cdn.door43.org/en/tw/v4/icon.jpg",
           "status": {
             "translate_mode": "gl",
@@ -335,6 +308,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
             {
               "package_version": "0.1",
               "mime_type": "application/zip+rc",
+              "rc_type": "dict",
               "modified_at": 20151222120130,
               "size": 2171200,
               "url": "https://cdn.door43.org/en/tw/v4/en-tw-rc.zip",
