@@ -9,6 +9,15 @@ Document Status: [**Draft**|Proposal|Accepted]
 4. Add your forked copy of the repository as another remote. Name it “myfork.”
 5. Create a feature branch locally from origin/develop. Name it the same as the Github issue (i.e. “Issue-134”).
 
+This is an example of what it might look like if you are using the git cli:
+
+    git clone git@github.com:unfoldingWord-dev/door43.org.git ~/Projects/door43.org
+    git config --global core.autocrlf true
+    git remote add myfork git@github.com:phillip-hopper/door43.org.git
+    git branch --no-track feature/Issue-134 refs/heads/develop
+    git checkout feature/Issue-134
+    git push -u myfork feature/Issue-134:feature/Issue-134
+
 ## Development Workflow
 
 1. Write at least one unit test that fails, but that would pass if you had already completed the task. For a new feature this will verify your code implements all the requirements for the feature. If the task is a bug fix, make sure the tests fail for the right reason (because of the bug) and when you have finished the task they will prove you actually fixed the bug.
