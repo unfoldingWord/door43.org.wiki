@@ -39,7 +39,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
               "Wycliffe Associates"
             ],
             "pub_date": "2016-10-03",
-            "license": "CC BY-SA",
+            "license": "CC BY-SA 4.0",
             "checks_performed": [
               "keyword",
               "metaphor",
@@ -177,7 +177,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
               "Audio: Narrator: Steve Lossing, Checker: Brad Harrington, Engineer: Brad Harrington"
             ],
             "pub_date": "2015-08-26",
-            "license": "CC BY-SA",
+            "license": "CC BY-SA 4.0",
             "checks_performed": [],
             "source_translations": [
               {
@@ -241,7 +241,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
               "Wycliffe Associates"
             ],
             "pub_date": "2015-12-17",
-            "license": "CC BY-SA",
+            "license": "CC BY-SA 4.0",
             "checks_performed": [],
             "source_translations": [
               {
@@ -287,7 +287,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
               "Wycliffe Associates"
             ],
             "pub_date": "2015-12-17",
-            "license": "CC BY-SA",
+            "license": "CC BY-SA 4.0",
             "checks_performed": [],
             "source_translations": [
               {
