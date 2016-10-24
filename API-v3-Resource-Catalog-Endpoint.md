@@ -48,8 +48,8 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
             "source_translations": [
               {
                 "language_slug": "en",
-                "resource_slug": "en-ulb",
-                "version": "7"
+                "resource_slug": "en-asv",
+                "version": "1901"
               }
             ],
             "version": "7"
@@ -171,7 +171,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
               "Wycliffe Associates"
             ],
             "checking_level": "3",
-            "comments": "Original source text.",
+            "comments": "Original source text. All images used in Open Bible Stories are a revision of Bible Images from Sweet Publishing (by Sweet Publishing made available under a CC BY-SA 3.0 license) revised by Distant Shores Media, Wycliffe Associates, and the Door43 World Missions Community made available under a CC BY-SA 4.0 license.",
             "contributors": [
               "Text: Distant Shores Media",
               "Audio: Narrator: Steve Lossing, Checker: Brad Harrington, Engineer: Brad Harrington"
