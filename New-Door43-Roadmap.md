@@ -24,9 +24,9 @@ The following is a list of projected features available in the upcoming releases
 
 ### Version א (Aleph)
 
-* [ ] Initial OBS to HTML support
-* [ ] Initial USFM to HTML support
-* [ ] Initial project pages for OBS and Scripture projects
+* [x] Initial OBS to HTML support
+* [x] Initial USFM to HTML support
+* [x] Initial project pages for OBS and Scripture projects
 
 ### Version ב (Bet)
 
