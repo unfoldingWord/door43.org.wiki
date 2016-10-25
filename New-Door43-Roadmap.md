@@ -69,8 +69,8 @@ The following is a list of projected features available in the upcoming releases
 ## Expected Timeline
 
 * End of September 2016: א (Aleph)
-* End of October 2016: ב (Bet)
-* Middle of November 2016: ג (Gimmel)
+* End of November 2016: ב (Bet)
+* December 2016: ג (Gimmel)
 * December 2016: ד (Dalet)
 * January 2017: ה (He)
 * February 2017: ו (Vav)
