@@ -57,12 +57,19 @@ The following is a list of projected features available in the upcoming releases
 
 ---
 
+### Features that need a Home
+
 * [ ] Add support for tA
 * [ ] Add support for tQ
 * [ ] Add support for tW
 * [ ] Add support for tN
 * [ ] Integrate with Gog's Releases (tags)
 * [ ] Add EPUB support
+* [ ] Add commenting system (integrates with Gogs issues)
+* [ ] Support Audio works (from tR)
+* [ ] Add rating system 
+* [ ] OBS cover creation
+* [ ] [Review app](https://github.com/unfoldingWord-dev/door43.org/issues/112) features
 
 ---
 
