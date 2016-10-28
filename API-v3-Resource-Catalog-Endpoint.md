@@ -102,8 +102,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                 },
                 {
                   "mime_type_version": "0.1",
-                  "mime_type": "application/zip+rc",
-                  "rc_type": "book",
+                  "mime_type": "application/zip; rc-type=book rc-content=usfm",
                   "modified_at": 20151222120130,
                   "size": 2171200,
                   "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-gen-rc.zip",
@@ -149,8 +148,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                 },
                 {
                   "mime_type_version": "0.1",
-                  "mime_type": "application/zip+rc",
-                  "rc_type": "book",
+                  "mime_type": "application/zip; rc-type=book rc-content=usfm",
                   "modified_at": 20151222120130,
                   "size": 2171200,
                   "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-exo-rc.zip",
@@ -199,7 +197,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
             },
             {
               "package_version": "0.1",
-              "mime_type": "application/zip+rc",
+              "mime_type": "application/zip; rc-type=book rc-content=usfm",
               "rc_type": "book",
               "modified_at": 20151222120130,
               "size": 2171200,
@@ -263,8 +261,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
             },
             {
               "package_version": "0.1",
-              "mime_type": "application/zip+rc",
-              "rc_type": "help",
+              "mime_type": "application/zip; rc-type=help rc-content=markdown",
               "modified_at": 20151222120130,
               "size": 2171200,
               "url": "https://cdn.door43.org/en/tn/v4/en-tn-rc.zip",
@@ -309,8 +306,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
             },
             {
               "package_version": "0.1",
-              "mime_type": "application/zip+rc",
-              "rc_type": "dict",
+              "mime_type": "application/zip; rc-type=dict rc-content=markdown",
               "modified_at": 20151222120130,
               "size": 2171200,
               "url": "https://cdn.door43.org/en/tw/v4/en-tw-rc.zip",
@@ -363,7 +359,9 @@ Much of the catalog should be self explanatory. Below are further details about 
 * `languages` → `resources` → `projects` → `categories` indicates the hierarchy under which the project is to be displayed. For example: the project `gen` would be nested under the `bible-ot` category when viewed in an application. Localized titles for each category are available in `languages` → `catalogs`.
 
 * The `formats` array provides links to the content in various media types.
-  * The `mime_type` field indicates the type of content that is available.  The most likely mime types to occur are USFM, PDF, and Zip.  The `application/zip+rc` formats are resource containers which will most often be used by translation apps such as [translationStudio](http://ufw.io/ts).
+  * The `mime_type` field indicates the type of content that is available.  The most likely mime types to occur are USFM, PDF, and Zip.  The `application/zip; rc-type=book rc-content=usfm` formats are resource containers which will most often be used by translation apps such as [translationStudio](http://ufw.io/ts).
+    * `rc-type` give the type of resource container represented.
+    * `rc-content` gives the text format of translated content in the resource container.
   * `rc_type` in the array indicates the type of resource container represented. See [Resource Container Types](http://resource-container.readthedocs.io/en/latest/resource_types.html) for more information.
 
 * `catalogs`: provides links to other supporting content.
