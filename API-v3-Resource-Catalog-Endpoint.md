@@ -40,11 +40,6 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
             ],
             "pub_date": "2016-10-03",
             "license": "CC BY-SA 4.0",
-            "checks_performed": [
-              "keyword",
-              "metaphor",
-              "etc..."
-            ],
             "source_translations": [
               {
                 "language_slug": "en",
@@ -80,6 +75,10 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
               "sort": 1,
               "categories": [
                 "bible-ot"
+              ],
+              "checks_performed": [
+                "keyword",
+                "metaphor"
               ],
               "chunks_url": "https://cdn.door43.org/bible/gen/v3/chunks.json",
               "formats": [
