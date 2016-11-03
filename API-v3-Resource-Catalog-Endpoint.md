@@ -57,7 +57,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
           "formats": [
             {
               "mime_type_version": "2.4",
-              "mime_type": "text/zip+usfm",
+              "mime_type": "text/zip; content=usfm",
               "modified_at": 20151222120130,
               "size": 2171200,
               "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-usfm.zip",
@@ -65,8 +65,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
             },
             {
               "mime_type_version": "0.1",
-              "mime_type": "application/zip+rc",
-              "rc_type": "audio",
+              "mime_type": "application/zip; rc-type=audio rc-content=mp3",
               "modified_at": 20151222120130,
               "size": 2171200,
               "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-rc-audio.zip",
@@ -110,8 +109,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                 },
                 {
                   "mime_type_version": "0.1",
-                  "mime_type": "application/zip+rc",
-                  "rc_type": "audio",
+                  "mime_type": "application/zip; rc-type=audio rc-content=mp3",
                   "modified_at": 20151222120130,
                   "size": 2171200,
                   "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-gen-rc-audio.zip",
@@ -198,7 +196,6 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
             {
               "package_version": "0.1",
               "mime_type": "application/zip; rc-type=book rc-content=usfm",
-              "rc_type": "book",
               "modified_at": 20151222120130,
               "size": 2171200,
               "url": "https://cdn.door43.org/en/obs/v4/en-obs-rc.zip",
@@ -206,8 +203,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
             },
             {
               "mime_type_version": "0.1",
-              "mime_type": "application/zip+rc",
-              "rc_type": "video",
+              "mime_type": "application/zip; rc-type=video rc-content=mp4",
               "modified_at": 20151222120130,
               "size": 21712000,
               "url": "https://cdn.door43.org/en/obs/v4/en-obs-rc-video.zip",
@@ -215,8 +211,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
             },
             {
               "mime_type_version": "0.1",
-              "mime_type": "application/zip+rc",
-              "rc_type": "audio",
+              "mime_type": "application/zip; rc-type=audio rc-content=mp3",
               "modified_at": 20151222120130,
               "size": 2171200,
               "url": "https://cdn.door43.org/en/obs/v4/en-obs-rc-audio.zip",
