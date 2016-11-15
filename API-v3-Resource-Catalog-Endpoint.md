@@ -88,7 +88,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                   "modified_at": 20151222120130,
                   "size": 2171200,
                   "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-gen.usfm",
-                  "sig": ""
+                  "sig": "https://cdn.door43.org/en/ulb/v7/en-ulb-gen.usfm.sig"
                 },
                 {
                   "mime_type_version": "1.7",
@@ -133,7 +133,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                   "modified_at": 20151222120130,
                   "size": 2171200,
                   "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-exo.usfm",
-                  "sig": ""
+                  "sig": "https://cdn.door43.org/en/ulb/v7/en-ulb-exo.usfm.sig"
                 },
                 {
                   "mime_type_version": "1.7",
