@@ -2,8 +2,6 @@
 
 ## [Gogs](https://www.github.com/unfoldingWord-dev/gogs) [![Coverage Status](https://coveralls.io/repos/github/unfoldingWord-dev/gogs/badge.svg?branch=develop)](https://coveralls.io/github/unfoldingWord-dev/gogs?branch=develop)
 
-## [Go Gogs Client](https://www.github.com/unfoldingWord-dev/go-gogs-client) [![Coverage Status](https://coveralls.io/repos/github/unfoldingWord-dev/go-gogs-client/badge.svg?branch=master)](https://coveralls.io/github/unfoldingWord-dev/go-gogs-client?branch=master)
-
 ## [Python Gogs Client](https://www.github.com/unfoldingWord-dev/python-gogs-client) [![Coverage Status](https://coveralls.io/repos/github/unfoldingWord-dev/python-gogs-client/badge.svg?branch=master)](https://coveralls.io/github/unfoldingWord-dev/python-gogs-client?branch=master)
 
 ## [Slack Lambda](https://www.github.com/unfoldingWord-dev/slack-lambda) [![Coverage Status](https://coveralls.io/repos/github/unfoldingWord-dev/slack-lambda/badge.svg?branch=master)](https://coveralls.io/github/unfoldingWord-dev/slack-lambda?branch=master)
