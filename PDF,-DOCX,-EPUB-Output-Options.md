@@ -2,7 +2,10 @@ Document Status: [Draft|**Proposal**|Accepted]
 
 *Contributed by Ethan, from https://github.com/unfoldingWord-dev/door43.org/issues/210.*
 
-To be considered: https://github.com/simoncozens/sile/ .
+To be considered:
+
+* https://github.com/simoncozens/sile/
+* https://www.npmjs.com/package/markdown-pdf
 
 ## 1. Pandoc
 
