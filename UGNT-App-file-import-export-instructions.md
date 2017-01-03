@@ -1,4 +1,6 @@
-- To Import the first time:
+The UGNT App uses multiple google sheets to support the textual criticism work. One file contains multiple manuscripts of a new testament one verse per row. This is called the "Verses" sheet. The verses sheet is unchanged by the app. Another file contains the UGNT manuscript, one word with its metadata per row. This is called the "Words" sheet. Verse level information is written to a *markup* file and the entire book is rendered in OSIS (XML) format with css to be viewed as an HTML document with a web browser.
+
+ - To Import the first time:
 1. fork and Clone Door43/UGNT repository to your pc. This will contain all your changes
 1. Clone bspide/UGNT-App repository to your pc. This is a read only repo, you will not need to update it.
 1. Register a "Google Drive" (Drive) account
