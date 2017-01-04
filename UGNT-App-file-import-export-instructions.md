@@ -20,9 +20,9 @@ The UGNT App uses multiple google sheets to support the textual criticism work. 
 1. Change the version id on the Form Tab
 1. Click the Translation -> Export   function on the sheet menu bar.
 1. download the edited "UGNT Text" documents to your UGNT repo There should be words files of the form
-1.1. xx LAN UGNT ver.csv, 
+1.1. <xx> <LAN> UGNT <ver>.csv, ( where: xx = collating sequence,  LAN = language and ver = version )
 1.1. xx LAN UGNT ver-markup.csv and 
-1.1. LAN.html
+1.1. LAN.html  
 1. git add each file
 1. git commit the set of files
 1 git pull
