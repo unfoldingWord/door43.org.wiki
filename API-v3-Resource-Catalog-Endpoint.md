@@ -78,10 +78,6 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
               "categories": [
                 "bible-ot"
               ],
-              "checks_performed": [
-                "keyword",
-                "metaphor"
-              ],
               "chunks_url": "https://cdn.door43.org/bible/gen/v3/chunks.json",
               "formats": [
                 {
@@ -175,7 +171,6 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
             ],
             "pub_date": "2015-08-26",
             "license": "CC BY-SA 4.0",
-            "checks_performed": [],
             "source_translations": [
               {
                 "language_slug": "en",
@@ -236,7 +231,6 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
             ],
             "pub_date": "2015-12-17",
             "license": "CC BY-SA 4.0",
-            "checks_performed": [],
             "source_translations": [
               {
                 "language_slug": "en",
@@ -281,7 +275,6 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
             ],
             "pub_date": "2015-12-17",
             "license": "CC BY-SA 4.0",
-            "checks_performed": [],
             "source_translations": [
               {
                 "language_slug": "en",
@@ -311,10 +304,6 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
           ]
         }
       ],
-      "check_labels": {
-        "keyword": "Keyword",
-        "metaphor": "Metaphor"
-      },
       "category_labels": {
         "ta": "translationAcademy",
         "bible-ot": "Bible: OT",
