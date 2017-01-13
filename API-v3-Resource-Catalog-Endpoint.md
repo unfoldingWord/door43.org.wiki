@@ -11,6 +11,8 @@ The catalog is provided in `JSON` format.
 * All timestamps are numbers in the form `yyyymmddhhmmss`.
 * The catalog will be available at https://api.door43.org/v3/catalog.json. Where v3 is the API version.
 * Content linked to within the catalog will be available predominantly (though not exclusively) from https://cdn.door43.org.
+* Keys must always be represented even when the value is optional. If the key is not needed/available the value may be empty.
+* Values that indicate file size are given in bytes.
 
 ## Catalog Structure
 
