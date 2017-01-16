@@ -319,12 +319,22 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
     {
       "slug": "langnames",
       "modified_at": 20151222120130,
-      "url": "https://cdn.door43.org/lang/v2/langnames.json"
+      "url": "https://td.unfoldingword.org/api/exports/langnames.json"
+    },
+    {
+      "slug": "temp-langnames",
+      "modified_at": 20151222120130,
+      "url": "https://td.unfoldingword.org/api/templanguages/"
+    },
+    {
+      "slug": "approved-temp-langnames",
+      "modified_at": 20151222120130,
+      "url": "https://td.unfoldingword.org/api/templanguages/assignment/changed/"
     },
     {
       "slug": "new-language-questions",
       "modified_at": 20151222120130,
-      "url": "http://td.unfoldingword.org/api/questionnaire/"
+      "url": "https://td.unfoldingword.org/api/questionnaire/"
     }
   ]
 }
