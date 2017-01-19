@@ -53,7 +53,6 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
           },
           "formats": [
             {
-              "rc.version": "",
               "mime_type": "text/zip; content=usfm",
               "modified_at": 20151222120130,
               "size": 2171200,
@@ -61,8 +60,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
               "sig": "https://cdn.door43.org/en/ulb/v7/en-ulb-usfm.zip.sig"
             },
             {
-              "rc.version": "0.2",
-              "mime_type": "application/zip; rc-type=audio rc-content=mp3",
+              "mime_type": "application/zip; rc-type=audio rc-content=mp3 rc-version=0.2",
               "modified_at": 20151222120130,
               "size": 2171200,
               "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-rc-audio.zip",
@@ -81,7 +79,6 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
               "chunks_url": "https://cdn.door43.org/bible/gen/v3/chunks.json",
               "formats": [
                 {
-                  "rc.version": "",
                   "mime_type": "text/usfm",
                   "modified_at": 20151222120130,
                   "size": 2171200,
@@ -89,7 +86,6 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                   "sig": "https://cdn.door43.org/en/ulb/v7/en-ulb-gen.usfm.sig"
                 },
                 {
-                  "rc.version": "",
                   "mime_type": "application/pdf",
                   "modified_at": 20151222120130,
                   "size": 2171200,
@@ -97,16 +93,14 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                   "sig": "https://cdn.door43.org/en/ulb/v7/en-ulb-gen.pdf.sig"
                 },
                 {
-                  "rc.version": "0.2",
-                  "mime_type": "application/zip; rc-type=book rc-content=usfm",
+                  "mime_type": "application/zip; rc-type=book rc-content=usfm rc-version=0.2",
                   "modified_at": 20151222120130,
                   "size": 2171200,
                   "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-gen-rc.zip",
                   "sig": "https://cdn.door43.org/en/ulb/v7/en-ulb-gen-rc.zip.sig"
                 },
                 {
-                  "rc.version": "0.2",
-                  "mime_type": "application/zip; rc-type=audio rc-content=mp3",
+                  "mime_type": "application/zip; rc-type=audio rc-content=mp3 rc-version=0.2",
                   "modified_at": 20151222120130,
                   "size": 2171200,
                   "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-gen-rc-audio.zip",
@@ -126,7 +120,6 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
               "chunks_url": "https://cdn.door43.org/bible/exo/v3/chunks.json",
               "formats": [
                 {
-                  "rc.version": "",
                   "mime_type": "text/usfm",
                   "modified_at": 20151222120130,
                   "size": 2171200,
@@ -134,7 +127,6 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                   "sig": "https://cdn.door43.org/en/ulb/v7/en-ulb-exo.usfm.sig"
                 },
                 {
-                  "rc.version": "",
                   "mime_type": "application/pdf",
                   "modified_at": 20151222120130,
                   "size": 2171200,
@@ -142,8 +134,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                   "sig": "https://cdn.door43.org/en/ulb/v7/en-ulb-exo.pdf.sig"
                 },
                 {
-                  "rc.version": "0.2",
-                  "mime_type": "application/zip; rc-type=book rc-content=usfm",
+                  "mime_type": "application/zip; rc-type=book rc-content=usfm rc-version=0.2",
                   "modified_at": 20151222120130,
                   "size": 2171200,
                   "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-exo-rc.zip",
@@ -182,7 +173,6 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
           },
           "formats": [
             {
-              "rc.version": "",
               "mime_type": "application/pdf",
               "modified_at": 20151222120130,
               "size": 2171200,
@@ -190,24 +180,21 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
               "sig": "https://cdn.door43.org/en/obs/v4/en-obs-v4.pdf.sig"
             },
             {
-              "rc.version": "0.2",
-              "mime_type": "application/zip; rc-type=book rc-content=usfm",
+              "mime_type": "application/zip; rc-type=book rc-content=usfm rc-version=0.2",
               "modified_at": 20151222120130,
               "size": 2171200,
               "url": "https://cdn.door43.org/en/obs/v4/en-obs-rc.zip",
               "sig": "https://cdn.door43.org/en/obs/v4/en-obs-rc.zip.sig"
             },
             {
-              "rc.version": "0.2",
-              "mime_type": "application/zip; rc-type=video rc-content=mp4",
+              "mime_type": "application/zip; rc-type=video rc-content=mp4 rc-version=0.2",
               "modified_at": 20151222120130,
               "size": 21712000,
               "url": "https://cdn.door43.org/en/obs/v4/en-obs-rc-video.zip",
               "sig": "https://cdn.door43.org/en/obs/v4/en-obs-rc-video.zip.sig"
             },
             {
-              "rc.version": "0.2",
-              "mime_type": "application/zip; rc-type=audio rc-content=mp3",
+              "mime_type": "application/zip; rc-type=audio rc-content=mp3 rc-version=0.2",
               "modified_at": 20151222120130,
               "size": 2171200,
               "url": "https://cdn.door43.org/en/obs/v4/en-obs-rc-audio.zip",
@@ -242,7 +229,6 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
           },
           "formats": [
             {
-              "rc.version": "",
               "mime_type": "application/pdf",
               "modified_at": 20151222120130,
               "size": 2171200,
@@ -250,8 +236,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
               "sig": "https://cdn.door43.org/en/tn/v4/en-tn.pdf.sig"
             },
             {
-              "rc.version": "0.2",
-              "mime_type": "application/zip; rc-type=help rc-content=markdown",
+              "mime_type": "application/zip; rc-type=help rc-content=markdown rc-version=0.2",
               "modified_at": 20151222120130,
               "size": 2171200,
               "url": "https://cdn.door43.org/en/tn/v4/en-tn-rc.zip",
@@ -286,7 +271,6 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
           },
           "formats": [
             {
-              "rc.version": "",
               "mime_type": "application/pdf",
               "modified_at": 20151222120130,
               "size": 2171200,
@@ -294,8 +278,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
               "sig": "https://cdn.door43.org/en/tw/v4/en-tw.pdf.sig"
             },
             {
-              "rc.version": "0.2",
-              "mime_type": "application/zip; rc-type=dict rc-content=markdown",
+              "mime_type": "application/zip; rc-type=dict rc-content=markdown rc-version=0.2",
               "modified_at": 20151222120130,
               "size": 2171200,
               "url": "https://cdn.door43.org/en/tw/v4/en-tw-rc.zip",
