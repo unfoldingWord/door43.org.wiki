@@ -8,7 +8,7 @@ The catalog is provided in `JSON` format.
 
 ## Guidelines
 
-* All timestamps are numbers in the form `yyyymmddhhmmss`.
+* All timestamps follow the encoding scheme defined in the [W3CDTF profile of ISO 8601](https://www.w3.org/TR/NOTE-datetime).
 * The catalog will be available at https://api.door43.org/v3/catalog.json. Where v3 is the API version.
 * Content linked to within the catalog will be available predominantly (though not exclusively) from https://cdn.door43.org.
 * Keys must always be represented even when the value is optional. If the key is not needed/available the value may be empty.
@@ -354,20 +354,15 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
 
 Much of the catalog should be self explanatory. Below are further details about less obvious terms.
 
-* `slug` cannot have underscores, see [resource container slug spec](http://resource-container.readthedocs.io/en/latest/structure.html#slug) for more information.
+* `identifiers` must be composed of lowercase alphanumeric characters and hyphens. Additionally: the first character must be a letter and the last character must **not** be a hyphen.
 
-* `languages` → `resources` → `status` → `translate_mode` indicates how/if the resource is translatable. 
- * `all`: the resource is always translatable.
- * `gl`: the resource is only translatable when gateway language mode is activated within an app.
- * `none`: the resource is never translatable.
+* `languages` → `resources` → `projects` → `categories` indicates the hierarchy under which the project is to be displayed. For example: the project `gen` would be nested under the `bible-ot` category when viewed in an application. Localized titles for each category are available in `languages` → `category_labels`.
 
-* `languages` → `resources` → `projects` → `categories` indicates the hierarchy under which the project is to be displayed. For example: the project `gen` would be nested under the `bible-ot` category when viewed in an application. Localized titles for each category are available in `languages` → `catalogs`.
-
-* The `formats` array provides links to the content in various media types.
-  * The `mime_type` field indicates the type of content that is available.  The most likely mime types to occur are USFM, PDF, and Zip.  The `application/zip; rc-type=book rc-content=usfm` formats are resource containers which will most often be used by translation apps such as [translationStudio](http://ufw.io/ts).
-    * `rc-type` give the type of resource container represented.
-    * `rc-content` gives the text format of translated content in the resource container.
-  * `rc_type` in the array indicates the type of resource container represented. See [Resource Container Types](http://resource-container.readthedocs.io/en/latest/resource_types.html) for more information.
+* `languages` → `resources` [→ `projects`] → `formats` provides links to content in various media types. Formats may be presented at the `resource` level when containing content for all projects or the `project` level when containing a single project.
+  * The `format` field indicates the type of content that is available for download. This is most commonly a zip archive with additional flag indicating the type of content within the archive.
+    * `type` indicates the type of [Resource Container](http://resource-container.readthedocs.io/en/latest/container_types.html) (RC) represented. RCs are most often used by translation apps such as [translationStudio](http://ufw.io/ts).
+    * `content` give the format of the content inside the RC.
+    * `version` gives the version of the RC specification this RC is built on.
 
 * `catalogs`: provides links to other supporting content.
 
@@ -380,7 +375,7 @@ Much of the catalog should be self explanatory. Below are further details about 
 
 ## Translating
 
-When used by a translation application the `application/zip+rc` format will most often be used as the source translation. Other formats may also be used.
+When used by a translation application formats that indicate an RC (e.g. `application/zip; type=book content=text/usfm version=rc2.0`) will most often be used as the source translation. Other formats may also be used.
 
 ## Consuming
 When used by a consuming application (a read only application) any format may be used.
