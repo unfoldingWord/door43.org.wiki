@@ -1,6 +1,6 @@
 ## Description
 
-The resource catalog provides a structured hierarchy of resources organized by language and project. Resources may be available in a number of different formats from [Resource Containers](http://resource-container.readthedocs.io/en/latest/index.html) which are highly structured translation modules, to binary outputs such as `pdf`.
+The resource catalog provides a structured hierarchy of resources organized by language and project. Resources may be available in a number of different formats from [Resource Containers](http://resource-container.readthedocs.io/en/v0.2/) which are highly structured translation modules, to binary outputs such as `pdf`.
 
 The catalog is provided in `JSON` format.
 
@@ -360,7 +360,7 @@ Much of the catalog should be self explanatory. Below are further details about 
 
 * `languages` → `resources` [→ `projects`] → `formats` provides links to content in various media types. Formats may be presented at the `resource` level when containing content for all projects or the `project` level when containing a single project.
   * The `format` field indicates the type of content that is available for download. This is most commonly a zip archive with additional flags indicating the type of content within the archive:
-    * `type` this flag indicates the type of [Resource Container](http://resource-container.readthedocs.io/en/latest/container_types.html) (RC) represented. RCs are most often used by translation apps such as [translationStudio](http://ufw.io/ts).
+    * `type` this flag indicates the type of [Resource Container](http://resource-container.readthedocs.io/en/v0.2/container_types.html) (RC) represented. RCs are most often used by translation apps such as [translationStudio](http://ufw.io/ts).
     * `content` this flag gives the format of the content inside the RC.
     * `version` this flag gives the version of the RC specification this RC is built on.
 
