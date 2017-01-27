@@ -130,14 +130,14 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                   "signature": "https://cdn.door43.org/en/ulb/v7/en-ulb-exo.usfm.sig"
                 },
                 {
-                  "mime_type": "application/pdf",
+                  "format": "application/pdf",
                   "modified": "2016-10-03",
                   "size": 2171200,
                   "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-exo.pdf",
                   "signature": "https://cdn.door43.org/en/ulb/v7/en-ulb-exo.pdf.sig"
                 },
                 {
-                  "mime_type": "application/zip; type=book content=text/usfm version=rc0.2",
+                  "format": "application/zip; type=book content=text/usfm version=rc0.2",
                   "modified": "2016-10-03",
                   "size": 2171200,
                   "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-exo-rc.zip",
@@ -359,10 +359,10 @@ Much of the catalog should be self explanatory. Below are further details about 
 * `languages` → `resources` → `projects` → `categories` indicates the hierarchy under which the project is to be displayed. For example: the project `gen` would be nested under the `bible-ot` category when viewed in an application. Localized titles for each category are available in `languages` → `category_labels`.
 
 * `languages` → `resources` [→ `projects`] → `formats` provides links to content in various media types. Formats may be presented at the `resource` level when containing content for all projects or the `project` level when containing a single project.
-  * The `format` field indicates the type of content that is available for download. This is most commonly a zip archive with additional flag indicating the type of content within the archive.
-    * `type` indicates the type of [Resource Container](http://resource-container.readthedocs.io/en/latest/container_types.html) (RC) represented. RCs are most often used by translation apps such as [translationStudio](http://ufw.io/ts).
-    * `content` give the format of the content inside the RC.
-    * `version` gives the version of the RC specification this RC is built on.
+  * The `format` field indicates the type of content that is available for download. This is most commonly a zip archive with additional flags indicating the type of content within the archive:
+    * `type` this flag indicates the type of [Resource Container](http://resource-container.readthedocs.io/en/latest/container_types.html) (RC) represented. RCs are most often used by translation apps such as [translationStudio](http://ufw.io/ts).
+    * `content` this flag gives the format of the content inside the RC.
+    * `version` this flag gives the version of the RC specification this RC is built on.
 
 * `catalogs`: provides links to other supporting content.
 
