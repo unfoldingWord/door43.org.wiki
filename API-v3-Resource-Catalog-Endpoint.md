@@ -27,12 +27,12 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
       "direction": "ltr",
       "resources": [
         {
-          "identifier": "en-ulb",
+          "identifier": "ulb",
           "title": "Unlocked Literal Bible",
           "source": [
             {
               "language": "en",
-              "identifier": "en-asv",
+              "identifier": "asv",
               "version": "1901"
             }
           ],
@@ -42,10 +42,10 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
             "Wycliffe Associates"
           ],
           "relation": [
-            "en-udb",
-            "en-tn",
-            "en-tq",
-            "en-tw"
+            "en/udb",
+            "en/tn",
+            "en/tq",
+            "en/tw"
           ],
           "publisher": "Door43",
           "issued": "2016-10-03",
@@ -148,12 +148,12 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
           ]
         },
         {
-          "identifier": "en-obs",
+          "identifier": "obs",
           "title": "Open Bible Stories",
           "source": [
             {
               "language": "en",
-              "identifier": "en-obs",
+              "identifier": "obs",
               "version": "4"
             }
           ],
@@ -164,9 +164,9 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
             "Audio: Narrator: Steve Lossing, Checker: Brad Harrington, Engineer: Brad Harrington"
           ],
           "relation": [
-            "en-tn",
-            "en-tq",
-            "en-tw"
+            "en/tn",
+            "en/tq",
+            "en/tw"
           ],
           "publisher": "Door43",
           "issued": "2015-08-26",
@@ -220,12 +220,12 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
           ]
         },
         {
-          "identifier": "en-tn",
+          "identifier": "tn",
           "title": "translationNotes",
           "source": [
             {
               "language": "en",
-              "identifier": "en-tn",
+              "identifier": "tn",
               "version": "4"
             }
           ],
@@ -235,9 +235,9 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
             "Wycliffe Associates"
           ],
           "relation": [
-            "en-ulb",
-            "en-udb",
-            "en-obs"
+            "en/ulb",
+            "en/udb",
+            "en/obs"
           ],
           "publisher": "Door43",
           "issued": "2015-12-17",
@@ -315,12 +315,12 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
           ]
         },
         {
-          "identifier": "en-tw",
+          "identifier": "tw",
           "title": "translationWords",
           "source": [
             {
               "language": "en",
-              "identifier": "en-tw",
+              "identifier": "tw",
               "version": "4"
             }
           ],
@@ -330,9 +330,9 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
             "Wycliffe Associates"
           ],
           "relation": [
-            "en-ulb",
-            "en-udb",
-            "en-obs"
+            "en/ulb",
+            "en/udb",
+            "en/obs"
           ],
           "publisher": "Door43",
           "issued": "2015-12-17",
