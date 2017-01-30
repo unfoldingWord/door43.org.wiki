@@ -264,6 +264,54 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
               "url": "https://cdn.door43.org/en/tn/v4/en-tn-rc.zip",
               "signature": "https://cdn.door43.org/en/tn/v4/en-tn-rc.zip.sig"
             }
+          ],
+          "projects": [
+            {
+              "identifier": "obs",
+              "title": "OBS translationNotes",
+              "sort": 0,
+              "categories": [],
+              "chunks_url": "",
+              "formats": [
+                {
+                  "format": "application/pdf",
+                  "modified": "2016-10-03",
+                  "size": 2171200,
+                  "url": "https://cdn.door43.org/en/tn/v4/en-tn-obs.pdf",
+                  "signature": "https://cdn.door43.org/en/tn/v4/en-tn-obs.pdf.sig"
+                },
+                {
+                  "format": "application/zip; type=help content=text/markdown version=rc0.2",
+                  "modified": "2016-10-03",
+                  "size": 2171200,
+                  "url": "https://cdn.door43.org/en/tn/v4/en-tn-obs-rc.zip",
+                  "signature": "https://cdn.door43.org/en/tn/v4/en-tn-obs-rc.zip.sig"
+                }
+              ]
+            },
+            {
+              "identifier": "gen",
+              "title": "Genesis translationNotes",
+              "sort": 0,
+              "categories": [],
+              "chunks_url": "",
+              "formats": [
+                {
+                  "format": "application/pdf",
+                  "modified": "2016-10-03",
+                  "size": 2171200,
+                  "url": "https://cdn.door43.org/en/tn/v4/en-tn-gen.pdf",
+                  "signature": "https://cdn.door43.org/en/tn/v4/en-tn-gen.pdf.sig"
+                },
+                {
+                  "format": "application/zip; type=help content=text/markdown version=rc0.2",
+                  "modified": "2016-10-03",
+                  "size": 2171200,
+                  "url": "https://cdn.door43.org/en/tn/v4/en-tn-gen-rc.zip",
+                  "signature": "https://cdn.door43.org/en/tn/v4/en-tn-gen-rc.zip.sig"
+                }
+              ]
+            }
           ]
         },
         {
