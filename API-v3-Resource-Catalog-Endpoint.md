@@ -164,8 +164,8 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
             "Audio: Narrator: Steve Lossing, Checker: Brad Harrington, Engineer: Brad Harrington"
           ],
           "relation": [
-            "en/tn",
-            "en/tq",
+            "en/obs-tn",
+            "en/obs-tq",
             "en/tw"
           ],
           "publisher": "Door43",
@@ -236,8 +236,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
           ],
           "relation": [
             "en/ulb",
-            "en/udb",
-            "en/obs"
+            "en/udb"
           ],
           "publisher": "Door43",
           "issued": "2015-12-17",
@@ -264,53 +263,50 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
               "url": "https://cdn.door43.org/en/tn/v4/en-tn-rc.zip",
               "signature": "https://cdn.door43.org/en/tn/v4/en-tn-rc.zip.sig"
             }
-          ],
-          "projects": [
+          ]
+        },
+        {
+          "identifier": "obs-tn",
+          "title": "translationNotes",
+          "source": [
             {
-              "identifier": "obs",
-              "title": "OBS translationNotes",
-              "sort": 0,
-              "categories": [],
-              "chunks_url": "",
-              "formats": [
-                {
-                  "format": "application/pdf",
-                  "modified": "2016-10-03",
-                  "size": 2171200,
-                  "url": "https://cdn.door43.org/en/tn/v4/en-tn-obs.pdf",
-                  "signature": "https://cdn.door43.org/en/tn/v4/en-tn-obs.pdf.sig"
-                },
-                {
-                  "format": "application/zip; type=help content=text/markdown version=rc0.2",
-                  "modified": "2016-10-03",
-                  "size": 2171200,
-                  "url": "https://cdn.door43.org/en/tn/v4/en-tn-obs-rc.zip",
-                  "signature": "https://cdn.door43.org/en/tn/v4/en-tn-obs-rc.zip.sig"
-                }
-              ]
+              "language": "en",
+              "identifier": "obs-tn",
+              "version": "4"
+            }
+          ],
+          "rights": "CC BY-SA 4.0",
+          "creator": "Wycliffe Associates",
+          "contributor": [
+            "Wycliffe Associates"
+          ],
+          "relation": [
+            "en/obs"
+          ],
+          "publisher": "Door43",
+          "issued": "2015-12-17",
+          "modified": "2015-12-17",
+          "version": "4",
+          "checking": {
+            "checking_entity": [
+              "Wycliffe Associates"
+            ],
+            "checking_level": "3"
+          },
+          "formats": [
+            {
+              "format": "application/pdf",
+              "modified": "2016-10-03",
+              "size": 2171200,
+              "url": "https://cdn.door43.org/en/obs-tn/v4/en-obs-tn.pdf",
+              "signature": "https://cdn.door43.org/en/obs-tn/v4/en-obs-tn.pdf.sig"
             },
             {
-              "identifier": "gen",
-              "title": "Genesis translationNotes",
-              "sort": 0,
-              "categories": [],
-              "chunks_url": "",
-              "formats": [
-                {
-                  "format": "application/pdf",
-                  "modified": "2016-10-03",
-                  "size": 2171200,
-                  "url": "https://cdn.door43.org/en/tn/v4/en-tn-gen.pdf",
-                  "signature": "https://cdn.door43.org/en/tn/v4/en-tn-gen.pdf.sig"
-                },
-                {
-                  "format": "application/zip; type=help content=text/markdown version=rc0.2",
-                  "modified": "2016-10-03",
-                  "size": 2171200,
-                  "url": "https://cdn.door43.org/en/tn/v4/en-tn-gen-rc.zip",
-                  "signature": "https://cdn.door43.org/en/tn/v4/en-tn-gen-rc.zip.sig"
-                }
-              ]
+              "format": "application/zip; type=help content=text/markdown version=rc0.2",
+              "modified": "2016-10-03",
+              "size": 2171200,
+              "url": "https://cdn.door43.org/en/obs-tn/v4/en-obs-tn-rc.zip",
+              "signature": "https://cdn.door43.org/en/obs-tn/v4/en-obs-tn-rc.zip.sig"
             }
           ]
         },
