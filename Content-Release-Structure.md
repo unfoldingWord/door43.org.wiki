@@ -30,23 +30,4 @@ Once we implement [Integrate with Gogs Tags/Releases](https://github.com/unfoldi
 
 ## Relevant Content
 
-The list of content that the above applies to is *anything we create and release*, as of the writing that includes all of the following:
-
-* OBS - Open Bible Stories
-* ULB - Unlocked Literal Bible
-* UDB - Unlocked Dynamic Bible
-* tN - translationNotes for the Bible
-* tN OBS - translationNotes for OBS
-* tQ - translationQuestions for the Bible
-* tQ OBS - translationQuestions for OBS
-* tW - translationWords for the Bible
-* tA - translationAcademy
-* UBC - Unlocked Bible Commentary
-* UBN - Unlocked Bible Notes
-* UGNT - Unlocked Greek NT
-* UHB - Unlocked Hebrew Bible
-* UGL - Unlocked Greek Lexicon
-* UHAL - Unlocked Hebrew & Aramaic Lexicon
-* UGG - Unlocked Greek Grammar
-* UHG - Unlocked Hebrew Grammar
-* UAG - Unlocked Aramaic Grammar 
+The list of content that the above applies to is *anything we create and release*.  The list of that content is maintained at https://git.door43.org/Door43/registry/src/master/README.md#resources.
