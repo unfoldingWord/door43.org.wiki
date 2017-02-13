@@ -1,3 +1,7 @@
+## Goal
+
+All repos need to have **at least 70% code coverage** before deployment.  After that, every PR **must increase** the code coverage.
+
 ## [DokuWiki to RC](https://github.com/unfoldingWord-dev/dokuwiki-to-rc)  [![Coverage Status](https://coveralls.io/repos/github/unfoldingWord-dev/dokuwiki-to-rc/badge.svg?branch=develop)](https://coveralls.io/github/unfoldingWord-dev/dokuwiki-to-rc?branch=develop)
 
 ## [Door43 Catalog](https://www.github.com/unfoldingWord-dev/d43-catalog) [![Coverage Status](https://coveralls.io/repos/github/unfoldingWord-dev/d43-catalog/badge.svg?branch=develop)](https://coveralls.io/github/unfoldingWord-dev/d43-catalog?branch=develop)
