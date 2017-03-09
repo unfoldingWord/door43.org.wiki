@@ -15,6 +15,8 @@ Legend: ✓ = Success; X = Not Built Yet
 | OBS tQ | [RC 0.2 Help](http://resource-container.readthedocs.io/en/latest/container_types.html#help-help) | X | X | X |
 | OBS tW | [RC 0.2 Dictionary](http://resource-container.readthedocs.io/en/latest/container_types.html#dictionary-dict) | X | X | X |
 | tA | [RC 0.2 Manual](http://resource-container.readthedocs.io/en/latest/container_types.html#manual-man) | X | X | X |
+
+Legend
 - OBS - Open Bible Stories
 - RC - Resource Container
 - tA - Translation Academy
