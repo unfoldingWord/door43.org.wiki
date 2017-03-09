@@ -17,4 +17,7 @@ Legend: ✓ = Success; X = Not Built Yet
 | tA | [RC 0.2 Manual](http://resource-container.readthedocs.io/en/latest/container_types.html#manual-man) | X | X | X |
 - OBS - Open Bible Stories
 - RC - Resource Container
+- tA - 
+- tN -  
 - tQ - Translation Questions
+- tS - Translation Studio
