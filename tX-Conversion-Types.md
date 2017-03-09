@@ -1,4 +1,6 @@
-This is a non-interactive matrix which describes various input and output types in the tX system.  Ideally, every box in the matrix will be a check mark. ( ✓ = Success; X = Not Built Yet ).
+This is a non-interactive matrix which describes various input and output types in the tX system.  Ideally, every box in the matrix will be a check mark.
+
+Legend: ✓ = Success; X = Not Built Yet
 
 | Resource | Resource Type | Door43 Page | HTML Download | DOCX Download |
 | --- | --- | --- | --- | --- |
