@@ -9,7 +9,7 @@ Legend: ✓ = Success; X = Not Built Yet
 | OBS | [RC 0.2 Book](http://resource-container.readthedocs.io/en/latest/container_types.html#book-book) | X | X | X |
 | Bible | tS Upload | X | X | X |
 | Bible | Single USFM | X | X | X |
-| Bible | USFM Bundle | X | X | X |
+| Bible | [RC 0.2 USFM Bundle](http://resource-container.readthedocs.io/en/latest/container_types.html#bundle-bundle) | X | X | X |
 | Bible | RC 0.2 | X | X | X |
 | OBS tN | [RC 0.2 Help](http://resource-container.readthedocs.io/en/latest/container_types.html#help-help) | X | X | X |
 | OBS tQ | [RC 0.2 Help](http://resource-container.readthedocs.io/en/latest/container_types.html#help-help) | X | X | X |
