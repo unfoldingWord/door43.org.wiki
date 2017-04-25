@@ -66,7 +66,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
               "signature": "https://cdn.door43.org/en/ulb/v7/en-ulb-usfm.zip.sig"
             },
             {
-              "format": "application/zip; type=audio content=audio/mp3 version=rc0.2",
+              "format": "application/zip; type=audio content=audio/mp3 conformsto=rc0.2",
               "modified": "2016-10-03",
               "size": 2171200,
               "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-rc-audio.zip",
@@ -98,14 +98,14 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                   "signature": "https://cdn.door43.org/en/ulb/v7/en-ulb-gen.pdf.sig"
                 },
                 {
-                  "format": "application/zip; type=book content=text/usfm version=rc0.2",
+                  "format": "application/zip; type=book content=text/usfm conformsto=rc0.2",
                   "modified": "2016-10-03",
                   "size": 2171200,
                   "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-gen-rc.zip",
                   "signature": "https://cdn.door43.org/en/ulb/v7/en-ulb-gen-rc.zip.sig"
                 },
                 {
-                  "format": "application/zip; type=audio content=audio/mp3 version=rc0.2",
+                  "format": "application/zip; type=audio content=audio/mp3 conformsto=rc0.2",
                   "modified": "2016-10-03",
                   "size": 2171200,
                   "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-gen-rc-audio.zip",
@@ -137,7 +137,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                   "signature": "https://cdn.door43.org/en/ulb/v7/en-ulb-exo.pdf.sig"
                 },
                 {
-                  "format": "application/zip; type=book content=text/usfm version=rc0.2",
+                  "format": "application/zip; type=book content=text/usfm conformsto=rc0.2",
                   "modified": "2016-10-03",
                   "size": 2171200,
                   "url": "https://cdn.door43.org/en/ulb/v7/en-ulb-exo-rc.zip",
@@ -195,21 +195,21 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                   "signature": "https://cdn.door43.org/en/obs/v4/en-obs-v4.pdf.sig"
                 },
                 {
-                  "format": "application/zip; type=book content=text/usfm version=rc0.2",
+                  "format": "application/zip; type=book content=text/usfm conformsto=rc0.2",
                   "modified": "2016-10-03",
                   "size": 2171200,
                   "url": "https://cdn.door43.org/en/obs/v4/en-obs-rc.zip",
                   "signature": "https://cdn.door43.org/en/obs/v4/en-obs-rc.zip.sig"
                 },
                 {
-                  "format": "application/zip; type=video content=video/mp4 version=rc0.2",
+                  "format": "application/zip; type=video content=video/mp4 conformsto=rc0.2",
                   "modified": "2016-10-03",
                   "size": 21712000,
                   "url": "https://cdn.door43.org/en/obs/v4/en-obs-rc-video.zip",
                   "signature": "https://cdn.door43.org/en/obs/v4/en-obs-rc-video.zip.sig"
                 },
                 {
-                  "format": "application/zip; type=audio content=audio/mp3 version=rc0.2",
+                  "format": "application/zip; type=audio content=audio/mp3 conformsto=rc0.2",
                   "modified": "2016-10-03",
                   "size": 2171200,
                   "url": "https://cdn.door43.org/en/obs/v4/en-obs-rc-audio.zip",
@@ -257,7 +257,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
               "signature": "https://cdn.door43.org/en/tn/v4/en-tn.pdf.sig"
             },
             {
-              "format": "application/zip; type=help content=text/markdown version=rc0.2",
+              "format": "application/zip; type=help content=text/markdown conformsto=rc0.2",
               "modified": "2016-10-03",
               "size": 2171200,
               "url": "https://cdn.door43.org/en/tn/v4/en-tn-rc.zip",
@@ -302,7 +302,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
               "signature": "https://cdn.door43.org/en/obs-tn/v4/en-obs-tn.pdf.sig"
             },
             {
-              "format": "application/zip; type=help content=text/markdown version=rc0.2",
+              "format": "application/zip; type=help content=text/markdown conformsto=rc0.2",
               "modified": "2016-10-03",
               "size": 2171200,
               "url": "https://cdn.door43.org/en/obs-tn/v4/en-obs-tn-rc.zip",
@@ -349,7 +349,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
               "signature": "https://cdn.door43.org/en/tw/v4/en-tw.pdf.sig"
             },
             {
-              "format": "application/zip; type=dict content=text/markdown version=rc0.2",
+              "format": "application/zip; type=dict content=text/markdown conformsto=rc0.2",
               "modified": "2016-10-03",
               "size": 2171200,
               "url": "https://cdn.door43.org/en/tw/v4/en-tw-rc.zip",
@@ -406,7 +406,7 @@ Much of the catalog should be self explanatory. Below are further details about 
   * The `format` field indicates the type of content that is available for download. This is most commonly a zip archive with additional flags indicating the type of content within the archive:
     * `type` this flag indicates the type of [Resource Container](http://resource-container.readthedocs.io/en/v0.2/container_types.html) (RC) represented. RCs are most often used by translation apps such as [translationStudio](http://ufw.io/ts).
     * `content` this flag gives the format of the content inside the RC.
-    * `version` this flag gives the version of the RC specification this RC is built on.
+    * `conformsto` this flag gives the version of the RC specification this RC is built on.
 
 * `catalogs`: provides links to other supporting content.
 
