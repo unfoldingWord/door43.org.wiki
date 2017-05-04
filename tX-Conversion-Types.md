@@ -11,10 +11,12 @@ Legend: ✓ = Success; X = Not Built Yet
 | Bible | Single USFM | X | X | X |
 | [Bible](https://git.door43.org/Door43-Catalog/ne-ulb) | [RC 0.2 USFM Bundle](http://resource-container.readthedocs.io/en/latest/container_types.html#bundle-bundle) | [✓](https://live.door43.org/u/Door43-Catalog/ne-ulb/ed87f2c2fc/) | X | X |
 | Bible | RC 0.2 | X | X | X |
-| OBS tN | [RC 0.2 Help](http://resource-container.readthedocs.io/en/latest/container_types.html#help-help) | X | X | X |
-| OBS tQ | [RC 0.2 Help](http://resource-container.readthedocs.io/en/latest/container_types.html#help-help) | X | X | X |
-| OBS tW | [RC 0.2 Dictionary](http://resource-container.readthedocs.io/en/latest/container_types.html#dictionary-dict) | X | X | X |
-| tA | [RC 0.2 Manual](http://resource-container.readthedocs.io/en/latest/container_types.html#manual-man) | X | X | X |
+| [OBS tN](https://git.door43.org/Door43/en-obs-tn) | [RC 0.2 Help](http://resource-container.readthedocs.io/en/latest/container_types.html#help-help) | X | X | X |
+| [OBS tQ](https://git.door43.org/Door43/en-obs-tq) | [RC 0.2 Help](http://resource-container.readthedocs.io/en/latest/container_types.html#help-help) | X | X | X |
+| [tN](https://git.door43.org/Door43/en_tn) | [RC 0.2 Help](http://resource-container.readthedocs.io/en/latest/container_types.html#help-help) | X | X | X |
+| [tQ](https://git.door43.org/Door43/en-tq) | [RC 0.2 Help](http://resource-container.readthedocs.io/en/latest/container_types.html#help-help) | X | X | X |
+| [tW](https://git.door43.org/Door43/en-tw) | [RC 0.2 Dictionary](http://resource-container.readthedocs.io/en/latest/container_types.html#dictionary-dict) | X | X | X |
+| [tA](https://git.door43.org/Door43/en-ta) | [RC 0.2 Manual](http://resource-container.readthedocs.io/en/latest/container_types.html#manual-man) | X | X | X |
 
 Legend
 - OBS - Open Bible Stories
