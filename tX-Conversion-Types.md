@@ -8,7 +8,7 @@ Legend: ✓ = Success; X = Not Built Yet
 | [OBS](https://git.door43.org/karimkelvinkoroma/tem_obs_text_obs) | tS Upload | [✓](https://live.door43.org/u/karimkelvinkoroma/tem_obs_text_obs/60396bbcda/) | X | X |
 | [OBS](https://git.door43.org/Door43/en-obs) | [RC 0.2 Book](http://resource-container.readthedocs.io/en/latest/container_types.html#book-book) | [✓](https://live.door43.org/u/Door43/en-obs/a6fc529b85/) | X | X |
 | [Bible](https://git.door43.org/ardiyw/id_mat_text_ulb) | tS Upload | [✓](https://live.door43.org/u/ardiyw/id_mat_text_ulb/3267381bf2/) | X | X |
-| Bible | Single USFM | X | X | X |
+| [Bible](https://git.door43.org/jag3773/ne-ulb/src/9cc225fbe9422b81e45b14d06d2d73cd08407940) | Single USFM | [✓](https://live.door43.org/u/jag3773/ne-ulb/9cc225fbe9/) | X | X |
 | [Bible](https://git.door43.org/Door43-Catalog/ne-ulb) | [RC 0.2 USFM Bundle](http://resource-container.readthedocs.io/en/latest/container_types.html#bundle-bundle) | [✓](https://live.door43.org/u/Door43-Catalog/ne-ulb/ed87f2c2fc/) | X | X |
 | Bible | RC 0.2 | X | X | X |
 | [OBS tN](https://git.door43.org/Door43/en-obs-tn) | [RC 0.2 Help](http://resource-container.readthedocs.io/en/latest/container_types.html#help-help) | X | X | X |
