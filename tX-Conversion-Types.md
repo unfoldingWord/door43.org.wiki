@@ -6,7 +6,7 @@ Legend: ✓ = Success; X = Not Built Yet
 | --- | --- | :---: | :---: | :---: |
 | [OBS](https://git.door43.org/Door43/en-obs/src/2b3288a11929ad3a66fbc9abe35beceb9191a737) | Pre RC | [✓](https://live.door43.org/u/Door43/en-obs/2b3288a119/index.html) | X | X |
 | [OBS](https://git.door43.org/karimkelvinkoroma/tem_obs_text_obs) | tS Upload | [✓](https://live.door43.org/u/karimkelvinkoroma/tem_obs_text_obs/60396bbcda/) | X | X |
-| [OBS](https://git.door43.org/Door43/en-obs) | [RC 0.2 Book](http://resource-container.readthedocs.io/en/latest/container_types.html#book-book) | X | X | X |
+| [OBS](https://git.door43.org/Door43/en-obs) | [RC 0.2 Book](http://resource-container.readthedocs.io/en/latest/container_types.html#book-book) | [✓](https://live.door43.org/u/Door43/en-obs/a6fc529b85/) | X | X |
 | [Bible](https://git.door43.org/ardiyw/id_mat_text_ulb) | tS Upload | [✓](https://live.door43.org/u/ardiyw/id_mat_text_ulb/3267381bf2/) | X | X |
 | Bible | Single USFM | X | X | X |
 | [Bible](https://git.door43.org/Door43-Catalog/ne-ulb) | [RC 0.2 USFM Bundle](http://resource-container.readthedocs.io/en/latest/container_types.html#bundle-bundle) | [✓](https://live.door43.org/u/Door43-Catalog/ne-ulb/ed87f2c2fc/) | X | X |
