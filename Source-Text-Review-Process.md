@@ -22,6 +22,7 @@ The Help Desk may help with this process if needed by the Approver.
 
 Once the Product Owner has been assigned the ticket, he will prioritize the request relative to the work queue of the Developers.  The following may happen when the request is ready to be filled:
 
+* During Sprint Planning the Product Owner will tally up the outstanding publish requests and create a "Content Publish" ticket that is estimated at the number of tickets.  For example, usually 5 requests would equal 5 points.
 * The Product Owner will assign a Developer to fill the request.
 * The Product Owner or the developer may use the "Content Format Issue" label and the comment box to let the requestor know that there are problems with the content formatting.
 * Once Published, the developer will attach the "Published" label to the issue and assign it to the Help Desk.
