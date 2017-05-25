@@ -416,6 +416,9 @@ Much of the catalog should be self explanatory. Below are further details about 
 
 * `languages` → `versification_labels`: provides human readable labels to the different versification systems available in the catalog. These labels may be used, for example, when a user imports raw content such as USFM and are given the opportunity to select the appropriate versification system.
 
+* `languages` → `resources` → `modified`: gives the date the resource was last modified according to the translator.
+
+* \* → `formats` → `modified`: gives the date of the most recent commit in [DCS](https://git.door43.org/).
 
 ## Translating
 
