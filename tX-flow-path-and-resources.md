@@ -15,7 +15,9 @@
  * tX Manager immediately after inserting job to DB returns information about the job to the client, which in turns returns that to Gogs as the response (END)
 
 ## Thread 2
- * DynamoDB, when job is saved to the tx-job table, triggers the Start Job function of tX Manager (Lambda)
+
+### DynamoDB
+ * When job is saved to the tx-job table, triggers the Start Job function of tX Manager (Lambda)
 
 ### MANAGER
  * If the job is of status 'requested', tX Manager determines if a converter can convert this job, sets the status to 'started' in the DB, and calls the converter's function (Lambda)
@@ -27,7 +29,9 @@
  * Callback function, if conversion was a success, unpacks the 'output' ZIP into cdn.door43.org/u/<owner_of_repo>/<repo_name>/<commit_10_chars> and puts the info about the job in build_log.json in the same directory, as well as the manifest.json file of the repo if there is one (S3) (END)
 
 ## Thread 3
- * When a build_log.json is saved to the cdn.door43.org S3 bucket (both when the client gets a request and gets a callback) it triggers the Door43 Deploy function (Lambda)
+
+### S3
+ * When a build_log.json is saved to the cdn.door43.org S3 bucket (both when the client gets a request and gets a callback, so twice per conversion request) it triggers the Door43 Deploy function (Lambda)
 
 ### DOOR43 DEPLOYER
  * Door43 Deploy function templates the raw converted files in the cdn.door43.org S3 bucket based on resource_type and uploads those files, the build_log.json, the manifest.json and a project.json of all project commits to door43.org/u/<owner_of_repo>/<repo_name>/<commit_id> (S3) (END)
