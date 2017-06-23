@@ -9,7 +9,7 @@
 
 ### CLIENT
  * Client downloads zip from Gogs, unpacks it, and loads the manifest from the repo
- * The manifest and details about this project is saved to the tx-manager table (DynamoDB)
+ * The manifest and details about this project is saved to the tx-manifest table (DynamoDB)
  * Using the preprocessors, it massages data according to the resource identifier, and zips modified files in to a zip file and uploads it to the tx-webhook-client bucket (S3)
  * Client creates a payload with the new job's info including URL to the ZIP file and its own Gogs user_token and sends payload to tX manager @ https://api.door43.org/tx/job (Lambda)
 
