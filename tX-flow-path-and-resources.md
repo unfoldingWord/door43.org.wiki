@@ -7,12 +7,20 @@
  * Gogs triggers webhook and sends commit payload to client at https://api.door43.org/client/webhook (Lambda) 
 
 ### CLIENT
- * Client downloads zip from Gogs, unpacks it, massages data according to the resource type and manifest version, and zips modified files in to a zip file and uploads it to the tx-webhook-client bucket (S3)
+ * Client downloads zip from Gogs, unpacks it, and loads the manifest from the repo
+ * The manifest and details about this project is saved to the tx-manager table (DynamoDB)
+ * Using the preprocessors, it massages data according to the resource identifier, and zips modified files in to a zip file and uploads it to the tx-webhook-client bucket (S3)
  * Client creates a payload with the new job's info including URL to the ZIP file and its own Gogs user_token and sends payload to tX manager @ https://api.door43.org/tx/job (Lambda)
 
 ### MANAGER
  * tX Manager sets up the job for conversion by saving the job data to the database with a status of 'requested' (DynamoDB)
- * tX Manager immediately after inserting job to DB returns information about the job to the client, which in turns returns that to Gogs as the response (END)
+ * tX Manager immediately after inserting job to DB returns information about the job to the client in the API response
+
+### CLIENT 
+ * Client receives the job status JSON array from the Manager and returns it in the API response to Gogs
+
+### GOGS
+ * Gogs displays the API response JSON in the webhook results page
 
 ## Thread 2
 
