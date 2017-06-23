@@ -5,7 +5,8 @@
 ### GOGS
  * Commit is made on git.door43.org (Gogs)
  * Gogs triggers webhook and sends commit payload to client at https://api.door43.org/client/webhook (Lambda) 
- * **CLIENT**
+
+### CLIENT
  * Client downloads zip from Gogs, unpacks it, massages data according to the resource type and manifest version, and zips modified files in to a zip file and uploads it to the tx-webhook-client bucket (S3)
  * Client creates a payload with the new job's info including URL to the ZIP file and its own Gogs user_token and sends payload to tX manager @ https://api.door43.org/tx/job (Lambda)
 
