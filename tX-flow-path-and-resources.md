@@ -1,6 +1,7 @@
 # Flow and path of data for tX:
 
-## Thread 1
+
+## THREAD 1
 
 ### GOGS
  * Commit is made on git.door43.org (Gogs)
@@ -22,7 +23,8 @@
 ### GOGS
  * Gogs displays the API response JSON in the webhook results page
 
-## Thread 2
+
+## THREAD 2
 
 ### DynamoDB
  * When job is saved to the tx-job table, triggers the Start Job function of tX Manager (Lambda)
@@ -36,7 +38,8 @@
 ### CLIENT
  * Callback function, if conversion was a success, unpacks the 'output' ZIP into cdn.door43.org/u/<owner_of_repo>/<repo_name>/<commit_10_chars> and puts the info about the job in build_log.json in the same directory, as well as the manifest.json file of the repo if there is one (S3) (END)
 
-## Thread 3
+
+## THREAD 3
 
 ### S3
  * When a build_log.json is saved to the cdn.door43.org S3 bucket (both when the client gets a request and gets a callback, so twice per conversion request) it triggers the Door43 Deploy function (Lambda)
@@ -44,4 +47,3 @@
 ### DOOR43 DEPLOYER
  * Door43 Deploy function templates the raw converted files in the cdn.door43.org S3 bucket based on resource_type and uploads those files, the build_log.json, the manifest.json and a project.json of all project commits to door43.org/u/<owner_of_repo>/<repo_name>/<commit_id> (S3) (END)
 
-Note: Output of all Lambda functions can be viewed from their "Monitor" tab.
