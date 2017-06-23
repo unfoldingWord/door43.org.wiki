@@ -1,4 +1,4 @@
-# Flow and path of data for tX:
+# Flow and path of data for tX
 
 
 ## THREAD 1
