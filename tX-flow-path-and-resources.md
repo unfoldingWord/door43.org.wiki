@@ -20,9 +20,9 @@
  * When job is saved to the tx-job table, triggers the Start Job function of tX Manager (Lambda)
 
 ### MANAGER
- * If the job is of status 'requested', tX Manager determines if a converter can convert this job, sets the status to 'started' in the DB, and calls the converter's function (Lambda)
+ * If the job is of status 'requested', tX Manager determines if a converter can convert this job, sets the status to 'started' in the tx-job table (DynamoDB), and calls the converter's function (Lambda)
  * Converter downloads the ZIP from 'source', converts the files in alphabetical order, zips up converted files, uploads to the 'output' location given by tX Manager, and returns status, log, warnings and errors in payload to tX Manager
- * tX Manager saves the result to DB (DynamoDB)
+ * tX Manager saves the result to tx-job table with a status of 'finished' (DynamoDB)
  * If the job request has a 'callback' URL, tX Manager calls that with the job info and results, The client above will give it https://api.door43.org/client/callback (Lambda)
 
 ### CLIENT
