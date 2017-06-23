@@ -21,7 +21,9 @@
  * Client receives the job status JSON array from the Manager and returns it in the API response to Gogs
 
 ### GOGS
- * Gogs displays the API response JSON in the webhook results page
+ * Gogs displays the API response JSON in the webhook results page 
+
+(END THREAD 1)
 
 
 ## THREAD 2
@@ -36,7 +38,9 @@
  * If the job request has a 'callback' URL, tX Manager calls that with the job info and results, The client above will give it https://api.door43.org/client/callback (Lambda)
 
 ### CLIENT
- * Callback function, if conversion was a success, unpacks the 'output' ZIP into cdn.door43.org/u/<owner_of_repo>/<repo_name>/<commit_10_chars> and puts the info about the job in build_log.json in the same directory, as well as the manifest.json file of the repo if there is one (S3) (END)
+ * Callback function, if conversion was a success, unpacks the 'output' ZIP into cdn.door43.org/u/<owner_of_repo>/<repo_name>/<commit_10_chars> and puts the info about the job in build_log.json in the same directory, as well as the manifest.json file of the repo if there is one (S3) 
+
+(END THREAD 2)
 
 
 ## THREAD 3
@@ -45,5 +49,7 @@
  * When a build_log.json is saved to the cdn.door43.org S3 bucket (both when the client gets a request and gets a callback, so twice per conversion request) it triggers the Door43 Deploy function (Lambda)
 
 ### DOOR43 DEPLOYER
- * Door43 Deploy function templates the raw converted files in the cdn.door43.org S3 bucket based on resource_type and uploads those files, the build_log.json, the manifest.json and a project.json of all project commits to door43.org/u/<owner_of_repo>/<repo_name>/<commit_id> (S3) (END)
+ * Door43 Deploy function templates the raw converted files in the cdn.door43.org S3 bucket based on resource_type and uploads those files, the build_log.json, the manifest.json and a project.json of all project commits to door43.org/u/<owner_of_repo>/<repo_name>/<commit_id> (S3) 
+
+(END THREAD 3)
 
