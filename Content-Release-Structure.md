@@ -15,7 +15,7 @@ At a high level, every piece of source content that we release needs to have the
 
 ## Implementation
 
-The above components shall be implemented first and foremost by a Gogs or Github release, which requires using a git tag to identify a commit as a specific version.  [Version 4 of the ULB](https://github.com/unfoldingWord/ulb-en/releases/tag/v4) is an example that does the following:
+The above components shall be implemented first and foremost by a DCS release, which requires using a git tag to identify a commit as a specific version.  [Version 4 of OBS](https://github.com/unfoldingWord/ulb-en/releases/tag/v4) is an example that does the following:
 
 * Release Announcement satisfied via Github release entry
 * Git tag is `v4`
@@ -26,7 +26,7 @@ The above components shall be implemented first and foremost by a Gogs or Github
 * There is a link to a changelog that compares `v3` with `v4`
 * [Public webpage](https://unfoldingword.org/ulb/) links to the [Github releases for the project](https://github.com/unfoldingWord/ulb-en/releases)
 
-Once we implement [Integrate with Gogs Tags/Releases](https://github.com/unfoldingWord-dev/door43.org/issues/33) into the Door43 website, much of the public facing items may be automatically taken care of in a more user friendly manner.
+Once we implement [Integrate with DCS Tags/Releases](https://github.com/unfoldingWord-dev/door43.org/issues/33) into the Door43 website, much of the public facing items may be automatically taken care of in a more user friendly manner.
 
 ## Relevant Content
 
