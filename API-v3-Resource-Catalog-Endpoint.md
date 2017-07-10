@@ -220,7 +220,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                       "length": 268,
                       "modified": "2016-10-03",
                       "identifier": "01",
-                      "url": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/360p/obs_01_360p.mp4"
+                      "url": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/360p/obs_01_360p.mp4",
                       "signature": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/360p/obs_01_360p.mp4.sig"
                     },
                     {
@@ -246,7 +246,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                       "length": 268,
                       "modified": "2016-10-03",
                       "identifier": "01",
-                      "url": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/720p/obs_01_720p.mp4"
+                      "url": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/720p/obs_01_720p.mp4",
                       "signature": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/720p/obs_01_720p.mp4.sig"
                     },
                     {
@@ -254,7 +254,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                       "length": 214,
                       "modified": "2016-10-03",
                       "identifier": "02",
-                      "url": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/720p/obs_02_720p.mp4"
+                      "url": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/720p/obs_02_720p.mp4",
                       "signature": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/720p/obs_02_720p.mp4.sig"
                     }
                   ]
@@ -272,7 +272,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                       "length": 268,
                       "modified": "2016-10-03",
                       "identifier": "01",
-                      "url": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/32kbps/obs_01_32kbps.mp3"
+                      "url": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/32kbps/obs_01_32kbps.mp3",
                       "signature": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/32kbps/obs_01_32kbps.mp3.sig"
                     },
                     {
@@ -280,7 +280,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                       "length": 214,
                       "modified": "2016-10-03",
                       "identifier": "02",
-                      "url": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/32kbps/obs_02_32kbps.mp3"
+                      "url": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/32kbps/obs_02_32kbps.mp3",
                       "signature": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/32kbps/obs_02_32kbps.mp3.sig"
                     }
                   ]
@@ -298,7 +298,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                       "length": 268,
                       "modified": "2016-10-03",
                       "identifier": "01",
-                      "url": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/64kbps/obs_01_64kbps.mp3"
+                      "url": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/64kbps/obs_01_64kbps.mp3",
                       "signature": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/64kbps/obs_01_64kbps.mp3.sig"
                     },
                     {
@@ -306,7 +306,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                       "length": 214,
                       "modified": "2016-10-03",
                       "identifier": "02",
-                      "url": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/64kbps/obs_02_64kbps.mp3"
+                      "url": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/64kbps/obs_02_64kbps.mp3",
                       "signature": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/64kbps/obs_02_64kbps.mp3.sig"
                     }
                   ]
