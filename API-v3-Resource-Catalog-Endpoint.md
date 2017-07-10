@@ -221,13 +221,15 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                       "modified": "2016-10-03",
                       "identifier": "01",
                       "url": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/360p/obs_01_360p.mp4"
+                      "signature": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/360p/obs_01_360p.mp4.sig"
                     },
                     {
                       "size": 1731899,
                       "length": 214,
                       "modified": "2016-10-03",
                       "identifier": "02",
-                      "url": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/360p/obs_02_360p.mp4"
+                      "url": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/360p/obs_02_360p.mp4",
+                      "signature": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/360p/obs_02_360p.mp4.sig"
                     }
                   ]
                 },
@@ -245,6 +247,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                       "modified": "2016-10-03",
                       "identifier": "01",
                       "url": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/720p/obs_01_720p.mp4"
+                      "signature": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/720p/obs_01_720p.mp4.sig"
                     },
                     {
                       "size": 1731899,
@@ -252,6 +255,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                       "modified": "2016-10-03",
                       "identifier": "02",
                       "url": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/720p/obs_02_720p.mp4"
+                      "signature": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/720p/obs_02_720p.mp4.sig"
                     }
                   ]
                 },
@@ -269,6 +273,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                       "modified": "2016-10-03",
                       "identifier": "01",
                       "url": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/32kbps/obs_01_32kbps.mp3"
+                      "signature": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/32kbps/obs_01_32kbps.mp3.sig"
                     },
                     {
                       "size": 1731899,
@@ -276,6 +281,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                       "modified": "2016-10-03",
                       "identifier": "02",
                       "url": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/32kbps/obs_02_32kbps.mp3"
+                      "signature": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/32kbps/obs_02_32kbps.mp3.sig"
                     }
                   ]
                 },
@@ -293,6 +299,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                       "modified": "2016-10-03",
                       "identifier": "01",
                       "url": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/64kbps/obs_01_64kbps.mp3"
+                      "signature": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/64kbps/obs_01_64kbps.mp3.sig"
                     },
                     {
                       "size": 1731899,
@@ -300,6 +307,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                       "modified": "2016-10-03",
                       "identifier": "02",
                       "url": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/64kbps/obs_02_64kbps.mp3"
+                      "signature": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/64kbps/obs_02_64kbps.mp3.sig"
                     }
                   ]
                 }
@@ -517,6 +525,11 @@ Much of the catalog should be self explanatory. Below are further details about 
 * `languages` → `resources` → `modified`: gives the date the resource was last modified according to the translator.
 
 * \* → `formats` → `modified`: gives the date of the most recent commit in [DCS](https://git.door43.org/).
+* \* → `formats` → `quality`: if appropriate this specifies the quality of the media such as bitrate or dpi.
+* \* → `formats` → `chapters`: lists additional files for download broken up by chapter.
+* \* → `formats` → `chapters` → `length`: if applicable, the length of the media file in seconds.
+* \* → `formats` → `chapters` → `identifier`: the chapter identifier.
+
 
 ## Translating
 
