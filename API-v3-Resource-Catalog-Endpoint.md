@@ -533,7 +533,7 @@ Much of the catalog should be self explanatory. Below are further details about 
 
 ## Translating
 
-When used by a translation application formats that indicate an RC (e.g. `application/zip; type=book content=text/usfm version=rc2.0`) will most often be used as the source translation. Other formats may also be used.
+Translation applications will usually use RC formats (e.g. `application/zip; type=book content=text/usfm conformsto=rc2.0`). Other formats may also be used.
 
 ## Consuming
-When used by a consuming application (a read only application) any format may be used.
+A consuming application (a read only application) may use any format.
