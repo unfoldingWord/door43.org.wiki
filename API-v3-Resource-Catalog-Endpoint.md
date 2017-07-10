@@ -533,7 +533,7 @@ Much of the catalog should be self explanatory. Below are further details about 
 
 ## Translating
 
-Translation applications will usually use RC formats (e.g. `application/zip; type=book content=text/usfm conformsto=rc2.0`). Other formats may also be used.
+Translation applications will usually use RC formats (e.g. `application/zip; type=bundle content=text/usfm conformsto=rc2.0`). Other formats may also be used.
 
 ## Consuming
 A consuming application (a read only application) may use any format.
