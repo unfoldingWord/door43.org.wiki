@@ -213,15 +213,47 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                   "size": 21712000,
                   "quality": "360p",
                   "url": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/360p/obs.zip",
-                  "signature": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/360p/obs.zip.sig"
+                  "signature": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/360p/obs.zip.sig",
+                  "source": [
+                    {
+                      "size": 2171200,
+                      "length": 268,
+                      "modified": "2016-10-03",
+                      "chapter": "01",
+                      "url": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/360p/obs_01_360p.mp4"
+                    },
+                    {
+                      "size": 1731899,
+                      "length": 214,
+                      "modified": "2016-10-03",
+                      "chapter": "02",
+                      "url": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/360p/obs_02_360p.mp4"
+                    }
+                  ]
                 },
                 {
                   "format": "application/zip; content=video/mp4",
                   "modified": "2016-10-03",
                   "size": 21712000,
                   "quality": "720p",
-                  "url": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/730p/obs.zip",
-                  "signature": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/720p/obs.zip.sig"
+                  "url": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/720p/obs.zip",
+                  "signature": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/720p/obs.zip.sig",
+                  "source": [
+                    {
+                      "size": 2171200,
+                      "length": 268,
+                      "modified": "2016-10-03",
+                      "chapter": "01",
+                      "url": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/720p/obs_01_720p.mp4"
+                    },
+                    {
+                      "size": 1731899,
+                      "length": 214,
+                      "modified": "2016-10-03",
+                      "chapter": "02",
+                      "url": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/720p/obs_02_720p.mp4"
+                    }
+                  ]
                 },
                 {
                   "format": "application/zip; content=audio/mp3",
@@ -229,7 +261,23 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                   "size": 2171200,
                   "quality": "32kbps",
                   "url": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/32kbps/obs.zip",
-                  "signature": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/32kbps/obs.zip.sig"
+                  "signature": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/32kbps/obs.zip.sig",
+                  "source": [
+                    {
+                      "size": 2171200,
+                      "length": 268,
+                      "modified": "2016-10-03",
+                      "chapter": "01",
+                      "url": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/32kbps/obs_01_32kbps.mp3"
+                    },
+                    {
+                      "size": 1731899,
+                      "length": 214,
+                      "modified": "2016-10-03",
+                      "chapter": "02",
+                      "url": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/32kbps/obs_02_32kbps.mp3"
+                    }
+                  ]
                 },
                 {
                   "format": "application/zip; content=audio/mp3",
@@ -237,7 +285,23 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                   "size": 2171200,
                   "quality": "64kbps",
                   "url": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/64kbps/obs.zip",
-                  "signature": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/64kbps/obs.zip.sig"
+                  "signature": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/64kbps/obs.zip.sig",
+                  "source": [
+                    {
+                      "size": 2171200,
+                      "length": 268,
+                      "modified": "2016-10-03",
+                      "chapter": "01",
+                      "url": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/64kbps/obs_01_64kbps.mp3"
+                    },
+                    {
+                      "size": 1731899,
+                      "length": 214,
+                      "modified": "2016-10-03",
+                      "chapter": "02",
+                      "url": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/64kbps/obs_02_64kbps.mp3"
+                    }
+                  ]
                 }
               ]
             }
