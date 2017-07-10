@@ -18,7 +18,7 @@ The catalog is provided in `JSON` format.
 
 The following is an example JSON catalog endpoint and is the **in-progress** reference guide.
 
-```
+```json
 {
   "languages": [
     {
@@ -37,10 +37,18 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
             }
           ],
           "rights": "CC BY-SA 4.0",
-          "creator": "Wycliffe Associates",
+          "checking": {
+            "checking_entity": [
+              "Wycliffe Associates"
+            ],
+            "checking_level": "3"
+          },
+          "comment": "",
           "contributor": [
             "Wycliffe Associates"
           ],
+          "creator": "Wycliffe Associates",
+          "description": "",
           "relation": [
             "en/udb",
             "en/tn",
@@ -51,12 +59,6 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
           "issued": "2016-10-03",
           "modified": "2016-10-03",
           "version": "7",
-          "checking": {
-            "checking_entity": [
-              "Wycliffe Associates"
-            ],
-            "checking_level": "3"
-          },
           "formats": [
             {
               "format": "application/zip; content=text/usfm",
@@ -179,6 +181,8 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
             ],
             "checking_level": "3"
           },
+          "comment": "",
+          "description": "An unrestricted visual mini-Bible in any language",
           "projects": [
             {
               "identifier": "obs",
@@ -191,29 +195,49 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                   "format": "application/pdf",
                   "modified": "2016-10-03",
                   "size": 2171200,
-                  "url": "https://cdn.door43.org/en/obs/v4/en-obs-v4.pdf",
-                  "signature": "https://cdn.door43.org/en/obs/v4/en-obs-v4.pdf.sig"
+                  "quality": "",
+                  "url": "https://cdn.door43.org/en/obs/v4/media/pdf/v1/obs.pdf",
+                  "signature": "https://cdn.door43.org/en/obs/v4/media/pdf/v1/obs.pdf.sig"
                 },
                 {
                   "format": "application/zip; type=book content=text/usfm conformsto=rc0.2",
                   "modified": "2016-10-03",
                   "size": 2171200,
-                  "url": "https://cdn.door43.org/en/obs/v4/en-obs-rc.zip",
-                  "signature": "https://cdn.door43.org/en/obs/v4/en-obs-rc.zip.sig"
+                  "quality": "",
+                  "url": "https://cdn.door43.org/en/obs/v4/obs.zip",
+                  "signature": "https://cdn.door43.org/en/obs/v4/obs.zip.sig"
                 },
                 {
-                  "format": "application/zip; type=video content=video/mp4 conformsto=rc0.2",
+                  "format": "application/zip; content=video/mp4",
                   "modified": "2016-10-03",
                   "size": 21712000,
-                  "url": "https://cdn.door43.org/en/obs/v4/en-obs-rc-video.zip",
-                  "signature": "https://cdn.door43.org/en/obs/v4/en-obs-rc-video.zip.sig"
+                  "quality": "360p",
+                  "url": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/360p/obs.zip",
+                  "signature": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/360p/obs.zip.sig"
                 },
                 {
-                  "format": "application/zip; type=audio content=audio/mp3 conformsto=rc0.2",
+                  "format": "application/zip; content=video/mp4",
+                  "modified": "2016-10-03",
+                  "size": 21712000,
+                  "quality": "720p",
+                  "url": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/730p/obs.zip",
+                  "signature": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/720p/obs.zip.sig"
+                },
+                {
+                  "format": "application/zip; content=audio/mp3",
                   "modified": "2016-10-03",
                   "size": 2171200,
-                  "url": "https://cdn.door43.org/en/obs/v4/en-obs-rc-audio.zip",
-                  "signature": "https://cdn.door43.org/en/obs/v4/en-obs-rc-audio.zip.sig"
+                  "quality": "32kbps",
+                  "url": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/32kbps/obs.zip",
+                  "signature": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/32kbps/obs.zip.sig"
+                },
+                {
+                  "format": "application/zip; content=audio/mp3",
+                  "modified": "2016-10-03",
+                  "size": 2171200,
+                  "quality": "64kbps",
+                  "url": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/64kbps/obs.zip",
+                  "signature": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/64kbps/obs.zip.sig"
                 }
               ]
             }
@@ -248,6 +272,8 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
             ],
             "checking_level": "3"
           },
+          "comment": "",
+          "description": "",
           "formats": [
             {
               "format": "application/pdf",
@@ -293,6 +319,8 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
             ],
             "checking_level": "3"
           },
+          "comment": "",
+          "description": "",
           "formats": [
             {
               "format": "application/pdf",
@@ -340,6 +368,8 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
             ],
             "checking_level": "3"
           },
+          "comment": "",
+          "description": "",
           "formats": [
             {
               "format": "application/pdf",
@@ -362,6 +392,10 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
         "ta": "translationAcademy",
         "bible-ot": "Bible: OT",
         "bible-nt": "Bible: NT"
+      },
+      "check_labels": {
+        "keyword": "Keyword",
+        "metaphor": "Metaphor"
       },
       "versification_labels": {
         "kjv": "King James Version",
