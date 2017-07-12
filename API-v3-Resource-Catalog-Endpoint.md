@@ -212,6 +212,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                   "modified": "2016-10-03",
                   "size": 21712000,
                   "quality": "360p",
+                  "contributor": [],
                   "url": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/360p/obs.zip",
                   "signature": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/360p/obs.zip.sig",
                   "chapters": [
@@ -238,6 +239,7 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                   "modified": "2016-10-03",
                   "size": 21712000,
                   "quality": "720p",
+                  "contributor": [],
                   "url": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/720p/obs.zip",
                   "signature": "https://cdn.door43.org/en/obs/v4/media/mp4/v1/720p/obs.zip.sig",
                   "chapters": [
@@ -264,6 +266,11 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                   "modified": "2016-10-03",
                   "size": 2171200,
                   "quality": "32kbps",
+                  "contributor": [
+                      "Narrator: Steve Lossing",
+                      "Checker: Brad Harrington",
+                      "Engineer: Brad Harrington",
+                  ],
                   "url": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/32kbps/obs.zip",
                   "signature": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/32kbps/obs.zip.sig",
                   "chapters": [
@@ -290,6 +297,11 @@ The following is an example JSON catalog endpoint and is the **in-progress** ref
                   "modified": "2016-10-03",
                   "size": 2171200,
                   "quality": "64kbps",
+                  "contributor": [
+                      "Narrator: Steve Lossing",
+                      "Checker: Brad Harrington",
+                      "Engineer: Brad Harrington",
+                  ],
                   "url": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/64kbps/obs.zip",
                   "signature": "https://cdn.door43.org/en/obs/v4/media/mp3/v1/64kbps/obs.zip.sig",
                   "chapters": [
