@@ -13,7 +13,7 @@
 
 The Approver will review the requests and do one of the following:
 
-* Approve the request.  He will assign the "Approved" label to the request and assign Jesse as the owner.
+* Approve the request.  He will assign the "Approved" label to the request and assign Larry V as the owner.
 * Request more information.  If there are documents or information missing then the Approver will assign the "Missing Agreements" label and write a comment on the Request to let the requestor know what the problem is.
 
 The Help Desk may help with this process if needed by the Approver.
