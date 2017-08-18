@@ -1,3 +1,8 @@
+# Moved to http://api-info.readthedocs.io/en/latest/door43.html
+
+
+# Historical Information Below
+
 ## Description
 
 The resource catalog provides a structured hierarchy of resources organized by language and project. Resources may be available in a number of different formats from [Resource Containers](http://resource-container.readthedocs.io/en/v0.2/) which are highly structured translation modules, to binary outputs such as `pdf`.
