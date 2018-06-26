@@ -1,1 +1,0 @@
-Moved to http://help.door43.org/en/knowledgebase/15-door43-content-service/docs/40-create-a-new-release
