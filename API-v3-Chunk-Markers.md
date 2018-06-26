@@ -1,1 +1,0 @@
-# Moved to https://api-info.readthedocs.io/en/latest/door43.html#chunk-markers
