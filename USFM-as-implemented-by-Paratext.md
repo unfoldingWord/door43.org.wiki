@@ -1,1 +1,0 @@
-Moved to https://forum.ccbt.bible/t/usfm-information/85
