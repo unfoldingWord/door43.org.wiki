@@ -1,6 +1,6 @@
-Document Status: [Draft|Proposal|**Accepted**]
+**This page moved to https://forum.door43.org/t/door43-org-tx-development-architecture/65.**
 
-# tX Development Architecture
+# tX Development Architecture (Out Dated)
 
 This document explains the layout of the translationConvertor (tX) conversion platform and how the components of the system should interact with one another.
 
